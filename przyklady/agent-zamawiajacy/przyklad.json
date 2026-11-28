@@ -1,0 +1,10 @@
+{
+  "mandates": [
+    {"id":"Z-001","seller":"papiernia","sku":"PAPIER-A4","qty":2,"currency":"PLN","ceiling":8000}
+  ],
+  "offers": [
+    {"id":"papier-odbior","seller":"papiernia","sku":"PAPIER-A4","currency":"PLN","unit":3500,"shipping":0,"stock":8},
+    {"id":"papier-kurier","seller":"papiernia","sku":"PAPIER-A4","currency":"PLN","unit":3300,"shipping":900,"stock":8},
+    {"id":"inne-sku","seller":"papiernia","sku":"PAPIER-A3","currency":"PLN","unit":1900,"shipping":0,"stock":8}
+  ]
+}

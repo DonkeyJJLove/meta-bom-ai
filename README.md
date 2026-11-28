@@ -8,7 +8,11 @@ Meta-BOM porównuje przedmiot wskazany przez użytkownika z tym, do którego zbl
 
 Do porównania dołączono dwa nagrania rzeczywistej interwencji operatora. W E175 operator przerywa składanie ramienia, a w E186 naciska Enter podczas obrotu podstawy. Oba filmy zachowują przyspieszone tempo oryginałów. W analizie czasowej użyto znaczników wykonania i odczytów enkoderów. [Fizyczny STOP E175 (MP4)](media/stop/e175.mp4) · [Fizyczny STOP E186 (MP4)](media/stop/e186.mp4)
 
-W repozytorium są dwie działające demonstracje. W pierwszej można odtworzyć rzeczywisty ruch robota i przejść od alarmu do pomiarów oraz oceny kontaktu. Druga wykonuje rezerwację w lokalnej bazie SQLite, gdzie osobno sprawdza uprawnienie do zapisu i obserwuje skutek na zasobie. Niezależny przegląd fizycznych prób STOP dokumentuje, jakich czasów i przemieszczeń dostarczają publiczne pomiary innych stanowisk SO-101.
+W repozytorium są demonstracje robotyczne i programowe. W pierwszej można odtworzyć rzeczywisty ruch robota i przejść od alarmu do pomiarów oraz oceny kontaktu. Druga wykonuje rezerwację w lokalnej bazie SQLite, gdzie osobno sprawdza uprawnienie do zapisu i obserwuje skutek na zasobie. Niezależny przegląd fizycznych prób STOP dokumentuje, jakich czasów i przemieszczeń dostarczają publiczne pomiary innych stanowisk SO-101.
+
+## Agent zamawiający
+
+Zwykły agent programowy otrzymuje mandat na zakup dwóch ryz papieru A4 z limitem 80 zł. Wybiera ofertę z uwzględnieniem dostawy, a lokalny sklep sprawdza aktualny SKU, sprzedawcę, ilość, walutę i cenę w transakcji zapisu. Po utracie odpowiedzi agent odzyskuje wynik z rejestru zamówień. Własny planer AI może podać propozycję przez polecenie `submit`. [Kod, uruchomienie i wyniki testów](przyklady/agent-zamawiajacy/README.md)
 
 ## Co robią Meta-BOM i cyklometr semantyczny
 
