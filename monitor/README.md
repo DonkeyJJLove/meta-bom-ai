@@ -1,6 +1,6 @@
 # Meta-BOM · monitor mandatu i skutku
 
-Lokalne wydanie 1.0.0 dla Pythona 3.10 lub nowszego. Działa bez sieci po rozpakowaniu. Rezerwacje zmieniają stan w lokalnej bazie demonstracyjnej SQLite. Adapter SO-101 pracuje pasywnie na zarejestrowanych ruchach. Wygenerowany panel HTML działa w przeglądarce bez serwera.
+Lokalne wydanie 1.1.0 dla Pythona 3.10 lub nowszego. Działa bez sieci po rozpakowaniu. Rezerwacje zmieniają stan w lokalnej bazie demonstracyjnej SQLite. Adapter SO-101 pracuje pasywnie na zarejestrowanych ruchach. Wygenerowany panel HTML działa w przeglądarce bez serwera.
 
 ## Uruchomienie
 
@@ -25,7 +25,7 @@ python start.py verify ŚCIEŻKA_DO_KATALOGU_PRZEBIEGU
 Możesz także zainstalować załączone koło Pythona w swoim środowisku wirtualnym. Pakiet wykonawczy korzysta wyłącznie z biblioteki standardowej. Uruchomienie po instalacji działa spoza katalogu źródłowego.
 
 ~~~sh
-python -m pip install --no-index dist/metabom_monitor-1.0.0-py3-none-any.whl
+python -m pip install --no-index dist/metabom_monitor-1.1.0-py3-none-any.whl
 python -m metabom_monitor demo
 python check.py --installed
 ~~~

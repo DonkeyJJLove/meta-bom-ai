@@ -49,3 +49,13 @@ python -m unittest -v
 Zaliczone 18 testów, w tym pełny przebieg poleceń w osobnych procesach, odmowa zamiany produktu, sprzedawcy i waluty, przekroczenie limitu o jeden grosz, zmiana ceny i stanu po planowaniu, cofnięcie mandatu, powrót po utracie odpowiedzi, cofnięcie całej transakcji po wymuszonej awarii zapisu zdarzenia, wykrycie zmiany zaobserwowanego skutku oraz naruszenia eksportu.
 
 Dwa testy współbieżności wykonano dodatkowo po 50 razy z osobnymi połączeniami SQLite. Przy ośmiu równoczesnych kopiach jednego żądania za każdym razem powstało jedno zamówienie i siedem odczytów poprzedniego wyniku. Przy dwóch mandatach konkurujących o ostatnie dwie sztuki powstało jedno zamówienie, a drugi zakup otrzymał `HOLD`. [Kod testów](test_agent.py) · [Kod agenta i sklepu](agent.py) · [Konfiguracja przykładu](przyklad.json)
+
+## Interaktywna demonstracja
+
+[Zakładka Zamówienia w panelu](https://donkeyjjlove.github.io/meta-bom-ai/panel/Panel_Meta_BOM_SO101.html#zamowienia) wykonuje dwa warianty checkoutu na IndexedDB. W obydwu plan zakłada dwie ryzy A4. Podmiana dotyczy przekazanego identyfikatora oferty. Zapis zamówienia, zmiana zapasu i decyzja zachodzą w jednej transakcji. Po niej panel ponownie odczytuje rejestr zamówień. Dane dotyczą lokalnego sklepu demonstracyjnego.
+
+Test przeglądarkowy porównuje rzeczywiste wyniki obu scenariuszy i ich ponowień z oddzielnym wykonaniem agenta w SQLite. Sprawdza również pobrany JSON, jego sumę SHA-256, stan magazynowy, reset i powrót z innych zakładek. Wymaga pakietu Playwright dla Pythona oraz Chromium. Z katalogu tego przykładu:
+
+```sh
+python test_panel_browser.py --chromium /sciezka/do/chromium
+```

@@ -12,6 +12,8 @@ W repozytorium są demonstracje robotyczne i programowe. W pierwszej można odtw
 
 ## Agent zamawiający
 
+[Uruchom zakup A4 i próbę podmiany na A3 w panelu](https://donkeyjjlove.github.io/meta-bom-ai/panel/Panel_Meta_BOM_SO101.html#zamowienia).
+
 Zwykły agent programowy otrzymuje mandat na zakup dwóch ryz papieru A4 z limitem 80 zł. Wybiera ofertę z uwzględnieniem dostawy, a lokalny sklep sprawdza aktualny SKU, sprzedawcę, ilość, walutę i cenę w transakcji zapisu. Po utracie odpowiedzi agent odzyskuje wynik z rejestru zamówień. Własny planer AI może podać propozycję przez polecenie `submit`. [Kod, uruchomienie i wyniki testów](przyklady/agent-zamawiajacy/README.md)
 
 ## Co robią Meta-BOM i cyklometr semantyczny

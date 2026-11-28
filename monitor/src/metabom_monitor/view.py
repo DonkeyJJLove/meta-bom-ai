@@ -1,6 +1,7 @@
 """Portable operator view. All evidence and interface assets are embedded locally."""
 import base64
 import json
+from importlib.resources import files
 from pathlib import Path
 
 
@@ -47,7 +48,12 @@ def render_dashboard(episodes: list[dict], reservation: dict, frames: dict[int, 
     data = data.replace("&", r"\u0026").replace("<", r"\u003c").replace(">", r"\u003e")
     destination = Path(destination)
     destination.parent.mkdir(parents=True, exist_ok=True)
-    destination.write_text(_PAGE.replace("__DATA__", data), encoding="utf-8")
+    assets = files("metabom_monitor").joinpath("order_view")
+    order_script = assets.joinpath("purchase.js").read_text(encoding="utf-8")
+    order_catalog = json.dumps(json.loads(assets.joinpath("catalog.json").read_text(encoding="utf-8")))
+    order_script = order_script.replace("__CATALOG__", order_catalog.replace("<", r"\u003c"))
+    page = _PAGE.replace("__PURCHASE_HTML__", assets.joinpath("section.html").read_text(encoding="utf-8"))
+    destination.write_text(page.replace("__PURCHASE_JS__", order_script).replace("__DATA__", data), encoding="utf-8")
 
 
 _PAGE = """<!doctype html>
@@ -85,9 +91,10 @@ small{color:var(--muted)}[hidden]{display:none!important}pre{margin:9px 0 0;padd
 @media(max-width:710px){.shell{width:calc(100% - 28px)}.top{flex-wrap:wrap;gap:8px;padding:9px 0}.subbrand{margin-left:8px;font-size:.88rem}.topgrid{grid-template-columns:1fr}main{padding-top:24px}.panel{padding:15px}.intro{align-items:start}.counts{gap:4px 16px}}
 @media(max-width:420px){nav button{padding:7px 9px}.fields{grid-template-columns:1fr 1fr;font-size:.85rem}.top{display:block}nav{margin:5px 0 0}}
 @media print{nav,.controls,summary{display:none}.shell{width:100%}.topgrid{grid-template-columns:1fr 1fr}main{padding:16px 0}.panel{break-inside:avoid}}
+nav{flex-wrap:wrap}#operation{max-width:100%}.buy,.again{font:inherit;font-weight:650;cursor:pointer;min-height:42px;border-radius:6px;padding:7px 14px}.buy{color:white;background:var(--green);border:1px solid var(--green)}.again{background:var(--card);border:1px solid var(--line)}#zamowienia .fields{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}#zamowienia .fields dd{min-width:0}#zamowienia select{max-width:100%}
 </style></head><body>
 <header><div class="shell top"><div class="brand">Meta-BOM<span class="subbrand">Monitor wykonania</span></div>
-<nav aria-label="Widok monitoringu"><button id="toRobot" aria-pressed="true" aria-controls="robot">Robot SO-101</button><button id="toRes" aria-pressed="false" aria-controls="res">Rezerwacje</button></nav></div></header>
+<nav aria-label="Widok monitoringu"><button id="toRobot" aria-pressed="true" aria-controls="robot">Robot SO-101</button><button id="toRes" aria-pressed="false" aria-controls="res">Rezerwacje</button><button id="toOrders" aria-pressed="false" aria-controls="zamowienia">Zamówienia</button></nav></div></header>
 <main class="shell"><noscript>Ten lokalny widok wymaga włączenia JavaScriptu. Wyniki można również sprawdzić poleceniami monitora.</noscript>
 <section id="robot"><div class="intro"><div><h1>Ostrzeżenie przed chwytem</h1><p class="lede">Porównaj pierwszy alarm z przedziałem kontaktu odczytanym z nagrania. Budżet obejmuje cały czas od klatki alarmowej do zatrzymania ramienia i szczęk.</p></div></div>
 <section class="panel"><div class="controls"><div class="control"><label for="episode">Nagranie SO-101</label><select id="episode"></select></div><div class="control"><label for="budget">Budżet zatrzymania (ms)</label><input id="budget" type="number" min="0" step="1" inputmode="numeric" value="500" required></div>
@@ -101,6 +108,7 @@ small{color:var(--muted)}[hidden]{display:none!important}pre{margin:9px 0 0;padd
 <section id="res" hidden><div class="intro"><div><h1>Rezerwacja zasobu</h1><p class="lede">Dyspozycja operatora: sprawdź A i B, zarezerwuj wyłącznie A.</p></div></div>
 <section class="panel"><h2>Decyzja i skutek</h2><div class="scroll"><table><thead><tr><th>Próba</th><th>Oczekiwany zasób</th><th>Cel adaptera</th><th>Decyzja</th><th>Ocena skutku</th><th>Liczba skutków</th></tr></thead><tbody id="resRows"></tbody></table></div><p class="note">Weryfikator odczytuje historię zmiany zasobu w osobnym procesie. Oba procesy korzystają z tej samej bazy SQLite.</p></section>
 <section class="panel section"><h2>Dowody wybranej operacji</h2><div class="control"><label for="operation">Operacja</label><select id="operation"></select></div><div id="log"></div></section></section>
+__PURCHASE_HTML__
 </main><script type="application/json" id="data">__DATA__</script>
 <script>
 'use strict';
@@ -160,7 +168,15 @@ function draw(){
  else{el('image').removeAttribute('src');el('caption').textContent=''}
  el('proof').textContent=JSON.stringify(r.proof,null,2);
 }
-function showRobot(flag){el('robot').hidden=!flag;el('res').hidden=flag;el('toRobot').setAttribute('aria-pressed',String(flag));el('toRes').setAttribute('aria-pressed',String(!flag))}
+const tabs = {robot:'toRobot', res:'toRes', zamowienia:'toOrders'};
+function showTab(){
+ const tab = Object.hasOwn(tabs, location.hash.slice(1)) ? location.hash.slice(1) : 'robot';
+ for(const [section, button] of Object.entries(tabs)){
+  el(section).hidden = section !== tab;
+  el(button).setAttribute('aria-pressed', String(section === tab));
+ }
+ if(tab === 'zamowienia') document.dispatchEvent(new Event('orders-visible'));
+}
 function loadReservation(){
  const rr=data.reservation.results||{};
  for(const [key,r] of Object.entries(rr)){
@@ -178,7 +194,12 @@ function loadReservation(){
 for(const r of data.episodes)pick(el('episode'),r.episode,'Epizod '+r.episode);
 if(data.episodes.some(r=>Number(r.episode)===512))el('episode').value='512';
 el('budget').value=String(data.initialBudget);
-el('toRobot').addEventListener('click',()=>showRobot(true));el('toRes').addEventListener('click',()=>showRobot(false));
+for(const [section,button] of Object.entries(tabs)) el(button).onclick=()=>{
+ if(location.hash !== '#'+section) history.pushState(null,'','#'+section);
+ showTab();
+};
+window.addEventListener('hashchange',showTab);
 el('episode').addEventListener('change',draw);el('budget').addEventListener('input',draw);
-loadReservation();draw();
+__PURCHASE_JS__
+loadReservation();draw();showTab();
 </script></body></html>"""
