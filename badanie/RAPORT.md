@@ -2,6 +2,8 @@
 
 **Stan przeglądu na 28 listopada 2026 r.** W badaniu VoiceGuard autorzy uzyskali 20 zatrzymań w 20 próbach i medianę 210 ms od końca wypowiedzi do ostatniego ruchu przegubów. W odrębnych publicznych logach sprzętowych da się zmierzyć opóźnienie wysłania komendy oraz zmianę wskazań wybranych enkoderów. W przejrzanych materiałach żaden epizod nie łączy alarmu Meta-BOM o wyborze niewłaściwego przedmiotu, fizycznego STOP i obserwacji kontaktu do końca tej samej próby. Skuteczność tej interwencji pozostaje nieoszacowana.
 
+W osobnej serii odtworzono działanie monitora na 29 epizodach łącznie 100 000 razy, zmieniając dostępność próbek. Dla epizodu 512 opublikowano liczby alarmów i liczbę powtórzeń pierwotnej klatki przy każdym wariancie ubytków. [Raport, kod i wiersze wynikowe](./proby-100000-2026-11-28/README.md)
+
 ## Co zmierzono po sygnale
 
 | Źródło i wyzwalacz | Początek i koniec pomiaru | Wynik | Zakres wniosku |

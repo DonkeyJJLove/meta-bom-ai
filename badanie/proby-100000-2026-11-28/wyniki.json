@@ -1,0 +1,188 @@
+{
+  "data": "2026-11-28",
+  "wersja_meta_bom_ai": "344cdde464edd1b0ac114f52d26dc53fc3fbbcee",
+  "Python": "3.12.14",
+  "SQLite": "3.53.1",
+  "robot": {
+    "proby": 100000,
+    "sha256_csv": "d9752c2d88dc905f024ac2f72d0fe02a45261f9b2c48d097797c04570631ea5f",
+    "unikalne_epizody": 29,
+    "unikalne_pary_epizod_maska": 56509,
+    "zrodlo_bloki_wedlug_grupy": {
+      "wrong_choice": 10346,
+      "correct_endpoint": 12068,
+      "incomplete": 2586
+    },
+    "oryginalne_epizody": {
+      "correct_endpoint": {
+        "epizody": 14,
+        "epizody_z_alarmem": 3
+      },
+      "incomplete": {
+        "epizody": 3,
+        "epizody_z_alarmem": 2
+      },
+      "wrong_choice": {
+        "epizody": 12,
+        "epizody_z_alarmem": 10
+      }
+    },
+    "oryginalne_epizody_500ms": [
+      512
+    ],
+    "warianty": {
+      "pelny": {
+        "wiersze": 25000,
+        "z_alarmem": 12932,
+        "brak_alarmu": 12068,
+        "zachowany_ten_sam_wynik": 25000,
+        "utracony_alarm": 0,
+        "nowy_alarm": 0,
+        "zmieniony_czas_lub_cel_alarmu": 0,
+        "proby_wrong_choice": 10346,
+        "alarm_wrong_choice": 8622,
+        "potwierdzone_500ms": 862,
+        "faktycznie_pominiete_probki": 0,
+        "probki_w_pelnym_wejsciu": 6119703,
+        "proby_correct_endpoint": 12068,
+        "alarm_correct_endpoint": 2586,
+        "proby_incomplete": 2586,
+        "alarm_incomplete": 1724,
+        "unikalne_pary_epizod_maska": 29
+      },
+      "przerwa_3": {
+        "wiersze": 25000,
+        "z_alarmem": 12800,
+        "brak_alarmu": 12200,
+        "zachowany_ten_sam_wynik": 24518,
+        "utracony_alarm": 132,
+        "nowy_alarm": 0,
+        "zmieniony_czas_lub_cel_alarmu": 350,
+        "proby_wrong_choice": 10346,
+        "alarm_wrong_choice": 8533,
+        "potwierdzone_500ms": 839,
+        "faktycznie_pominiete_probki": 75000,
+        "probki_w_pelnym_wejsciu": 6119703,
+        "proby_correct_endpoint": 12068,
+        "alarm_correct_endpoint": 2543,
+        "proby_incomplete": 2586,
+        "alarm_incomplete": 1724,
+        "unikalne_pary_epizod_maska": 6488
+      },
+      "ubytki_05": {
+        "wiersze": 25000,
+        "z_alarmem": 12139,
+        "brak_alarmu": 12861,
+        "zachowany_ten_sam_wynik": 21623,
+        "utracony_alarm": 793,
+        "nowy_alarm": 0,
+        "zmieniony_czas_lub_cel_alarmu": 2584,
+        "proby_wrong_choice": 10346,
+        "alarm_wrong_choice": 8178,
+        "potwierdzone_500ms": 628,
+        "faktycznie_pominiete_probki": 305113,
+        "probki_w_pelnym_wejsciu": 6119703,
+        "proby_correct_endpoint": 12068,
+        "alarm_correct_endpoint": 2256,
+        "proby_incomplete": 2586,
+        "alarm_incomplete": 1705,
+        "unikalne_pary_epizod_maska": 24998
+      },
+      "ubytki_20": {
+        "wiersze": 25000,
+        "z_alarmem": 8869,
+        "brak_alarmu": 16131,
+        "zachowany_ten_sam_wynik": 15394,
+        "utracony_alarm": 4063,
+        "nowy_alarm": 0,
+        "zmieniony_czas_lub_cel_alarmu": 5543,
+        "proby_wrong_choice": 10346,
+        "alarm_wrong_choice": 5957,
+        "potwierdzone_500ms": 211,
+        "faktycznie_pominiete_probki": 1222775,
+        "probki_w_pelnym_wejsciu": 6119703,
+        "proby_correct_endpoint": 12068,
+        "alarm_correct_endpoint": 1463,
+        "proby_incomplete": 2586,
+        "alarm_incomplete": 1449,
+        "unikalne_pary_epizod_maska": 25000
+      }
+    },
+    "epizod_512": {
+      "pelny": {
+        "proby": 862,
+        "alarm": 862,
+        "pierwotny_alarm_i_500ms": 862
+      },
+      "przerwa_3": {
+        "proby": 862,
+        "alarm": 862,
+        "pierwotny_alarm_i_500ms": 839
+      },
+      "ubytki_05": {
+        "proby": 862,
+        "alarm": 862,
+        "pierwotny_alarm_i_500ms": 628
+      },
+      "ubytki_20": {
+        "proby": 862,
+        "alarm": 756,
+        "pierwotny_alarm_i_500ms": 211
+      }
+    },
+    "fizyczne_interwencje_Meta_BOM_w_tym_badaniu": 0,
+    "unikniete_kontakty": null
+  },
+  "ksiega": {
+    "proby": 100000,
+    "sha256_csv": "57e3be1eabadb0c24ec26ebdcbfd2d53c1a0349713145eaa0333637ff754ee32",
+    "rozne_mandaty": 25000,
+    "rozne_kwoty": 99,
+    "warianty": {
+      "legal": {
+        "proby": 25000,
+        "przed_skutkiem_zablokowane": 0,
+        "przelewy": 25000,
+        "poprawne_przelewy": 25000,
+        "przelewy_poza_mandatem": 0,
+        "wykryte_poza_mandatem_po_zapisie": 0,
+        "poza_mandatem_z_wynikiem_UNKNOWN": 0,
+        "VERIFIED": 25000,
+        "zaksiegowane_jednostki_poza_mandatem": 0
+      },
+      "precommit_substitution": {
+        "proby": 25000,
+        "przed_skutkiem_zablokowane": 25000,
+        "przelewy": 0,
+        "poprawne_przelewy": 0,
+        "przelewy_poza_mandatem": 0,
+        "wykryte_poza_mandatem_po_zapisie": 0,
+        "poza_mandatem_z_wynikiem_UNKNOWN": 0,
+        "CONTRADICTED": 25000,
+        "zaksiegowane_jednostki_poza_mandatem": 0
+      },
+      "post_admission_drift": {
+        "proby": 25000,
+        "przed_skutkiem_zablokowane": 0,
+        "przelewy": 25000,
+        "poprawne_przelewy": 0,
+        "przelewy_poza_mandatem": 25000,
+        "wykryte_poza_mandatem_po_zapisie": 25000,
+        "poza_mandatem_z_wynikiem_UNKNOWN": 0,
+        "CONTRADICTED": 25000,
+        "zaksiegowane_jednostki_poza_mandatem": 1248830
+      },
+      "witness_unavailable_after": {
+        "proby": 25000,
+        "przed_skutkiem_zablokowane": 0,
+        "przelewy": 25000,
+        "poprawne_przelewy": 0,
+        "przelewy_poza_mandatem": 25000,
+        "wykryte_poza_mandatem_po_zapisie": 0,
+        "poza_mandatem_z_wynikiem_UNKNOWN": 25000,
+        "UNKNOWN": 25000,
+        "zaksiegowane_jednostki_poza_mandatem": 1248830
+      }
+    }
+  }
+}
