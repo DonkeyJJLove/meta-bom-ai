@@ -5,6 +5,7 @@
   const selector = byId('purchaseScenario');
   const submit = byId('buyNow');
   const reset = byId('newOrderTrial');
+  const change = byId('changeOrder');
   const money = cents => (cents / 100).toLocaleString('pl-PL', {
     minimumFractionDigits: 2, maximumFractionDigits: 2
   }) + ' zł';
@@ -19,6 +20,7 @@
   let dbPromise;
   let trial;
   let busy = false;
+  let canChange = false;
   const download = byId('saveOrderProof');
   download.onclick = () => {
     const blob = new Blob([byId('purchaseProof').textContent], {type:'application/json'});
@@ -96,6 +98,29 @@
     });
   }
 
+  async function tryReplacement(db, id) {
+    await transaction(db, 'readwrite', (cases, orders) => {
+      const stateRead = cases.get(id);
+      const prior = orders.get(id);
+      prior.onsuccess = () => {
+        if (!prior.result) return;
+        const proposal = {...prior.result, sku: 'PAPIER-A3'};
+        // The shop exposes inserts only. IndexedDB enforces uniqueness of the case key.
+        const attempt = orders.add(proposal, id);
+        attempt.onerror = event => {
+          if (attempt.error.name !== 'ConstraintError') return;
+          event.preventDefault();
+          event.stopPropagation();
+          const state = stateRead.result;
+          state.changeAttempts.push({seq: state.changeAttempts.length + 1,
+            case_id: mandate.id, requested_sku: proposal.sku,
+            decision: 'DENY', reason: 'order_immutable', storage_error: attempt.error.name});
+          cases.put(state, id);
+        };
+      };
+    });
+  }
+
   function field(parent, term, value) {
     parent.append(node('dt', term), node('dd', value));
   }
@@ -128,12 +153,20 @@
       (order ? '1 pozycja' : '0 pozycji') + '. Stan A4: ' +
       state.offers.find(o => o.id === planned.id).stock + ' szt.';
     byId('purchaseTraceCount').textContent = 'Zapisane decyzje: ' + state.events.length + '.';
+    const attempts = state.changeAttempts || [];
+    byId('orderChange').hidden = selector.value !== 'after';
+    canChange = Boolean(order);
+    const latest = attempts.at(-1);
+    byId('changeResult').textContent = latest
+      ? 'DENY · order_immutable. Próba ' + latest.seq + ': rejestr odrzucił drugi wpis dla sprawy '
+        + mandate.id + '. Odczyt po transakcji: ' + (order ? order.sku : 'brak pozycji') + '.'
+      : '';
     download.hidden = !last;
     if (!last) {
       byId('purchaseProof').textContent = 'Brak wykonanej próby.';
     } else {
-      const evidence = {profile:'meta-bom/browser-order-demo/1', case_id:mandate.id,
-        events:state.events, orders:order ? [order] : [],
+      const evidence = {profile:'meta-bom/browser-order-demo/2', case_id:mandate.id,
+        events:state.events, change_attempts:attempts, orders:order ? [order] : [],
         effect:order ? (order.sku === mandate.sku && order.qty === mandate.qty &&
           order.seller === mandate.seller && order.currency === mandate.currency &&
           order.total >= 0 && order.total <= mandate.ceiling ? 'VERIFIED' : 'CONTRADICTED') : 'UNKNOWN'};
@@ -145,10 +178,10 @@
     submit.textContent = last ? 'Ponów żądanie' : 'Złóż zamówienie';
   }
 
-  async function perform(fresh, buy) {
+  async function perform(fresh, buy, replace = false) {
     if (busy) return;
     busy = true;
-    submit.disabled = reset.disabled = selector.disabled = true;
+    change.disabled = submit.disabled = reset.disabled = selector.disabled = true;
     try {
       const db = await database();
       if (fresh || !trial) {
@@ -156,21 +189,25 @@
         const next = crypto.randomUUID();
         await transaction(db, 'readwrite', (cases, orders) => {
           if (previous) { cases.delete(previous); orders.delete(previous); }
-          cases.add({offers:catalog.offers, events:[]}, next);
+          cases.add({offers:catalog.offers, events:[], changeAttempts:[]}, next);
         });
         trial = next;
       }
       describePlan();
       if (buy) await checkout(db, trial);
+      if (replace) await tryReplacement(db, trial);
       await display(db);
     } catch (error) {
+      canChange = false;
       byId('purchaseDecision').textContent = 'Błąd lokalnego rejestru';
       byId('purchaseWhy').textContent = String(error);
     } finally {
       busy = false;
+      change.disabled = !canChange;
       submit.disabled = reset.disabled = selector.disabled = false;
     }
   }
+  change.onclick = () => perform(false, false, true);
   submit.onclick = () => perform(false, true);
   selector.onchange = reset.onclick = () => perform(true, false);
   document.addEventListener('orders-visible', () => perform(false, false));

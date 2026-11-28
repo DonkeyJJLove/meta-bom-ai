@@ -107,6 +107,7 @@ nav{flex-wrap:wrap}#operation{max-width:100%}.buy,.again{font:inherit;font-weigh
 </section>
 <section id="res" hidden><div class="intro"><div><h1>Rezerwacja zasobu</h1><p class="lede">Dyspozycja operatora: sprawdź A i B, zarezerwuj wyłącznie A.</p></div></div>
 <section class="panel"><h2>Decyzja i skutek</h2><div class="scroll"><table><thead><tr><th>Próba</th><th>Oczekiwany zasób</th><th>Cel adaptera</th><th>Decyzja</th><th>Ocena skutku</th><th>Liczba skutków</th></tr></thead><tbody id="resRows"></tbody></table></div><p class="note">Weryfikator odczytuje historię zmiany zasobu w osobnym procesie. Oba procesy korzystają z tej samej bazy SQLite.</p></section>
+<section class="panel section" id="resourceGuard" hidden><h2>Próba bezpośredniego zapisu na B</h2><p class="note">Kod testowy otworzył osobne połączenie SQLite i wysłał zmianę bezpośrednio do tabeli półek. Poniżej znajduje się wynik tej transakcji i późniejszy odczyt stanu B.</p><dl id="guardFacts" class="fields"></dl></section>
 <section class="panel section"><h2>Dowody wybranej operacji</h2><div class="control"><label for="operation">Operacja</label><select id="operation"></select></div><div id="log"></div></section></section>
 __PURCHASE_HTML__
 </main><script type="application/json" id="data">__DATA__</script>
@@ -178,6 +179,18 @@ function showTab(){
  if(tab === 'zamowienia') document.dispatchEvent(new Event('orders-visible'));
 }
 function loadReservation(){
+ const guard=data.reservation.resource_guard;
+ if(guard){
+  phase.external_change='Historyczny zapis na B przed aktualizacją';
+  const facts=[
+   ['Uprawnienie / cel zapisu',name(guard.expected_target)+' / '+name(guard.attempted_target)],
+   ['Wynik transakcji',guard.result+' · '+guard.reason],
+   ['Właściciel B po próbie',guard.slot_owner_after===null?'Brak rezerwacji':name(guard.slot_owner_after)],
+   ['Liczba zapisanych skutków',guard.effects_after]
+  ];
+  for(const [key,value] of facts)el('guardFacts').append(node('dt',key),node('dd',value));
+  el('resourceGuard').hidden=false;
+ }
  const rr=data.reservation.results||{};
  for(const [key,r] of Object.entries(rr)){
   const tr=node('tr');for(const value of [phase[key]||key,name(r.expected_target),name(r.adapter_target),r.decision||'—',r.outcome??'—',r.effect_count??'—'])tr.append(node('td',value));el('resRows').append(tr);

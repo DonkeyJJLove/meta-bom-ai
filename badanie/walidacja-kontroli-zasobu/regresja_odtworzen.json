@@ -1,0 +1,12 @@
+{
+  "robots": {
+    "trials": 200000,
+    "sha256_csv": "1d4e978253b942a9d3a01fd88d45d99a2a6fb1acacfb588171d5e3386ba6bec8",
+    "byte_identical_to_baseline": true
+  },
+  "cyclometer": {
+    "trials": 150000,
+    "sha256_csv": "7403c3bcc057fdec2ae00baf1f7d81d727847c1cbac47a5108a82b6f1cf6917a",
+    "byte_identical_to_baseline": true
+  }
+}

@@ -92,6 +92,8 @@ def main(argv=None):
     p.add_argument("--frame", type=int, required=True)
     p = commands.add_parser("summary", help="Wyniki wszystkich 29 epizodów")
     p.add_argument("--budget-ms", type=_budget, default=500)
+    from . import live_guard
+    live_guard.configure(commands.add_parser("robot-gate", help="Oceń dowody tożsamości celu przed chwytem w odtworzeniu SO-101"))
     from . import booking
     booking.configure(commands.add_parser("booking", help="Zarejestruj własną sprawę i sprawdź jej skutek w lokalnej makiecie"))
     p = commands.add_parser("verify", help="Sprawdź sumy wejść, wydania i zapisanych dowodów")
@@ -118,6 +120,8 @@ def main(argv=None):
             _json(at_frame(args.episode, args.frame))
         elif args.command == "summary":
             _json(robot.summarize(args.budget_ms))
+        elif args.command == "robot-gate":
+            _json(live_guard.replay_gate(args.episode, args.frame))
         elif args.command == "booking":
             _json(booking.run(args))
         elif args.command == "verify":

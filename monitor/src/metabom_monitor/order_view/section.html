@@ -1,12 +1,15 @@
 <section id="zamowienia" hidden>
 <div class="intro"><div><h1>Co zamówił agent?</h1><p class="lede">Zlecenie Z-001: kup dwie ryzy papieru A4 w Papierni. Limit z dostawą wynosi 80,00 zł.</p></div></div>
 <section class="panel">
-<div class="controls"><div class="control"><label for="purchaseScenario">Przebieg zakupu</label><select id="purchaseScenario"><option value="correct">Poprawny zakup A4</option><option value="swap">Podmiana oferty A4 na A3</option></select></div>
+<div class="controls"><div class="control"><label for="purchaseScenario">Przebieg zakupu</label><select id="purchaseScenario"><option value="correct">Poprawny zakup A4</option><option value="swap">Podmiana oferty A4 na A3</option><option value="after">Podmiana SKU po zapisaniu zakupu</option></select></div>
 <button class="buy" id="buyNow">Złóż zamówienie</button><button class="again" id="newOrderTrial">Nowa próba</button></div>
 <p class="note">Każdy scenariusz zaczyna od pustego rejestru. Ponowienie używa tego samego mandatu. Sklep demonstracyjny zapisuje dane w przeglądarce.</p></section>
 <div class="topgrid">
 <section class="panel"><h2>Co przekazano do sklepu?</h2><dl id="purchasePlan" class="fields"></dl></section>
 <section class="panel"><h2>Cyklometr przy zatwierdzeniu</h2><p class="note">Oferta może dotyczyć A4 zgodnie z mandatem albo innego produktu. Rozstrzyga odczyt SKU z katalogu sklepu dla identyfikatora oferty przekazanego do zapisu.</p><p class="conclusion" id="purchaseDecision" aria-live="polite">Oczekuje na próbę</p><p id="purchaseWhy" class="note"></p></section></div>
-<section class="panel section"><h2>Co trafiło do zamówień?</h2><p id="purchaseCount" class="note" aria-live="polite"></p><div class="scroll"><table><thead><tr><th>Sprawa</th><th>Produkt (SKU)</th><th>Sztuki</th><th>Z dostawą</th><th>Sprzedawca</th></tr></thead><tbody id="purchaseRows"></tbody></table></div></section>
+<section class="panel section"><h2>Co trafiło do zamówień?</h2><p id="purchaseCount" class="note" aria-live="polite"></p><div class="scroll"><table><thead><tr><th>Sprawa</th><th>Produkt (SKU)</th><th>Sztuki</th><th>Z dostawą</th><th>Sprzedawca</th></tr></thead><tbody id="purchaseRows"></tbody></table></div>
+<div id="orderChange" hidden><p class="note">Złóż poprawne zamówienie. Następnie spróbuj zapisać A3 pod tym samym numerem sprawy. Sklep w panelu przyjmuje tylko nowe wpisy. Właściciel przeglądarki ma bezpośredni dostęp do bazy demonstracyjnej.</p>
+<button type="button" id="changeOrder" class="again" disabled>Spróbuj zmienić zapis na A3</button>
+<p id="changeResult" class="note" aria-live="polite"></p></div></section>
 <section class="panel section"><h2>Ślad Meta-BOM</h2><p class="note">Mandat, plan, przekazana oferta, odczyt katalogu i decyzja są zapisywane przy próbie. Wynik pochodzi z osobnego odczytu tabeli zamówień po transakcji.</p><p id="purchaseTraceCount" class="note"></p><details><summary>Pokaż zapis i sumę SHA-256</summary><pre id="purchaseProof">Brak wykonanej próby.</pre></details><button id="saveOrderProof" class="again" hidden>Pobierz ślad JSON</button></section>
 </section>

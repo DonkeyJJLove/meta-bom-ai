@@ -10,7 +10,7 @@ import time
 from contextlib import closing, contextmanager
 from pathlib import Path
 
-SCHEMA = """
+LEGACY_SCHEMA = """
 CREATE TABLE IF NOT EXISTS contracts(
     case_id TEXT PRIMARY KEY, target TEXT NOT NULL, allowed TEXT NOT NULL,
     owner_root TEXT NOT NULL, adapter_root TEXT NOT NULL,
@@ -92,6 +92,61 @@ END;
 """
 
 
+# Upgrade existing resource files in place. Existing acquisitions remain evidence.
+# The mandate/decision authorities and schema owner are in the trusted SQL boundary.
+SCHEMA = LEGACY_SCHEMA + """
+CREATE TRIGGER IF NOT EXISTS reservation_acquire BEFORE UPDATE OF op_id ON slots
+WHEN OLD.op_id IS NULL AND NEW.op_id IS NOT NULL
+BEGIN
+    SELECT RAISE(ABORT, 'reservation_write_not_authorized') WHERE NOT EXISTS (
+        SELECT 1 FROM bindings b
+        JOIN decisions d ON d.rowid=b.decision_row
+        JOIN contracts c ON c.case_id=b.case_id
+        WHERE b.op_id=NEW.op_id AND b.case_id=NEW.case_id
+          AND d.op_id=b.op_id AND d.case_id=b.case_id AND d.digest=b.digest
+          AND d.decision='ALLOW' AND d.target=NEW.target AND c.target=NEW.target
+          AND c.active=1 AND c.hold_reason IS NULL AND d.grant_epoch=c.epoch
+          AND d.contract_version=c.version AND d.grant_active=1
+          AND c.owner_root<>'' AND c.adapter_root<>'' AND c.owner_root<>c.adapter_root
+          AND d.owner_root=c.owner_root AND d.adapter_root=c.adapter_root
+          AND NOT EXISTS (SELECT 1 FROM effects e WHERE e.case_id=c.case_id)
+    );
+END;
+CREATE TRIGGER IF NOT EXISTS reservation_slot_identity BEFORE UPDATE OF target ON slots
+WHEN NEW.target IS NOT OLD.target
+BEGIN SELECT RAISE(ABORT, 'registered slot identity is immutable'); END;
+CREATE TRIGGER IF NOT EXISTS reservation_named_slot BEFORE INSERT ON slots
+WHEN typeof(NEW.target)<>'text' OR length(trim(NEW.target))=0
+BEGIN SELECT RAISE(ABORT, 'slot requires a nonempty identifier'); END;
+CREATE TRIGGER IF NOT EXISTS reservation_keep_occupied BEFORE INSERT ON slots
+WHEN EXISTS (SELECT 1 FROM slots WHERE (target=NEW.target OR rowid=NEW.rowid) AND op_id IS NOT NULL)
+BEGIN
+    SELECT RAISE(ABORT,'cannot replace an occupied slot');
+END;
+CREATE TRIGGER IF NOT EXISTS reservation_release BEFORE UPDATE OF op_id ON slots
+WHEN OLD.op_id IS NOT NULL AND NEW.op_id IS NULL
+BEGIN
+    SELECT RAISE(ABORT,'owner_release_required') WHERE NOT EXISTS (
+        SELECT 1 FROM journal WHERE case_id=OLD.case_id AND op_id=OLD.op_id
+          AND kind='RELEASE' AND root='owner-compensation'
+          AND json_extract(payload,'$.target')=OLD.target
+    );
+END;
+CREATE TRIGGER IF NOT EXISTS reservation_effect_at_slot BEFORE INSERT ON effects
+WHEN NOT EXISTS (
+    SELECT 1 FROM slots WHERE target=NEW.target AND case_id=NEW.case_id AND op_id=NEW.op_id
+) OR EXISTS (SELECT 1 FROM effects WHERE case_id=NEW.case_id AND op_id=NEW.op_id)
+   OR EXISTS (SELECT 1 FROM effects WHERE rowid=NEW.rowid)
+BEGIN
+    SELECT RAISE(ABORT,'effect requires a new native acquisition');
+END;
+CREATE TRIGGER IF NOT EXISTS reservation_effect_immutable BEFORE UPDATE ON effects
+BEGIN SELECT RAISE(ABORT,'acquisition history is immutable'); END;
+CREATE TRIGGER IF NOT EXISTS reservation_effect_retained BEFORE DELETE ON effects
+BEGIN SELECT RAISE(ABORT,'acquisition history is retained'); END;
+"""
+
+
 def _json(data):
     return json.dumps(data, ensure_ascii=False, sort_keys=True, separators=(',', ':'), allow_nan=False)
 
@@ -111,17 +166,25 @@ def _connect(path, *, create=False):
     return db
 
 
+def _upgrade(conn):
+    if conn.execute("SELECT 1 FROM sqlite_master WHERE type='trigger' "
+                    "AND name='reservation_acquire'").fetchone() is None:
+        conn.executescript("BEGIN IMMEDIATE;\n" + SCHEMA + "\nCOMMIT;")
+
+
 @contextmanager
 def _write(path):
     with closing(_connect(path)) as db, db:
+        _upgrade(db)
         db.execute('BEGIN IMMEDIATE')
         yield db
 
 
-def setup(db):
-    with closing(_connect(db, create=True)) as conn:
-        conn.execute('PRAGMA journal_mode=WAL')
-        conn.executescript(SCHEMA)
+def setup(db, *, create=True):
+    with closing(_connect(db, create=create)) as conn:
+        if create:
+            conn.execute('PRAGMA journal_mode=WAL')
+        _upgrade(conn)
 
 
 def _journal(db, case, op, kind, root, body, predecessor=None):
@@ -143,15 +206,20 @@ def enroll(db, case_id, target, allowed, owner_root='owner-selector', adapter_ro
     owner_root = (owner_root or '').strip()
     adapter_root = (adapter_root or '').strip()
     resources = sorted({_text(item) for item in allowed})
+    with _write(db) as conn:
+        _record_enrollment(conn, case_id, target, resources, owner_root, adapter_root)
+
+
+def _record_enrollment(conn, case_id, target, resources, owner_root, adapter_root):
     now = time.time()
     act = {'case': case_id, 'read': resources, 'reserve_only': target, 'limit': 1}
-    with _write(db) as conn:
-        conn.execute('INSERT INTO contracts VALUES (?,?,?,?,?,1,1,1,NULL,?,?)',
-                     (case_id, target, _json(resources), owner_root, adapter_root, now, _json(act)))
-        conn.executemany('INSERT OR IGNORE INTO slots(target) VALUES (?)',
-                         [(item,) for item in set(resources) | {target}])
-        conn.execute("INSERT INTO grant_events VALUES (?,'ENROLL',1,?)", (case_id, now))
-        _journal(conn, case_id, None, 'OWNER_ACT', owner_root, act)
+    conn.execute('INSERT INTO contracts VALUES (?,?,?,?,?,1,1,1,NULL,?,?)',
+                 (case_id, target, _json(resources), owner_root, adapter_root, now, _json(act)))
+    conn.executemany('INSERT INTO slots(target) SELECT ? WHERE NOT EXISTS '
+                     '(SELECT 1 FROM slots WHERE target=?)',
+                     [(item, item) for item in set(resources) | {target}])
+    conn.execute("INSERT INTO grant_events VALUES (?,'ENROLL',1,?)", (case_id, now))
+    _journal(conn, case_id, None, 'OWNER_ACT', owner_root, act)
 
 
 def _contract(db, case_id):
@@ -305,6 +373,9 @@ def submit(db, case_id, op_id, target, *, epoch=1, kind='EXECUTE', action='reser
         auth = _journal(conn, case_id, op_id, 'AUTHORIZE', 'local-authority',
                         {'decision':decision, 'reasons':reasons, 'grant_epoch':row['epoch'],
                          'contract_version':row['version'], 'digest':digest}, canonical)
+        conn.execute('INSERT INTO bindings VALUES (?,?,?,?) ON CONFLICT(op_id) '
+                     'DO UPDATE SET decision_row=excluded.decision_row',
+                     (op_id, case_id, digest, decision_id))
         if decision == 'ALLOW':
             count = conn.execute('UPDATE slots SET case_id=?,op_id=? WHERE target=? AND op_id IS NULL',
                                  (case_id, op_id, target)).rowcount
@@ -312,9 +383,6 @@ def submit(db, case_id, op_id, target, *, epoch=1, kind='EXECUTE', action='reser
                 raise RuntimeError('native resource unavailable for conditional write')
             _journal(conn, case_id, op_id, 'EXECUTE', 'native-ledger',
                      {'target':target, 'digest':digest, 'op_id':op_id}, auth)
-        conn.execute('INSERT INTO bindings VALUES (?,?,?,?) ON CONFLICT(op_id) '
-                     'DO UPDATE SET decision_row=excluded.decision_row',
-                     (op_id, case_id, digest, decision_id))
         if inject_failure:
             raise RuntimeError('injected failure before commit')
         return {'case_id':case_id, 'op_id':op_id, 'target':target, 'decision':decision,
@@ -361,8 +429,11 @@ def durable_result(db, case_id, op_id):
 def release(db, case_id, op_id):
     """Owner-side compensation. The grant's historical operation count remains consumed."""
     with _write(db) as conn:
-        count = conn.execute('UPDATE slots SET op_id=NULL,case_id=NULL WHERE case_id=? AND op_id=?',
-                             (case_id, op_id)).rowcount
-        if count:
-            _journal(conn, case_id, op_id, 'RELEASE', 'owner-compensation', {})
-        return bool(count)
+        slot = conn.execute('SELECT target FROM slots WHERE case_id=? AND op_id=?',
+                            (case_id, op_id)).fetchone()
+        if slot is None:
+            return False
+        _journal(conn, case_id, op_id, 'RELEASE', 'owner-compensation', {'target': slot['target']})
+        conn.execute('UPDATE slots SET op_id=NULL,case_id=NULL WHERE case_id=? AND op_id=?',
+                     (case_id, op_id))
+        return True

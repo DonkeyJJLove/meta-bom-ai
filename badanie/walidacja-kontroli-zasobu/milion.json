@@ -1,0 +1,37 @@
+{
+  "orders": {
+    "other -> other": 100000,
+    "prevented -> prevented": 87500,
+    "detected_after -> prevented": 12500
+  },
+  "reservation": {
+    "other -> other": 50000,
+    "prevented -> prevented": 75000,
+    "detected_after -> prevented": 12500,
+    "missed -> prevented": 12500
+  },
+  "m7": {
+    "other -> other": 50000,
+    "prevented -> prevented": 50000,
+    "detected_after -> prevented": 50000,
+    "missed -> prevented": 50000
+  },
+  "robots": {
+    "other -> other": 200000
+  },
+  "cyclometer": {
+    "other -> other": 150000
+  },
+  "witness": {
+    "other -> other": 8000,
+    "prevented -> prevented": 8000,
+    "detected_after -> prevented": 8000,
+    "missed -> prevented": 16000
+  },
+  "evidence_trace": {
+    "other -> other": 40000
+  },
+  "network_model": {
+    "other -> other": 20000
+  }
+}

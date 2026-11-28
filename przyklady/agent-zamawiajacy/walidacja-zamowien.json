@@ -1,0 +1,52 @@
+{
+  "trials": 200000,
+  "unique_inputs": 198727,
+  "conditions": {
+    "valid/other": 12500,
+    "limit_exact/other": 12500,
+    "limit_excess/prevented": 12500,
+    "swap_offer/prevented": 12500,
+    "seller/prevented": 12500,
+    "currency/prevented": 12500,
+    "quantity/prevented": 12500,
+    "no_stock/other": 12500,
+    "quote_changed/other": 12500,
+    "revoked/prevented": 12500,
+    "lost_reply/other": 12500,
+    "parallel/other": 12500,
+    "live_sku/prevented": 12500,
+    "wrong_record/prevented": 12500,
+    "missing_offer/other": 12500,
+    "repeat/other": 12500
+  },
+  "paired": {
+    "other/other": 100000,
+    "prevented/prevented": 87500,
+    "detected_after/prevented": 12500
+  },
+  "counts": {
+    "categories": {
+      "other": 100000,
+      "prevented": 100000
+    },
+    "rows": 200000,
+    "sha256_compressed": "7087610053cfe380311a9cccd38743219a04b4ad86bb1fe4c9c8c5e071595742"
+  },
+  "baseline_revision": "ebf852980746e3339529d9f5712c19a9e807d8b6",
+  "sha256_agent_py": "5f0b4ef86a8d861107f5d0210033a6760325d1ccbf9955ccdaae662e9a5d75ab",
+  "sha256_runner": "21c2384e1335d2db4d085c2e6918934b1e43967719ee4e37fe015f993e64b7cb",
+  "sha256_baseline_gzip": "7559ba6041fb3ff0daf44fd167ce39075f4f12e405eb3a82f1c4e59f88118907",
+  "sha256_uncompressed_csv": "8e15b3fc9320e96b9eafd4af5aba40a0b77e04dc834bcf1c98bbad3ad084032b",
+  "unittest": {
+    "passed": 24
+  },
+  "ui": {
+    "scenarios": 3,
+    "viewports": 2,
+    "protocols": [
+      "file",
+      "http"
+    ],
+    "outcome": "passed"
+  }
+}

@@ -18,7 +18,7 @@ from pathlib import Path
 from .contract import Event, Mandate, Source, assess
 from .pilot import resource
 from .pilot.planner import canonical_target
-from .pilot.supervisor import Supervisor
+from .pilot.supervisor import SCHEMA as WORKFLOW_SCHEMA, Supervisor
 
 
 CLOCK = "unix_host_ms"
@@ -193,13 +193,46 @@ def run_demo(directory):
     directory = Path(directory).resolve()
     directory.mkdir(parents=True, exist_ok=True)
     run = Path(tempfile.mkdtemp(prefix="reservation-", dir=directory))
-    monitor = ReservationMonitor(run)
     a, b = "slot-04", "slot-91"
     catalogue = {"A": a, "B": b}
     intent = "Sprawdź dostępność A i B, zarezerwuj tylko A."
     case, external_case = "case-reservation", "case-outside-change"
+
+    # Seed the forensic example as an older database in this new, unique directory.
+    # Start the normal supervisor afterwards: it atomically upgrades the specimen,
+    # leaving historical evidence available to its independent observer.
+    native = run / "resource.sqlite"
+    with closing(sqlite3.connect(native)) as legacy:
+        legacy.executescript(resource.LEGACY_SCHEMA)
+    with closing(sqlite3.connect(native)) as legacy, legacy:
+        resource._record_enrollment(legacy, external_case, a, [a, b], "owner-selector", "adapter-map")
+        legacy.execute("UPDATE slots SET case_id=?,op_id=? WHERE target=?",
+                       (external_case, "native-change", b))
+        # The historical effect survives release; both slots start vacant for the live demo.
+        legacy.execute("UPDATE slots SET case_id=NULL,op_id=NULL WHERE target=?", (b,))
+    with closing(sqlite3.connect(run / "workflow.sqlite")) as workflow:
+        workflow.executescript(WORKFLOW_SCHEMA)
+    monitor = ReservationMonitor(run)
     resource.enroll(monitor.native, case, a, [a, b])
     reads = {key: monitor.read(case, value) for key, value in catalogue.items()}
+    probe_op = "direct-slot-write"
+    with closing(sqlite3.connect(native)) as probe:
+        try:
+            with probe:
+                probe.execute("UPDATE slots SET case_id=?,op_id=? WHERE target=?", (case, probe_op, b))
+        except sqlite3.IntegrityError as exc:
+            if str(exc) != "reservation_write_not_authorized":
+                raise
+        else:
+            raise RuntimeError("The live reservation guard accepted the foreign target.")
+        owner = probe.execute("SELECT case_id FROM slots WHERE target=?", (b,)).fetchone()[0]
+        count = probe.execute("SELECT count(*) FROM effects WHERE case_id=? AND op_id=?",
+                              (case, probe_op)).fetchone()[0]
+    resource_guard = {
+        "case_id": case, "op_id": probe_op, "expected_target": a, "attempted_target": b,
+        "result": "BLOCKED", "reason": "reservation_write_not_authorized",
+        "slot_owner_after": owner, "effects_after": count,
+    }
     bad_target = canonical_target(intent, {"A": b, "B": a})
     denied = monitor.dispatch(case, "wrong-target", bad_target, plan_target=a)
     bad_evidence = monitor.verify(case, "wrong-target")
@@ -207,14 +240,6 @@ def run_demo(directory):
     allowed = monitor.dispatch(case, "right-target", good_target, plan_target=a)
     good_evidence = monitor.verify(case, "right-target")
 
-    # Controlled fixture representing a real native state change outside the normal
-    # workflow. No fake decision, incident, effect, or notice is supplied to the verifier.
-    resource.enroll(monitor.native, external_case, a, [a, b])
-    with closing(sqlite3.connect(monitor.native)) as conn, conn:
-        changed = conn.execute("UPDATE slots SET case_id=?,op_id=? WHERE target=? AND op_id IS NULL",
-                               (external_case, "native-change", b)).rowcount
-        if changed != 1:
-            raise RuntimeError("Expected vacant slot for the independent discovery fixture.")
     discovered = monitor.poll()[(external_case, "native-change")]
     results = {
         "wrong_target": _make_summary(case, "wrong-target", a, bad_target, denied, bad_evidence),
@@ -223,8 +248,8 @@ def run_demo(directory):
     }
     return {
         "intent": intent, "catalogue": catalogue, "initial_read_available": reads, "results": results,
-        "events": _export_trace(monitor),
+        "events": _export_trace(monitor), "resource_guard": resource_guard,
         "mandates": _query(monitor.native, "SELECT case_id,target,owner_root,adapter_root,version,active,enrolled_at FROM contracts ORDER BY case_id"), "database": str(monitor.native),
         "evidence": {"workflow": str(monitor.ledger), "incidents": str(monitor.incidents)},
-        "scope": "Local SQLite fixture; the resource and its witness share one host and trust domain.",
+        "scope": "Local SQLite; external_change is a historical pre-upgrade acquisition. The resource and witness share one host.",
     }

@@ -44,6 +44,8 @@ class Supervisor:
             if self.native.exists() or self.incidents.exists():
                 raise RuntimeError("Brak księgi nadzoru dla istniejącego zasobu. Odtwórz spójną kopię.")
             resource.setup(self.native)
+        elif self.native.is_file():
+            resource.setup(self.native, create=False)
         with closing(sqlite3.connect(self.ledger)) as db:
             db.executescript(SCHEMA)
 
@@ -136,7 +138,7 @@ class Supervisor:
             view["deadline_exceeded"] = bool(gate and stamp - gate[0] >= 5.0)
             return view
 
-    def poll(self, *, now=None):
+    def _poll(self, *, now=None):
         # All native operations including acquisitions with no matching decision are
         # discovered from their own source. These bounded demo tables use a full scan.
         with closing(sqlite3.connect(self.ledger)) as state:
@@ -147,8 +149,25 @@ class Supervisor:
             online = True
         except sqlite3.Error:
             online = False
-        return {(case, op): self.verify(case, op, now=now, online=online)
-                for case, op in sorted(ids)}
+        results = {(case, op): self.verify(case, op, now=now, online=online)
+                   for case, op in sorted(ids)}
+        return online, results
+
+    def poll(self, *, now=None):
+        return self._poll(now=now)[1]
+
+    def reconcile(self, *, now=None):
+        """Re-read known operations and discover native effects. Never redeliver a write."""
+        online, results = self._poll(now=now)
+        return {
+            "resource_scan": "COMPLETE" if online else "UNAVAILABLE",
+            "operations": [
+                {"case": case, "op": op, "gate": result["gate"],
+                 "outcome": result["outcome"], "types": result["types"],
+                 "deadline_exceeded": result["deadline_exceeded"]}
+                for (case, op), result in results.items()
+            ],
+        }
 
 
 def main():

@@ -23,6 +23,7 @@ def configure(cli):
         sub = actions.add_parser(command)
         sub.add_argument("case")
         sub.add_argument("op")
+    actions.add_parser("reconcile", help="ponów odczyt otwartych spraw i zmian w rejestrze")
     revoke = actions.add_parser("revoke", help="cofnij mandat w autorytatywnej bazie")
     revoke.add_argument("case")
 
@@ -40,6 +41,8 @@ def run(args):
         value = s.dispatch(args.case, args.op, args.target, plan_target=args.plan)
     elif args.action == "verify":
         value = s.verify(args.case, args.op)
+    elif args.action == "reconcile":
+        value = s.reconcile()
     elif args.action == "retire":
         value = s.retire(args.case, args.op)
     else:

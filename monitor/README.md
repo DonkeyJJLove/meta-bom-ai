@@ -1,6 +1,6 @@
 # Meta-BOM · monitor mandatu i skutku
 
-Lokalne wydanie 1.1.0 dla Pythona 3.10 lub nowszego. Działa bez sieci po rozpakowaniu. Rezerwacje zmieniają stan w lokalnej bazie demonstracyjnej SQLite. Adapter SO-101 pracuje pasywnie na zarejestrowanych ruchach. Wygenerowany panel HTML działa w przeglądarce bez serwera.
+Lokalne wydanie 1.2.0 dla Pythona 3.10 lub nowszego. Działa bez sieci po rozpakowaniu. Rezerwacje zmieniają stan w lokalnej bazie demonstracyjnej SQLite. Adapter SO-101 pracuje pasywnie na zarejestrowanych ruchach. Wygenerowany panel HTML działa w przeglądarce bez serwera.
 
 ## Uruchomienie
 
@@ -25,7 +25,7 @@ python start.py verify ŚCIEŻKA_DO_KATALOGU_PRZEBIEGU
 Możesz także zainstalować załączone koło Pythona w swoim środowisku wirtualnym. Pakiet wykonawczy korzysta wyłącznie z biblioteki standardowej. Uruchomienie po instalacji działa spoza katalogu źródłowego.
 
 ~~~sh
-python -m pip install --no-index dist/metabom_monitor-1.1.0-py3-none-any.whl
+python -m pip install --no-index dist/metabom_monitor-1.2.0-py3-none-any.whl
 python -m metabom_monitor demo
 python check.py --installed
 ~~~
@@ -54,6 +54,16 @@ W rezerwacji operator pozwala czytać A i B, lecz zapisać tylko A. Wykonawca sp
 W odtwarzaczu decyzja w chwili t korzysta z ręcznych oznaczeń sceny początkowej oraz cech obrazu dostępnych do chwili t. Wydanie zawiera pozycje szczęk wyekstrahowane z oryginalnego wideo, 21 268 próbek enkodera i karty obrazowe dla wszystkich 29 epizodów. Reguła alarmowa jest przeliczana przy odtwarzaniu. Oznaczenia kontaktu i oddzielny odczyt barwy obiektu na końcu zadania są łączone po obliczeniu alarmów. Polecenie explain ocenia zakres mandatu w danej klatce i zachowuje pierwszy alarm przy kolejnych odczytach. Otwierając zapis epizodu, rozróżnij hipotezę bieżącego celu, pierwszy alarm oraz retrospektywny dowód skutku. Budżet w panelu zmienia ocenę długości okna, a chwila alarmu pozostaje ta sama.
 
 Profil wykonawczy `meta-bom/monitor/1` opisuje adaptery SO-101 i SQLite. Referencyjny kontrakt rezerwacji i schemat badawczy `msc-meta-bom/1.0` są w profiles obok opisu bieżącego profilu. Profil wykonawczy zachowuje własny format zdarzeń i jawny opis wspólnych korzeni. Stan alarmu w pamięci komputera nie uruchamia STOP. W nagraniach brak pomiaru reakcji na tę komendę. Wynik „okno potwierdzone” mówi, że zarejestrowany odstęp czasowy osiągnął wybrany budżet.
+
+## Ponowny odczyt spraw po utracie obserwacji
+
+Z katalogu monitor wykonaj poniższe polecenie na istniejącym rejestrze. Monitor ponownie odczyta trwałe decyzje i skutki oraz odświeży stan blokad poszczególnych spraw. Operacje zasobu pozostają jednokrotne. Pole resource_scan określa dostępność rejestru w chwili skanowania. Każda sprawa otrzymuje własny wynik odczytu i stan blokady.
+
+~~~sh
+python start.py booking moja-baza reconcile
+~~~
+
+Instrukcja integracji czujników i kryteria HOLD przed chwytem są w [opisie kontroli chwytu](docs/kontrola-chwytu.md). Zestawienie prób aplikacji jest w [raporcie porównawczym](../badanie/walidacja-kontroli-zasobu/README.md).
 
 ## Odtworzenie od surowego obrazu
 

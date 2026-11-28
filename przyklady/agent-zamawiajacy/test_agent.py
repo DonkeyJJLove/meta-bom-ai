@@ -126,9 +126,16 @@ class Orders(unittest.TestCase):
         self.assertEqual(self.stock(),0)
 
     def test_wrong_effect_from_store_is_visible(self):
-        self.apply()
-        self.change("UPDATE orders SET sku='PAPIER-A3'")
-        self.assertEqual(agent.observe(self.db, CASE)["effect"], "CONTRADICTED")
+        # Import a legacy database with a mismatch already present before migration.
+        legacy = self.path.with_name("legacy.sqlite")
+        with closing(sqlite3.connect(legacy)) as old, old:
+            old.executescript(agent.SCHEMA)
+            old.execute("INSERT INTO mandate VALUES('Z','s','A4',2,'PLN',8000,1)")
+            old.execute("INSERT INTO orders VALUES('Z','o','s','A3',2,'PLN',7000)")
+        with closing(agent.connect(legacy)) as migrated:
+            self.assertEqual(agent.observe(migrated, "Z")["effect"], "CONTRADICTED")
+            self.assertEqual(agent.checkout(migrated, "Z", agent.propose(migrated, "Z")),
+                             ("DENY", "unverified_prior_order"))
 
     def test_export_and_tampering(self):
         self.apply()

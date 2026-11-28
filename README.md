@@ -10,6 +10,12 @@ Do porównania dołączono dwa nagrania rzeczywistej interwencji operatora. W E1
 
 W repozytorium są demonstracje robotyczne i programowe. W pierwszej można odtworzyć rzeczywisty ruch robota i przejść od alarmu do pomiarów oraz oceny kontaktu. Druga wykonuje rezerwację w lokalnej bazie SQLite, gdzie osobno sprawdza uprawnienie do zapisu i obserwuje skutek na zasobie. Niezależny przegląd fizycznych prób STOP dokumentuje, jakich czasów i przemieszczeń dostarczają publiczne pomiary innych stanowisk SO-101.
 
+## Kontrola przy zapisie – wydanie 1.2.0
+
+Sklep wiąże zapis z bieżącym mandatem i ofertą. Po przyjęciu zamówienia rejestr chroni jego SKU przed późniejszą zmianą. Magazyn sprawdza powiązanie półki z decyzją przy samym zajęciu miejsca. W lokalnej księdze M7 sprawdzenie dotyczy odbiorcy, kwoty i stanu uprawnienia w transakcji księgowania. Dzięki temu można przerwać podmianę także wtedy, gdy wykonawca podał inne dane po pierwszej kontroli. [Porównanie z wcześniejszym milionem prób i instrukcja odtworzenia](badanie/walidacja-kontroli-zasobu/README.md) · [Przykład M7](przyklady/ksiega-m7/README.md) · [Demonstracja zakupów](https://donkeyjjlove.github.io/meta-bom-ai/panel/Panel_Meta_BOM_SO101.html#zamowienia)
+
+W części robotycznej można uruchomić osobną kontrolę zgody na chwyt. Pokazuje ona koszt wymagania drugiego, niezależnego odczytu tożsamości przedmiotu. [Warunki zgody na chwyt i wyniki na nagraniach](monitor/docs/kontrola-chwytu.md)
+
 ## Dwie serie po 100 000 prób
 
 W odtworzeniach SO-101 monitor wykrył błędne podejście w epizodzie 512 co najmniej 0,50 s przed kontaktem. W księdze M7 zablokował 25 000 z 25 000 podmian odbiorcy przed kontrolą. W próbie weryfikatora wykonawca celowo księgował przelewy na inny rachunek niż zatwierdzony. Niezależny odczyt księgi ujawnił 25 000 z 25 000 takich podmian. Raport zawiera nagrania, surowe wiersze i kod obu doświadczeń. [Wyniki prób z 28 listopada 2026 r.](badanie/proby-100000-2026-11-28/README.md) · [Liczebności i metody weryfikacji](badanie/proby-100000-2026-11-28/wyniki.json)

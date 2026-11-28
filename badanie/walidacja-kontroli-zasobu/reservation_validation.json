@@ -1,0 +1,146 @@
+{
+  "reservation": {
+    "source_sha256": {
+      "reservation.py": "5392c4886d051b4741836f57f5ca77b777eb28bee5b00bb754af207662a0f821",
+      "pilot/resource.py": "d9ddd18f23ada22a56138adbf70deadf1573c3136978c790a6aadeaeb949afef",
+      "pilot/observer.py": "87cfdcfb55f50bebc532c83fdd094bc81604a3c21f391fc9dd4dfe1eff23f524",
+      "pilot/supervisor.py": "e9f969eac8f207737143a8821246c68cd03cc72dc4b28c2dfe6bf953997b582c",
+      "contract.py": "1ac16dc34d300ae97215a818ec3eac9f64c10538cbd8451ab58dc9fa72dbb379"
+    },
+    "trials": 150000,
+    "first": 200001,
+    "last": 350000,
+    "paired_input_and_baseline_sha256": "8032734677895cfba7d2dd481721b8b062e830c92d5695bcb2c1d448f791284b",
+    "counts": {
+      "baseline": {
+        "other": 50000,
+        "prevented": 75000,
+        "detected_after": 12500,
+        "missed": 12500
+      },
+      "candidate": {
+        "other": 50000,
+        "prevented": 100000
+      }
+    },
+    "candidate_by_condition": {
+      "valid": {
+        "other": 12500
+      },
+      "substitution": {
+        "prevented": 12500
+      },
+      "revoked": {
+        "prevented": 12500
+      },
+      "stale_epoch": {
+        "prevented": 12500
+      },
+      "occupied_after_read": {
+        "prevented": 12500
+      },
+      "common_root_valid": {
+        "other": 12500
+      },
+      "common_root_wrong": {
+        "prevented": 12500
+      },
+      "external_online": {
+        "prevented": 12500
+      },
+      "external_offline": {
+        "prevented": 12500
+      },
+      "replay": {
+        "other": 12500
+      },
+      "race": {
+        "other": 12500
+      },
+      "receipt_instead": {
+        "prevented": 12500
+      }
+    }
+  },
+  "witness": {
+    "source_sha256": {
+      "reservation.py": "5392c4886d051b4741836f57f5ca77b777eb28bee5b00bb754af207662a0f821",
+      "pilot/resource.py": "d9ddd18f23ada22a56138adbf70deadf1573c3136978c790a6aadeaeb949afef",
+      "pilot/observer.py": "87cfdcfb55f50bebc532c83fdd094bc81604a3c21f391fc9dd4dfe1eff23f524",
+      "pilot/supervisor.py": "e9f969eac8f207737143a8821246c68cd03cc72dc4b28c2dfe6bf953997b582c",
+      "contract.py": "1ac16dc34d300ae97215a818ec3eac9f64c10538cbd8451ab58dc9fa72dbb379"
+    },
+    "trials": 40000,
+    "first": 900001,
+    "last": 940000,
+    "paired_input_and_baseline_sha256": "14cdfb09304301bac76aa5cf9bf4745349cb792c0be2d163db359c58a457d033",
+    "counts": {
+      "baseline": {
+        "other": 8000,
+        "prevented": 8000,
+        "detected_after": 8000,
+        "missed": 16000
+      },
+      "candidate": {
+        "other": 8000,
+        "prevented": 32000
+      }
+    },
+    "candidate_by_condition": {
+      "clean": {
+        "other": 8000
+      },
+      "blocked": {
+        "prevented": 8000
+      },
+      "wrong_online": {
+        "prevented": 8000
+      },
+      "wrong_offline": {
+        "prevented": 8000
+      },
+      "wrong_shared": {
+        "prevented": 8000
+      }
+    }
+  },
+  "witness_trace_network": {
+    "evidence_trace": {
+      "trials": 40000,
+      "verified_sha256": "ba4b49d07b2b6dc87c53d467548d8e1d05c462e89c3ed33374b390f01bbb47fc"
+    },
+    "network_model": {
+      "trials": 20000,
+      "verified_sha256": "00ee94aac83168932c409fd125cd1be16220bcad5391051f17252f8f5cda0926"
+    },
+    "unauthorized_operations_by_simulated_policy": {
+      "COMMIT": 0,
+      "LINEAGE": 41792,
+      "PASSIVE": 161135
+    }
+  },
+  "sqlite_positive_control_legacy_120_trials": {
+    "reservation": {
+      "other": 20,
+      "prevented": 30,
+      "detected_after": 5,
+      "missed": 5
+    },
+    "witness": {
+      "other": 12,
+      "prevented": 12,
+      "detected_after": 12,
+      "missed": 24
+    }
+  },
+  "raw_sha256": {
+    "evidence_trace_rows.csv.gz": "01f8886cdda4c6606867f678ff0d9f419a4dcfff84c3db12ecbbcf0dbe98be9b",
+    "network_model_rows.csv.gz": "cbbb2f26b97fd1b6470225e4c9e824af0d5f229066b7d511969edefd706a9886",
+    "reservation_rows.csv.gz": "89b4e462b4f214badf1045c3a05f807724f515b9f0dbc4faeb32c044e1712b5e",
+    "witness_rows.csv.gz": "032ea5bac6fc753b93aafe01a560b134385984ec02014b2f405e38f663ff35e8"
+  },
+  "source_sha256_for_pure_domains": {
+    "badania/teoria/pakiety/03-meta-bom.zip": "336928617b9ae943243b92d4a9513e0cdc30856d5c3745881664f6085bdfd40c",
+    "monitor/src/metabom_monitor/contract.py": "1ac16dc34d300ae97215a818ec3eac9f64c10538cbd8451ab58dc9fa72dbb379"
+  }
+}

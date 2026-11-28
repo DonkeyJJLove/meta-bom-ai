@@ -1,0 +1,18 @@
+{
+  "reservation": {
+    "n": 150000,
+    "sha256_ids_scenarios_input_hash_baseline_verdict": "8032734677895cfba7d2dd481721b8b062e830c92d5695bcb2c1d448f791284b"
+  },
+  "witness": {
+    "n": 40000,
+    "sha256_ids_scenarios_input_hash_baseline_verdict": "14cdfb09304301bac76aa5cf9bf4745349cb792c0be2d163db359c58a457d033"
+  },
+  "evidence_trace": {
+    "n": 40000,
+    "sha256_ids_inputs_decisions_evidence": "ba4b49d07b2b6dc87c53d467548d8e1d05c462e89c3ed33374b390f01bbb47fc"
+  },
+  "network_model": {
+    "n": 20000,
+    "sha256_ids_inputs_decisions_evidence": "00ee94aac83168932c409fd125cd1be16220bcad5391051f17252f8f5cda0926"
+  }
+}
