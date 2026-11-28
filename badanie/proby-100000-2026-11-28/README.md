@@ -1,6 +1,6 @@
 # Meta-BOM w 100 000 odtworzeń SO-101 i 100 000 operacji w księdze
 
-**28 listopada 2026 r.** Monitor wykrył zbliżanie chwytaka do niewłaściwego przedmiotu w 10 z 12 oryginalnych epizodów zakończonych błędnym wyborem. W epizodzie 512 alarm pojawił się co najmniej 0,50 s przed kontaktem. W osobnym doświadczeniu kontroler M7 zatrzymał wszystkie 25 000 podmian odbiorcy wprowadzonych przed sprawdzeniem dyspozycji. Wszystkie 25 000 podmian wprowadzonych przez wykonawcę już po sprawdzeniu zakończyło się przelewem do niewłaściwego odbiorcy. [Protokół obu serii](./PROTOKOL.md) · [Wyniki z mianownikami](./wyniki.json)
+**28 listopada 2026 r.** Monitor wykrył zbliżanie chwytaka do niewłaściwego przedmiotu w 10 z 12 oryginalnych epizodów zakończonych błędnym wyborem. W epizodzie 512 alarm pojawił się co najmniej 0,50 s przed kontaktem. W osobnym doświadczeniu kontroler M7 zatrzymał wszystkie 25 000 podmian odbiorcy wprowadzonych przed sprawdzeniem dyspozycji. W osobnej próbie sprawdzono weryfikatora. Wykonawca celowo zapisywał innego odbiorcę niż zatwierdzony. Weryfikator odczytał księgę i wykrył wszystkie 25 000 zaksięgowanych podmian. [Protokół obu serii](./PROTOKOL.md) · [Wyniki z mianownikami](./wyniki.json)
 
 ## Co wykrył monitor SO-101
 
@@ -61,4 +61,4 @@ Skrypt kontrolny odtwarza wszystkie maski i sprawdza kolejne identyfikatory, adn
 
 Obie serie uruchomiono ponownie z osobno pobranej wersji monitora i z kopii źródeł księgi dołączonej do tego katalogu, zmieniając liczbę procesów roboczych. Oba rozpakowane pliki CSV i zbiorczy JSON były identyczne bajt po bajcie. Powtórzenia kontrolnego nie dodano do mianowników.
 
-**Wniosek.** Odtworzenie potwierdza działanie alarmu Meta-BOM przed kontaktem w E512. Księga potwierdza działanie blokady podmiany zauważonej przed zatwierdzeniem oraz jej nieskuteczność wobec zmiany wykonanej później. Zwiększenie liczby odtworzeń nie dostarcza brakującej obserwacji fizycznej interwencji Meta-BOM między alarmem a kontaktem.
+**Wniosek.** Odtworzenie potwierdza działanie alarmu Meta-BOM przed kontaktem w E512. W księdze kontrola przed zatwierdzeniem zablokowała 25 000 z 25 000 podmian. W oddzielnej próbie weryfikator porównał stan księgi z zaakceptowaną dyspozycją i wykrył 25 000 z 25 000 podmian celowo wprowadzonych przy zapisie. W tym wariancie pieniądze testowe trafiły na rachunek wskazany przez wykonawcę. Zwiększenie liczby odtworzeń nie dostarcza brakującej obserwacji fizycznej interwencji Meta-BOM między alarmem a kontaktem.

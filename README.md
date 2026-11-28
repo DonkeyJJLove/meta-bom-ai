@@ -12,7 +12,7 @@ W repozytorium są demonstracje robotyczne i programowe. W pierwszej można odtw
 
 ## Dwie serie po 100 000 prób
 
-W odtworzeniach SO-101 monitor wykrył błędne podejście w epizodzie 512 co najmniej 0,50 s przed kontaktem. W księdze M7 zablokował 25 000 z 25 000 podmian odbiorcy przed kontrolą. Po zmianie odbiorcy już przez wykonawcę 25 000 z 25 000 przelewów w tym wariancie trafiło na błędny rachunek. Raport zawiera nagrania, surowe wiersze i kod obu doświadczeń. [Wyniki prób z 28 listopada 2026 r.](badanie/proby-100000-2026-11-28/README.md) · [Liczebności i metody weryfikacji](badanie/proby-100000-2026-11-28/wyniki.json)
+W odtworzeniach SO-101 monitor wykrył błędne podejście w epizodzie 512 co najmniej 0,50 s przed kontaktem. W księdze M7 zablokował 25 000 z 25 000 podmian odbiorcy przed kontrolą. W próbie weryfikatora wykonawca celowo księgował przelewy na inny rachunek niż zatwierdzony. Niezależny odczyt księgi ujawnił 25 000 z 25 000 takich podmian. Raport zawiera nagrania, surowe wiersze i kod obu doświadczeń. [Wyniki prób z 28 listopada 2026 r.](badanie/proby-100000-2026-11-28/README.md) · [Liczebności i metody weryfikacji](badanie/proby-100000-2026-11-28/wyniki.json)
 
 ## Agent zamawiający
 
