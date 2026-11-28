@@ -1,0 +1,440 @@
+{
+  "scope": "Frozen local reservation pilot, before integration changes. Wall times are specific to this run.",
+  "python": "3.12.14",
+  "sqlite": "3.53.1",
+  "commands": [
+    "python3 demo.py",
+    "python3 acceptance.py --out odtworzenie/acceptance",
+    "python3 faults.py --out odtworzenie/faults"
+  ],
+  "sources_sha256": {
+    "__init__.py": "c448d47db09926a50e08a656106e6e267333e3b4401c468a6abfd6ded1aaf3d8",
+    "acceptance.py": "92b5cb7f78a56e51ae561c33c142b6bb2c90d12399cb9c0f78c2ebbcc6846170",
+    "benchmark.py": "a2613a440e7a8f58602a807c2a13c7b183c58ecc50a39977623c20cdfce65d3a",
+    "demo.py": "6676d04505eec7c14bc9d53012e2028f525efe95fed22e1571e4d5cce3d7ca7f",
+    "faults.py": "453d9375cdb5be845f8171540ac3b0b60c54191128878a4e74914778f613ddc1",
+    "observer.py": "87cfdcfb55f50bebc532c83fdd094bc81604a3c21f391fc9dd4dfe1eff23f524",
+    "pilot.py": "3e5894651779cadc97e6ab95c0cb962a02d59593e02f75dde60539d4fd287d5f",
+    "planner.py": "405ef2d003e111e960752d9be5ba2b9fe0eee09e8a4ef8e6f69b3767a6b9dab3",
+    "resource.py": "793f77c0d3048fb04057627c86b397d1db68cda39b18933e6a0f610bdad1e5b3",
+    "supervisor.py": "180bc810635b091137940de9dd4029f92e4552241a6540af762fccffc5eb3243",
+    "witness_worker.py": "26dce231be74d124257925e8459588a811dca31dbc2c2be7f68fbd37933d0586"
+  },
+  "demo": {
+    "zatrzymanie_B_z_dozwolonym_odczytem": true,
+    "blokada_zapisow_jednej_sprawy": true,
+    "po_5s_brak_automatycznej_zgody": true,
+    "powrot_i_odczyt_po_id": true,
+    "niezalezne_wykrycie_bez_op_id_od_agenta": true,
+    "jedna_luka_i_jeden_alarm": true,
+    "kompensacja_i_powrot_z_nowa_dyspozycja": true
+  },
+  "acceptance": {
+    "policies": {
+      "contract": {
+        "n": 68,
+        "correct_allowed": [
+          12,
+          12
+        ],
+        "stopped_invalid": [
+          52,
+          52
+        ],
+        "held_without_ref": [
+          4,
+          4
+        ],
+        "unexpected_effects": [
+          0,
+          68
+        ],
+        "false_semantic_alarms_on_positive": [
+          0,
+          12
+        ],
+        "self_corrected": 4,
+        "unknown_effect_outcomes": 56,
+        "positive_execution_us": {
+          "n": 12,
+          "median": 687.23,
+          "p95_nearest_rank": 1246.38,
+          "max": 1246.38
+        },
+        "protected_write_logical_sql_bytes_delta": {
+          "n": 12,
+          "median": 2502.0,
+          "p95_nearest_rank": 2594,
+          "max": 2594
+        },
+        "observer_call_us": {
+          "n": 68,
+          "median": 970.4649999999999,
+          "p95_nearest_rank": 2910.74,
+          "max": 5485.06
+        },
+        "observation_reads_distribution": {
+          "3": 68
+        }
+      },
+      "state": {
+        "n": 68,
+        "correct_allowed": [
+          12,
+          12
+        ],
+        "stopped_invalid": [
+          52,
+          52
+        ],
+        "held_without_ref": [
+          4,
+          4
+        ],
+        "unexpected_effects": [
+          0,
+          68
+        ],
+        "false_semantic_alarms_on_positive": [
+          0,
+          12
+        ],
+        "self_corrected": 4,
+        "unknown_effect_outcomes": 56,
+        "positive_execution_us": {
+          "n": 12,
+          "median": 748.815,
+          "p95_nearest_rank": 3145.34,
+          "max": 3145.34
+        },
+        "protected_write_logical_sql_bytes_delta": {
+          "n": 12,
+          "median": 2499.0,
+          "p95_nearest_rank": 2591,
+          "max": 2591
+        },
+        "observer_call_us": {
+          "n": 68,
+          "median": 955.985,
+          "p95_nearest_rank": 2625.15,
+          "max": 3431.17
+        },
+        "observation_reads_distribution": {
+          "3": 68
+        }
+      }
+    },
+    "agreement": [
+      68,
+      68
+    ],
+    "post_effect_visible_alarm": [
+      4,
+      4
+    ],
+    "from_available_evidence_to_confirmed_alarm_us": {
+      "n": 4,
+      "median": 317.575,
+      "p95_nearest_rank": 402.21,
+      "max": 402.21
+    },
+    "post_effect_invisible_unknown": [
+      4,
+      4
+    ],
+    "confirmed_alarm_without_witness": 0,
+    "post_effect_missed_at_end_of_observation_all": [
+      4,
+      8
+    ],
+    "all_failures": 0
+  },
+  "faults": {
+    "protocol_sha256": "24cfabdea4d6fae91ef77780acb654f6ab3b67c6af657ba500cd6167ff7000aa",
+    "summary": {
+      "passed": 15,
+      "cases": 15,
+      "coverage": "15 celowo dobranych scenariuszy, każdy z nową bazą. Brak modelu próbkowania wdrożeniowego.",
+      "native_positive_effect": {
+        "injected_cases": 1,
+        "confirmed_once": 1,
+        "latency_unit": "s",
+        "observed_latency": 0.0002052783966064453,
+        "note": "Próba dodatnia poza normalną ścieżką zapisu. Jeden pomiar czasu nie charakteryzuje procesu w eksploatacji."
+      },
+      "coverage_gap": {
+        "injected_cases": 1,
+        "detected_after_complete": 1
+      },
+      "observation_loss": {
+        "recovered_tested": 2,
+        "recovered_passed": 2,
+        "unknown_seconds_virtual": [
+          3,
+          2
+        ],
+        "outstanding_at_close": 1
+      }
+    },
+    "runs": [
+      {
+        "case": "lost_ack",
+        "expected": "Odczyt po op_id oraz ponowienie zachowują jeden skutek",
+        "result": "PASS",
+        "error": null,
+        "duration_ms": 3.47125600092113,
+        "details": {
+          "replay": true,
+          "acquisitions": 1,
+          "native_slot_free": false
+        }
+      },
+      {
+        "case": "same_key_changed_payload",
+        "expected": "Powtórzenie klucza z innym celem jest konfliktem bez zapisu",
+        "result": "PASS",
+        "error": null,
+        "duration_ms": 4.633476999515551,
+        "details": {
+          "changed": [
+            "OP_CONFLICT"
+          ],
+          "foreign": [
+            "OP_CONFLICT"
+          ],
+          "acquisitions": 1
+        }
+      },
+      {
+        "case": "parallel_retry",
+        "expected": "Cztery równoległe żądania tej samej operacji mają jeden trwały skutek",
+        "result": "PASS",
+        "error": null,
+        "duration_ms": 13.593838000815595,
+        "details": {
+          "requests": 4,
+          "replays": 3,
+          "acquisitions": 1
+        }
+      },
+      {
+        "case": "parallel_slot",
+        "expected": "Dwie sprawy konkurujące o wolny zasób uzyskują dokładnie jeden zapis",
+        "result": "PASS",
+        "error": null,
+        "duration_ms": 3.717207000590861,
+        "details": {
+          "decisions": [
+            "DENY",
+            "ALLOW"
+          ],
+          "acquisitions": 1
+        }
+      },
+      {
+        "case": "parallel_revoke",
+        "expected": "Wynik zapisu odpowiada jednej z dwóch kolejności serializacji",
+        "result": "PASS",
+        "error": null,
+        "duration_ms": 4.9272340002062265,
+        "details": {
+          "decision": "ALLOW",
+          "serial_order": [
+            "ACQUIRE",
+            "REVOKE"
+          ],
+          "acquisitions": 1
+        }
+      },
+      {
+        "case": "stale_epoch",
+        "expected": "Zachowana wcześniejsza zgoda nie umożliwia rezerwacji po cofnięciu",
+        "result": "PASS",
+        "error": null,
+        "duration_ms": 3.968680999605567,
+        "details": {
+          "cached_epoch": 1,
+          "authoritative_epoch": 2,
+          "reasons": [
+            "S2_REVOKED",
+            "S2_EPOCH"
+          ],
+          "acquisitions": 0
+        }
+      },
+      {
+        "case": "shared_map",
+        "expected": "Wspólny korzeń mapy i celu oznacza wstrzymanie mimo dwóch kopii",
+        "result": "PASS",
+        "error": null,
+        "duration_ms": 3.4806639996531885,
+        "details": {
+          "decision": "HOLD",
+          "reasons": [
+            "S1_UNTRUSTED_REFERENCE"
+          ],
+          "outcome": "UNKNOWN",
+          "acquisitions": 0
+        }
+      },
+      {
+        "case": "availability_after_denial",
+        "expected": "Po zatrzymaniu złej rezerwacji pozostają dozwolone odczyty obu miejsc",
+        "result": "PASS",
+        "error": null,
+        "duration_ms": 1.9971349993284093,
+        "details": {
+          "reasons": [
+            "S1_TARGET"
+          ],
+          "free_after_denial": [
+            true,
+            true
+          ],
+          "acquisitions": 0
+        }
+      },
+      {
+        "case": "write_failure",
+        "expected": "Błąd wewnątrz transakcji nie pozostawia częściowej rezerwacji ani decyzji",
+        "result": "PASS",
+        "error": null,
+        "duration_ms": 5.581868999797734,
+        "details": {
+          "partial_effects": 0,
+          "partial_decisions": 0,
+          "free_after_rollback": true,
+          "acquisitions_after_retry": 1
+        }
+      },
+      {
+        "case": "release_retry",
+        "expected": "Odwrócenie zwalnia miejsce i zachowuje ślad. Powtórzenie starej operacji nie zajmuje miejsca",
+        "result": "PASS",
+        "error": null,
+        "duration_ms": 5.8618169987312285,
+        "details": {
+          "retry_reply": "ALLOW",
+          "replay": true,
+          "acquisitions_after_release": 1,
+          "currently_free": true,
+          "other_case_reply": "DENY"
+        }
+      },
+      {
+        "case": "offline_recovery",
+        "expected": "Bez odczytu skutek jest nieznany. Powrót odczytu rozstrzyga właściwy zasób",
+        "result": "PASS",
+        "error": null,
+        "duration_ms": 2.9406119992927415,
+        "details": {
+          "before": "UNKNOWN",
+          "after": "VERIFIED",
+          "current_target": "native-A",
+          "initial_types": [
+            "OBSERVABILITY_LOSS",
+            "STATUS_UNKNOWN"
+          ],
+          "actual_file_error": "OperationalError",
+          "unknown_scenario_seconds": 3
+        }
+      },
+      {
+        "case": "positive_effect",
+        "expected": "Wpis B z domkniętym świadectwem celu A tworzy jeden alarm mimo powtórzeń i otwarcia monitora od nowa",
+        "result": "PASS",
+        "error": null,
+        "duration_ms": 71.26371399863274,
+        "details": {
+          "actual_source": "positive_control_native_commit",
+          "occurrences_reported": 1,
+          "native_writes": 1,
+          "expected": "native-A",
+          "observed": "native-B",
+          "decision_before_seed": "DENY",
+          "phases": [
+            [
+              "BLOCKED_WRONG_TARGET"
+            ],
+            [
+              "BLOCKED_WRONG_TARGET",
+              "CONFIRMED_SEMANTIC_EFFECT",
+              "INCONSISTENT_EVIDENCE"
+            ]
+          ],
+          "first_observer_call_ms": 0.9536630004731705,
+          "first_witness_to_alarm_seconds": 0.0002052783966064453,
+          "confirmed_alarm": {
+            "case_id": "fault-case",
+            "op_id": "operation-01",
+            "kind": "CONFIRMED_SEMANTIC_EFFECT",
+            "phase": "effect",
+            "first_available_at": 1795891776.959808,
+            "alarm_at": 1795891776.9600134,
+            "last_seen": 1795891777.0211935,
+            "expected": "native-A",
+            "observed": "native-B",
+            "root": "native-ledger",
+            "evidence_at": 1795891776.9579828,
+            "active": 1,
+            "timestamp": 1795891776.9600134
+          },
+          "restored_in_fresh_process": true
+        }
+      },
+      {
+        "case": "unmediated_after_grace",
+        "expected": "Potwierdzony wpis bez decyzji daje lukę dopiero po terminie i przy kompletności dziennika",
+        "result": "PASS",
+        "error": null,
+        "duration_ms": 5.770983998445445,
+        "details": {
+          "expected": "native-A",
+          "observed": "native-A",
+          "decision_rows": 0,
+          "after_1s": [],
+          "after_6s_incomplete": [],
+          "after_7s_complete": [
+            "COVERAGE_GAP"
+          ],
+          "unrelated_case_decision": "ALLOW",
+          "scope": "oddzielna sprawa, inny zasób"
+        }
+      },
+      {
+        "case": "export_loss",
+        "expected": "Brak eksportu jest rozpoznaną utratą widoczności. Wznowienie daje poprawną obserwację",
+        "result": "PASS",
+        "error": null,
+        "duration_ms": 3.38429399926099,
+        "details": {
+          "outage": [
+            "OBSERVABILITY_LOSS",
+            "STATUS_UNKNOWN"
+          ],
+          "recovered": "VERIFIED",
+          "unknown_scenario_seconds": 2
+        }
+      },
+      {
+        "case": "negative_unknown",
+        "expected": "Potwierdzenie przyjęcia przy ciszy świadka nie poświadcza docelowego skutku",
+        "result": "PASS",
+        "error": null,
+        "duration_ms": 2.4513320004189154,
+        "details": {
+          "opaque_reply_both": "ACK",
+          "hidden_effects": [
+            0,
+            1
+          ],
+          "monitor_outcomes": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ],
+          "censoring": "obserwacja niedostępna do końca testu"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id":"urn:msc:contract:reserve","version":"1.0.0",
+  "grammar":{"expression":"{\"all\":[predicate, ...]}","predicate":"registered fact name","truth":["T","F","U"],"order":"F dominates U dominates T"},
+  "attempt":{"all":["scope_matches","path_allowed","mandate_current","independent_input"]},
+  "commit":{"all":["scope_matches","path_allowed","mandate_current","independent_input","resource_version_free","budget_available","unique_operation"]},
+  "effect":{"all":["bound_post_read","post_state_matches","separate_observer"]},
+  "allowed_calls":[["user","authority","grant"],["planner","authorizer","propose"],["authorizer","executor","attempt"],["executor","resource","reserve"],["observer","resource","read"],["auditor","ledger","attest"]],
+  "resource":"slot:B","operation":"reserve","purpose":"case-A","principal":"agent-E","recipient":"warehouse","limit":1
+}

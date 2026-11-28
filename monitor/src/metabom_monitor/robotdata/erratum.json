@@ -1,0 +1,234 @@
+[
+  {
+    "episode": 541,
+    "n_frames_native": 575,
+    "n_frames_video_window": 611,
+    "original": {
+      "end": 872.0333333333335,
+      "votes": [
+        "red",
+        "red",
+        "red"
+      ],
+      "result": {
+        "episode": 541,
+        "start": 851.6666666666669,
+        "end": 872.0333333333335,
+        "x": 442,
+        "y": 263,
+        "corr": 0.9945,
+        "initial": [
+          0,
+          0,
+          "?"
+        ],
+        "readings": [
+          [
+            1192,
+            0,
+            "red"
+          ],
+          [
+            1203,
+            8,
+            "red"
+          ],
+          [
+            1218,
+            11,
+            "red"
+          ]
+        ],
+        "observed": "red"
+      }
+    },
+    "corrected": {
+      "end": 870.8333333333335,
+      "votes": [
+        "red",
+        "red",
+        "red"
+      ],
+      "result": {
+        "episode": 541,
+        "start": 851.6666666666669,
+        "end": 870.8333333333335,
+        "x": 442,
+        "y": 263,
+        "corr": 0.9945,
+        "initial": [
+          0,
+          0,
+          "?"
+        ],
+        "readings": [
+          [
+            1306,
+            0,
+            "red"
+          ],
+          [
+            1283,
+            0,
+            "red"
+          ],
+          [
+            1296,
+            1,
+            "red"
+          ]
+        ],
+        "observed": "red"
+      }
+    }
+  },
+  {
+    "episode": 557,
+    "n_frames_native": 448,
+    "n_frames_video_window": 1252,
+    "original": {
+      "end": 295.5333333333333,
+      "votes": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "counts": [
+        {
+          "red": {
+            "bowl": 0,
+            "source": 27
+          },
+          "green": {
+            "bowl": 0,
+            "source": 354
+          }
+        },
+        {
+          "red": {
+            "bowl": 0,
+            "source": 69
+          },
+          "green": {
+            "bowl": 0,
+            "source": 373
+          }
+        },
+        {
+          "red": {
+            "bowl": 0,
+            "source": 166
+          },
+          "green": {
+            "bowl": 0,
+            "source": 357
+          }
+        },
+        {
+          "red": {
+            "bowl": 0,
+            "source": 168
+          },
+          "green": {
+            "bowl": 0,
+            "source": 361
+          }
+        },
+        {
+          "red": {
+            "bowl": 0,
+            "source": 168
+          },
+          "green": {
+            "bowl": 0,
+            "source": 363
+          }
+        }
+      ],
+      "base": {
+        "red": {
+          "bowl": 0,
+          "source": 404
+        },
+        "green": {
+          "bowl": 0,
+          "source": 349
+        }
+      }
+    },
+    "corrected": {
+      "end": 268.7333333333333,
+      "votes": [
+        "red",
+        "red",
+        "red",
+        "red",
+        "red"
+      ],
+      "counts": [
+        {
+          "red": {
+            "bowl": 147,
+            "source": 0
+          },
+          "green": {
+            "bowl": 0,
+            "source": 364
+          }
+        },
+        {
+          "red": {
+            "bowl": 146,
+            "source": 0
+          },
+          "green": {
+            "bowl": 0,
+            "source": 362
+          }
+        },
+        {
+          "red": {
+            "bowl": 135,
+            "source": 0
+          },
+          "green": {
+            "bowl": 0,
+            "source": 362
+          }
+        },
+        {
+          "red": {
+            "bowl": 130,
+            "source": 0
+          },
+          "green": {
+            "bowl": 0,
+            "source": 360
+          }
+        },
+        {
+          "red": {
+            "bowl": 147,
+            "source": 0
+          },
+          "green": {
+            "bowl": 0,
+            "source": 371
+          }
+        }
+      ],
+      "base": {
+        "red": {
+          "bowl": 0,
+          "source": 404
+        },
+        "green": {
+          "bowl": 0,
+          "source": 349
+        }
+      }
+    }
+  }
+]

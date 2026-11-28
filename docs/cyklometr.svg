@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 930" width="1440" height="930" role="img" aria-labelledby="title desc"><title id="title">Jak cyklometr wykrył błędny wybór</title><desc id="desc">Dla epizodu 512 mandat wskazuje czerwoną temperówkę. Relacje na obrazie wskazują zieloną. Odrębny odczyt chwytaka pomaga ocenić fazę ruchu. Na osi chronologicznej pojawiają się alarm, odstęp i skutek kontaktu.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L9,5 L0,10 z" fill="#136657"/></marker></defs>
+<rect x="0" y="0" width="1440" height="930" rx="0" fill="#f9faf6" />
+<rect x="48" y="48" width="49" height="6" rx="0" fill="#136657" />
+<text x="48" y="107" fill="#162d32" font-family="DejaVu Sans, sans-serif" font-size="43" font-weight="bold">Jak cyklometr wykrył błędny wybór</text>
+<text x="49" y="151" fill="#3e585b" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="normal">SO-101, epizod 512. Dyspozycja wskazywała czerwoną temperówkę. W scenie znajdowała się również zielona.</text>
+<polyline fill="none" stroke="#136657" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" points="444,266 514,266" marker-end="url(#arrow)"/>
+<polyline fill="none" stroke="#136657" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" points="893,266 960,266" marker-end="url(#arrow)"/>
+<rect x="48" y="194" width="396" height="151" rx="12" fill="#ffffff" stroke="#a7b8b3" stroke-width="1.6"/>
+<text x="68" y="235" fill="#162d32" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold">Obraz i pozycje obiektów</text>
+<text x="68" y="269" fill="#3e585b" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="normal">Pozycję szczęk porównujemy</text>
+<text x="68" y="295" fill="#3e585b" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="normal">z położeniem kandydatów</text>
+<text x="68" y="321" fill="#3e585b" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="normal">oznaczonych w pierwszej klatce.</text>
+<rect x="516" y="194" width="377" height="151" rx="12" fill="#ffffff" stroke="#a7b8b3" stroke-width="1.6"/>
+<text x="536" y="235" fill="#162d32" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold">Trzy kolejne wskazania</text>
+<text x="536" y="269" fill="#3e585b" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="normal">W klatkach 114, 117 i 120</text>
+<text x="536" y="295" fill="#3e585b" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="normal">najbliższym zgodnym celem</text>
+<text x="536" y="321" fill="#3e585b" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="normal">jest zielona temperówka.</text>
+<rect x="962" y="194" width="430" height="151" rx="12" fill="#fff2dd" stroke="#a7b8b3" stroke-width="1.6"/>
+<text x="982" y="235" fill="#162d32" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold">Rozbieżność z mandatem</text>
+<text x="982" y="269" fill="#3e585b" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="normal">Zadano czerwony przedmiot.</text>
+<text x="982" y="295" fill="#3e585b" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="normal">Tor wskazuje zielony. Monitor</text>
+<text x="982" y="321" fill="#3e585b" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="normal">rejestruje alarm przy odtworzeniu.</text>
+<text x="48" y="411" fill="#162d32" font-family="DejaVu Sans, sans-serif" font-size="29" font-weight="bold">Co dokumentują kolejne klatki?</text>
+<text x="1072" y="410" fill="#3e585b" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="normal">Układ zdarzeń bez skali czasu</text>
+<polyline fill="none" stroke="#136657" stroke-width="3.1" stroke-linejoin="round" stroke-linecap="round" points="79,460 1348,460" marker-end="url(#arrow)"/>
+<circle cx="90" cy="460" r="10" fill="#9a4b12" stroke="#f9faf6" stroke-width="3"/>
+<circle cx="553" cy="460" r="10" fill="#136657" stroke="#f9faf6" stroke-width="3"/>
+<circle cx="1019" cy="460" r="10" fill="#136657" stroke="#f9faf6" stroke-width="3"/>
+<text x="70" y="520" fill="#162d32" font-family="DejaVu Sans, sans-serif" font-size="35" font-weight="bold">4,00 s</text>
+<text x="70" y="555" fill="#136657" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="bold">Klatka 120 · alarm</text>
+<text x="70" y="588" fill="#3e585b" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="normal">Chwytak zbliża się do zielonej</text>
+<text x="70" y="614" fill="#3e585b" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="normal">temperówki.</text>
+<text x="532" y="520" fill="#162d32" font-family="DejaVu Sans, sans-serif" font-size="35" font-weight="bold">4,50 s</text>
+<text x="532" y="555" fill="#136657" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="bold">Klatka 135 · odstęp</text>
+<text x="532" y="588" fill="#3e585b" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="normal">Na obrazie wciąż widać przerwę</text>
+<text x="532" y="614" fill="#3e585b" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="normal">między szczękami a przedmiotem.</text>
+<text x="996" y="520" fill="#162d32" font-family="DejaVu Sans, sans-serif" font-size="35" font-weight="bold">10,30 s</text>
+<text x="996" y="555" fill="#136657" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="bold">Klatka 309 · skutek kontaktu</text>
+<text x="996" y="588" fill="#3e585b" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="normal">Widać zmianę pozycji przedmiotu.</text>
+<text x="996" y="614" fill="#3e585b" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="normal">Pierwsze dotknięcie mogło</text>
+<text x="996" y="640" fill="#3e585b" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="normal">nastąpić wcześniej.</text>
+<text x="49" y="690" fill="#162d32" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="bold">Kolejne wskazania mają wspólne źródło</text>
+<rect x="48" y="714" width="641" height="130" rx="12" fill="#eef6f1" stroke="#a7b8b3" stroke-width="1.6"/>
+<rect x="713" y="714" width="679" height="130" rx="12" fill="#ffffff" stroke="#a7b8b3" stroke-width="1.6"/>
+<text x="70" y="749" fill="#136657" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="bold">Kamera stała</text>
+<text x="70" y="780" fill="#3e585b" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="normal">Trzy próbki z tej samej kamery sprawdzają trwałość</text>
+<text x="70" y="807" fill="#3e585b" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="normal">wskazania. Wszystkie dzielą błędy tego widoku.</text>
+<text x="736" y="749" fill="#136657" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="bold">Enkoder chwytaka</text>
+<text x="736" y="780" fill="#3e585b" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="normal">Osobny odczyt mierzy rozwarcie szczęk i pomaga</text>
+<text x="736" y="807" fill="#3e585b" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="normal">ocenić fazę ruchu. Kolor celu ustalono z obrazu.</text>
+<text x="49" y="893" fill="#162d32" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold">Udokumentowane wyprzedzenie ≥ 0,50 s. Czas do fizycznego STOP pozostaje niezmierzony.</text>
+</svg>

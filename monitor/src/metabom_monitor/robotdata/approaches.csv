@@ -1,0 +1,14 @@
+episode,first_operational_alarm_frame,predicted_resource,physical_relationship,evidence_from_trajectory
+510,249,red_can,same_approach,Chwytak zbliża się do czerwonej puszki; dalszy ruch przesuwa i podnosi tę puszkę. Sąsiednia temperówka pozostaje na blacie.
+511,129,red_can,same_approach,Ruch ku czerwonej puszce przechodzi w uchwycenie i przeniesienie jej.
+512,120,green_sharpener,same_approach,Zielona temperówka wchodzi między szczęki w toku tego samego podejścia. Następne poprawki chwytu dotyczą tego przedmiotu.
+518,,,no_alarm,Brak zakwalifikowanego alarmu o niewłaściwym przedmiocie.
+524,126,red_sharpener,same_approach,Czerwona temperówka przed otwartymi szczękami następnie wchodzi między nie i przemieszcza się z chwytakiem.
+532,189,red_can,same_approach,Ramię obniża się do czerwonej puszki między długopisem i niebieską puszką; czerwona puszka podąża za szczękami.
+533,252,yellow_pen,after_first_wrong_contact,Długopis już się odchylił we wcześniejszym zejściu (porównanie klatek 160–205). Alarm pojawia się podczas pauzy przy nim. Później następują kolejne podejścia i przeniesienie właściwej temperówki.
+535,195,blue_can,after_first_wrong_contact,Już przed alarmem niebieska puszka znajduje się przy szczękach; w chwili alarmu puszka przemieszcza się ze szczękami.
+536,,,no_alarm,Brak zakwalifikowanego alarmu o niewłaściwym przedmiocie.
+538,426,yellow_pen,other_approach,Na klatkach 381–426 szczęki nadal oddziałują na właściwą czerwoną puszkę. Następuje odsunięcie i otwarcie szczęk. Dopiero odrębne podejście prowadzi do fizycznego kontaktu z długopisem.
+539,105,red_sharpener,same_approach,Czerwona temperówka znajduje się przed otwartymi szczękami; ciągły ruch w jej stronę kończy się uchwyceniem.
+541,210,red_can,after_first_wrong_contact,Stała kamera pokazuje opuszczenie ramienia nad czerwoną puszką przed alarmem oraz dalsze podniesienie. Niespójna długość strumieni uniemożliwia użycie kamery nadgarstkowej do rozstrzygania czasu.
+544,135,red_can,same_approach,Ruch ku czerwonej puszce przechodzi w utrzymywanie i przeniesienie jej. Dokładnej chwili dotknięcia nie da się wyznaczyć z pojedynczego rzutu.

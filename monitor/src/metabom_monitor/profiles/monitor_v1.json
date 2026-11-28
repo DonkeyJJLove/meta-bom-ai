@@ -1,0 +1,11 @@
+{
+  "profile": "meta-bom/monitor/1",
+  "upstream_profile": "msc-meta-bom/1.0",
+  "adapters": {
+    "reservation": {"mode": "enforce-local-sqlite", "authority_binding": "enrolled case and stable slot checked at commit", "effect_witness": "read-only history in resource DB", "shared_failure_domain": "same SQLite host"},
+    "so101": {"mode": "passive-archive-replay", "authority_binding": "registered task object for episode", "intent_evidence": "calibrated middle camera and first-frame object map", "contact_reference": "retrospective review, excluded from online policy", "physical_stop_channel": null}
+  },
+  "timing": {"video_fps": 30, "monitor_stride_frames": 3, "unknown_never_counts_as_prevented": true},
+  "actuation": {"robot_commands": [], "default_budget_ms_for_reporting": 500},
+  "status": {"decision": ["ALLOW","HOLD","DENY"], "effect": ["VERIFIED","CONTRADICTED","UNKNOWN"]}
+}

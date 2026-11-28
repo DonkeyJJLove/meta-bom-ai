@@ -1,0 +1,10 @@
+{
+  "rows_per_cycle": 25,
+  "rounds": 15,
+  "cycles_per_round": 1000,
+  "median_ns_per_predicate_including_python_call_and_loop": {
+    "source_checked_gate": 594.17,
+    "plain_regulator_trusted_encoder": 630.16
+  },
+  "scope": "Cached scalar inputs only. No exposure, acquisition, detection, I/O, full Meta-BOM serialization, actuation or brake."
+}

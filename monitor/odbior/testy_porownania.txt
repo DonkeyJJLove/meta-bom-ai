@@ -1,0 +1,9 @@
+test_common_source_cannot_confirm (test_comparison.ComparisonTest.test_common_source_cannot_confirm) ... ok
+test_early_samples_and_missing_witness (test_comparison.ComparisonTest.test_early_samples_and_missing_witness) ... ok
+test_episode_universe_and_agreement (test_comparison.ComparisonTest.test_episode_universe_and_agreement) ... ok
+test_regulator_equivalence_with_threshold_and_disagreements (test_comparison.ComparisonTest.test_regulator_equivalence_with_threshold_and_disagreements) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK

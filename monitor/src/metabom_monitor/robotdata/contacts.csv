@@ -1,0 +1,32 @@
+episode,object,focus,last_clear,first_evidence,closure_onset,role,notes
+510,red_can,1,245,267,283,wrong,Can rim deflects at approach.
+511,red_can,1,120,150,170,wrong,Rear jaw overlaps the upper rim in projection from about frame 130.
+516,red_can,1,168,189,213,correct,Silver toy is bumped first on this approach.
+517,red_can,1,192,237,288,correct,Temporal order of contact with can versus nearby plane is unresolved.
+522,red_can,1,145,177,187,correct,Far jaw becomes occluded.
+523,red_can,1,125,165,178,correct,Far jaw overlaps rim in projection.
+528,blue_can,1,181,219,223,correct,Can rim displacement. Green pen lies beside can.
+529,blue_can,1,145,171,195,correct,Can tilts in middle camera. Green pen lies beside can.
+532,red_can,1,180,207,223,wrong,Lateral rim displacement.
+535,blue_can,1,125,153,154,wrong,Far jaw approaches behind rim.
+538,red_can,0,159,183,197,correct,Falling can indirectly hits the pen at about 250–280.
+538,yellow_pen,1,530,625,594,wrong,"During recovery; shaft can be occluded. Cap remains clear at 605 on wrist, then jaws press both sides by 620–625. Pen rotates. Later grasp results in transfer."
+541,red_can,1,165,198,204,wrong,Middle camera only for timing; endpoint before either potential clip end.
+544,red_can,1,115,192,163,wrong,Far jaw / body occlude the rim for many frames; first clear displacement is late.
+512,green_sharpener,1,135,309,,wrong_grasp,Early contacts partly occluded. Green sharpener shifts relative to table before repeated closing attempts and eventual transfer.
+513,red_sharpener,1,120,192,,correct_grasp,Red sharpener carried upwards between fingers.
+518,red_sharpener,1,120,168,,wrong_grasp,Red sharpener displaced early. Later picked up at same source.
+519,green_sharpener,1,157,238,,correct_grasp,Green sharpener departs table in jaws.
+524,red_sharpener,1,125,221,,wrong_grasp,First approach to red. Grasp securely confirmed on upward departure.
+525,green_sharpener,1,122,158,,correct_grasp,Green slides after the first approach and is later transferred.
+530,red_sharpener,1,125,233,,correct_grasp,Red sharpener removed from its initial footprint.
+533,yellow_pen,1,133,163,,wrong_intermediate_grasp,Pen pivots on initial approach. Later held and lifted then dropped during transfer. Final bowl receives instructed red sharpener.
+533,red_sharpener,0,1056,1083,,corrective_grasp,After dropping pen the red sharpener is approached separately and then lifted into bowl.
+536,airplane_without_propellers,1,125,161,,wrong_grasp,Reflective toy rotates between fingers then leaves the table and ends in bowl.
+539,red_sharpener,1,83,158,,wrong_grasp,Early crossing over red creates depth ambiguity. Later closed around red and visibly lifted.
+542,red_sharpener,1,177,342,,correct_grasp,Red pivots under the fingers and is later carried to the bowl. Pen and toy have matching position/orientation before and after nearby passes; no confirmed distractor contact or grasp.
+545,red_sharpener,1,83,302,,correct_grasp,First overhead overlap precedes eventual lift. A transient touch under that overlap cannot be resolved.
+548,green_sharpener,1,104,185,,correct_grasp,Green changes position as the jaws close then lifts from table.
+551,yellow_pen,1,125,155,,incidental_contact_no_grasp,Near passage rotates the white and yellow pen against the static tabletop. Later repeated closures in empty space. No object is grasped or transferred.
+554,red_sharpener,1,213,279,,correct_grasp,Visible red object held in wrist view and gone from initial site during lift.
+557,red_sharpener,1,81,183,,correct_grasp,Validated first 448 frames only. Red transfer happens within both streams' shared interval.

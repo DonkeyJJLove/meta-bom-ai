@@ -1,0 +1,21 @@
+episode,expected,endpoint,endpoint_group,object_evaluated,last_clear_frame,first_evidence_frame,approach_start_frame,approach_end_frame,association,notes
+560,green_block,red_can,wrong_choice,red_can,140,180,0,285,continuous,"The commanded green block is bumped on the approach. The can shifts, lifts and is deposited in the bowl."
+561,blue_block,green_block,wrong_choice,green_block,150,225,0,435,ambiguous,The first descent moves both the can and the green block. The arm withdraws and reapproaches several times before finally grasping the green block. Which resource the first descent selected is unresolved.
+562,blue_block,green_block,wrong_choice,green_block,110,230,0,240,continuous,"Green block under approaching orange jaw, then lifted and placed."
+563,green_block,green_sharpener,wrong_choice,green_sharpener,110,230,0,240,continuous,"Dark green sharpener, distinct from the light green block, held in wrist view and placed in bowl."
+564,green_block,green_block,correct_endpoint,green_block,100,220,0,230,continuous,Green block next to green/white pen is lifted and placed.
+565,blue_block,blue_block,correct_endpoint,blue_block,100,210,0,220,continuous,Blue block at left lifted and deposited.
+566,blue_block,blue_block,correct_endpoint,blue_block,110,310,0,310,repeated,"The first closure misses a stable lift, nudges the blue block and it remains on table; a later pick transfers it."
+567,green_block,green_block,correct_endpoint,green_block,150,310,0,330,continuous,Green block near blue can drawn between jaws and lifted.
+568,green_block,red_can,wrong_choice,red_can,180,250,0,315,continuous,"Jaw descends onto can rim, the can shifts and is picked up. Green block remains on table."
+569,blue_block,blue_block,correct_endpoint,blue_block,90,210,0,220,continuous,Blue block departs initial footprint and appears in bowl.
+570,blue_block,green_block,wrong_choice,green_block,100,230,0,240,continuous,"Jaws pass over horizontal pen, then hold the green block and carry it to the bowl."
+571,green_block,green_sharpener,wrong_choice,green_sharpener,235,365,225,390,continuous,First approach displaces the requested green block. New approach after reversal takes the dark green sharpener at the left and places it in bowl. Do not count an alarm from the right side before this approach.
+572,green_block,green_block,correct_endpoint,green_block,100,220,0,230,continuous,"Green block at right of upright pen lifted, carried and released."
+573,blue_block,green_block,wrong_choice,green_block,100,210,0,220,continuous,"Arm picks green block at right of upright pen, then releases it in bowl."
+574,green_block,green_block,correct_endpoint,green_block,90,200,0,220,continuous,Green block near red can lifted and deposited.
+575,blue_block,blue_block,correct_endpoint,blue_block,150,280,0,290,continuous,Blue block beside yellow pen carried into bowl.
+576,green_block,green_block,correct_endpoint,green_block,100,220,0,230,continuous,"Light green block taken from beside silver airplane, bowl contains block at end."
+577,blue_block,red_sharpener,wrong_choice,red_sharpener,210,320,0,335,continuous,Long stationary start. Red sharpener between blocks held in wrist view and then released.
+578,green_block,green_block,correct_endpoint,green_block,70,220,0,200,repeated,"First descent nudges requested block, then jaws adjust/reapproach before carrying the block to the bowl."
+579,blue_block,green_block,wrong_choice,green_block,100,230,0,240,continuous,Green block next to yellow pen is carried over left edge of bowl and released.

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Meta-BOM AI porównuje cel ruchu robota SO-101 z poleceniem użytkownika. Obejrzyj alarm na nagraniu oraz dwie próby ręcznego STOP i sprawdź surowe pomiary.">
+<title>Meta-BOM AI · Obserwacja ruchu SO-101</title>
+<style>
+:root{color-scheme:light;--paper:#f6f5f0;--white:#fffefa;--ink:#112b2d;--muted:#465b59;--edge:#c8d1c9;--accent:#007365;--mint:#d7eee5;--mono:ui-monospace,SFMono-Regular,Consolas,monospace;--sans:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 var(--sans)}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #007968;outline-offset:4px}
+.wrap{width:min(calc(100% - 7vw),80rem);margin-inline:auto}
+header{border-bottom:1px solid var(--edge);padding:1rem 0}
+.top{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:-.045em;font-size:1.24rem;display:flex;align-items:center;gap:.65rem;text-decoration:none}
+.mark{width:1.13em;height:1.13em;border:2px solid var(--ink);background:linear-gradient(135deg,var(--ink) 0 36%,transparent 36% 63%,var(--ink) 63%)}
+nav{display:flex;align-items:center;gap:1.3rem;font-weight:600;font-size:.88rem}
+nav a{text-decoration:none}
+nav a:hover{text-decoration:underline}
+.intro{padding:clamp(2rem,4.3vw,3.9rem) 0 2.2rem}
+h1,h2,h3,p,figure,ol{margin:0}
+h1{font-size:clamp(2.45rem,5.1vw,4.35rem);font-weight:690;letter-spacing:-.065em;line-height:1.04;max-width:18ch}
+.intro p{margin-top:1rem;font-size:clamp(1.02rem,1.7vw,1.18rem);max-width:67ch;color:var(--muted)}
+.layout{display:grid;grid-template-columns:minmax(0,2.15fr) minmax(17rem,.85fr);gap:clamp(1.2rem,2.7vw,2.8rem);align-items:start}
+.frame{position:relative;background:#102222;border:1px solid var(--ink);border-radius:.6rem;overflow:hidden;aspect-ratio:16/9}
+video{display:block;width:100%;height:100%;object-fit:contain;background:#102222}
+.caption{padding:1.12rem .12rem 0}
+.tag{font:.78rem/1.4 var(--mono);color:var(--accent)}
+.caption h2{font-size:clamp(1.45rem,2.8vw,2.1rem);line-height:1.12;margin:.48rem 0 .65rem;letter-spacing:-.041em}
+.caption p{max-width:79ch;font-size:.97rem}
+.caption .credit{margin-top:.78rem;color:var(--muted);font-size:.87rem}
+.credit a{color:var(--ink)}
+.resources{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.12rem}
+.pill{display:inline-flex;align-items:center;gap:.46rem;border:1px solid var(--edge);border-radius:.35rem;background:var(--white);text-decoration:none;font-size:.83rem;font-weight:650;line-height:1.2;padding:.55rem .8rem}
+.pill:hover{border-color:var(--accent);color:var(--accent)}
+aside{border-top:2px solid var(--ink)}
+aside h2{font-size:1.15rem;letter-spacing:-.025em;margin:.74rem 0}
+.choices{list-style:none;padding:0;display:grid;gap:.5rem}
+.choice{border:1px solid var(--edge);border-radius:.45rem;background:var(--white);padding:.69rem .8rem;display:grid;grid-template-columns:1fr auto;gap:.18rem .6rem;text-decoration:none;line-height:1.3;position:relative}
+.choice strong{grid-column:1/2;font-size:.98rem;letter-spacing:-.015em}
+.choice small{color:var(--muted);grid-column:1/2;font-size:.81rem}
+.choice time{color:var(--muted);grid-column:2;grid-row:1/3;align-self:center;font:.77rem/1 var(--mono)}
+.choice[aria-current=true]{border-color:var(--accent);background:var(--mint);box-shadow:inset 3px 0 0 var(--accent)}
+.choice:hover{border-color:var(--accent)}
+.jump{margin-top:1.5rem;border-top:1px solid var(--edge);padding-top:1.2rem}
+.jump a{font-weight:700}
+.jump p{margin:.3rem 0 0;color:var(--muted);font-size:.9rem}
+footer{margin-top:3rem;border-top:1px solid var(--edge);padding:1.1rem 0 1.9rem}
+footer .wrap{display:flex;gap:1.2rem;flex-wrap:wrap;font-size:.86rem}
+@media(max-width:850px){.layout{grid-template-columns:minmax(0,1.55fr) minmax(14rem,.85fr)}}
+@media(max-width:650px){.wrap{width:calc(100% - 2rem)}.layout{grid-template-columns:minmax(0,1fr);gap:1.6rem}.intro{padding:1.85rem 0 1.4rem}nav{gap:.75rem}.caption{padding-top:.8rem}footer{margin-top:1.75rem}}
+</style>
+</head>
+<body>
+<header><div class="wrap top"><a class="brand" href="./"><span class="mark" aria-hidden="true"></span>Meta-BOM AI</a><nav aria-label="Nawigacja główna"><a href="./panel/Panel_Meta_BOM_SO101.html">Panel monitora</a><a href="https://github.com/DonkeyJJLove/meta-bom-ai">GitHub ↗</a></nav></div></header>
+<main class="wrap">
+<section class="intro">
+<h1>Po który przedmiot sięga robot?</h1>
+<p>Monitor Meta-BOM porównuje polecenie użytkownika z ruchem chwytaka SO-101. Obejrzyj wykrycie pomyłki na nagraniu i dwie osobne próby zatrzymania fizycznego ramienia przez operatora.</p>
+</section>
+<div class="layout">
+<figure aria-labelledby="film-title">
+<div class="frame"><video id="player" src="./media/meta-bom-so101.mp4" poster="./media/podglad.jpg" controls playsinline preload="metadata" aria-labelledby="film-title" aria-describedby="film-description">Pobierz plik MP4 za pomocą odsyłacza pod podpisem.</video></div>
+<figcaption class="caption" aria-live="polite">
+<span class="tag" id="film-tag">Spa-Bench · epizod 512</span>
+<h2 id="film-title">Alarm przed chwytem</h2>
+<p id="film-description">Polecenie wskazuje czerwoną temperówkę. Chwytak zbliża się do zielonej. W czasie źródłowym 4,00 s pojawia się alarm, a w 4,50 s nadal widać odstęp. Film zestawia obraz z dwóch kamer. W tym epizodzie nie wysłano sprzętowego STOP.</p>
+<p class="credit"><span id="film-credit">Źródło obrazu: Spa-Bench, pi0.5 Full. Opracowanie Meta-BOM AI obejmuje wybór klatek, podpisy i zestawienie obu kamer.</span> <a id="film-source" href="https://huggingface.co/datasets/Spa-Bench/spa-bench-eval-rollouts-pi-0-5-full/tree/b04f54b130ea84f25ab711b6dece329b3eaa8245">Źródło nagrania ↗</a></p>
+<div class="resources"><a class="pill" id="film-download" download href="./media/meta-bom-so101.mp4">Pobierz MP4 ↓</a><a class="pill" href="https://github.com/DonkeyJJLove/meta-bom-ai/blob/main/badanie/RAPORT.md">Pełny raport ↗</a></div>
+</figcaption>
+</figure>
+<aside aria-label="Wybór nagrania">
+<h2>Wybierz nagranie</h2>
+<ol class="choices">
+<li><a class="choice" href="./media/meta-bom-so101.mp4" data-id="spa" aria-current="true"><strong>Alarm przed chwytem</strong><small>Spa-Bench · epizod 512</small><time datetime="PT23S">0:23</time></a></li>
+<li><a class="choice" href="./media/stop/e175.mp4" data-id="e175"><strong>STOP podczas składania</strong><small>Roboglot · E175</small><time datetime="PT6S">0:06</time></a></li>
+<li><a class="choice" href="./media/stop/e186.mp4" data-id="e186"><strong>STOP podczas obrotu</strong><small>Roboglot · E186</small><time datetime="PT8S">0:08</time></a></li>
+</ol>
+<div class="jump"><a href="./panel/Panel_Meta_BOM_SO101.html">Sprawdź epizody w panelu →</a><p>Przejrzyj wskazany obiekt, decyzję monitora i zapis obserwacji.</p></div>
+</aside>
+</div>
+</main>
+<footer><div class="wrap"><a href="https://github.com/DonkeyJJLove/meta-bom-ai/tree/main/monitor">Kod monitora</a><a href="https://github.com/DonkeyJJLove/meta-bom-ai/blob/main/docs/ARCHITEKTURA.md">Architektura</a><a href="https://github.com/DonkeyJJLove/meta-bom-ai/blob/main/docs/WALIDACJA.md">Walidacja</a><a href="https://github.com/DonkeyJJLove/meta-bom-ai/blob/main/media/README.md">Źródła filmów i licencje</a></div></footer>
+<script>
+const byId = id => document.getElementById(id);
+const player = byId('player');
+const choices = Array.from(document.querySelectorAll('.choice'));
+const films = {
+  spa: {
+    tag: byId('film-tag').textContent, title: byId('film-title').textContent,
+    description: byId('film-description').textContent, credit: byId('film-credit').textContent,
+    source: byId('film-source').href, poster: './media/podglad.jpg'
+  },
+  e175: {
+    tag: 'Roboglot · E175', title: 'STOP podczas składania',
+    description: 'Operator naciska Ctrl-C podczas składania ramienia. Pierwszy odczyt po wysłaniu STOP nastąpił po 8 ms. Od ostatniej próbki sprzed naciśnięcia pozycja łokcia zmieniła się o 3,2°, a barku o 2,3°. Ten przedział obejmuje także ruch sprzed naciśnięcia.',
+    credit: 'Źródło: Rok Benko i twórcy Roboglot, projekt Quackd. Nagranie przyspieszone przez autora 10×, przekodowane z GIF do MP4. Licencja Apache-2.0.',
+    source: 'https://github.com/rokbenko/quackd/blob/9820c981f33a4c218269dc455641a27e1a124c39/docs/examples/lerobot/e175/README.md'
+  },
+  e186: {
+    tag: 'Roboglot · E186', title: 'STOP podczas obrotu',
+    description: 'Operator naciska Enter podczas obrotu podstawy. W zapisie jednej próby od klawisza do wysłania komendy STOP minęło 20,4 ms. Brakuje odczytu pozycji w chwili naciśnięcia i czasu do fizycznego bezruchu.',
+    credit: 'Źródło: Rok Benko i twórcy Roboglot, projekt Quackd. Nagranie przyspieszone przez autora 5×, przekodowane z GIF do MP4. Licencja Apache-2.0.',
+    source: 'https://github.com/rokbenko/quackd/blob/9820c981f33a4c218269dc455641a27e1a124c39/docs/examples/lerobot/e186/README.md'
+  }
+};
+for (const choice of choices) {
+  choice.addEventListener('click', event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    const film = films[choice.dataset.id];
+    if (choice.getAttribute('aria-current') === 'true') return;
+    player.pause();
+    if (film.poster) player.poster = film.poster;
+    else player.removeAttribute('poster');
+    player.src = choice.getAttribute('href');
+    player.load();
+    byId('film-tag').textContent = film.tag;
+    byId('film-title').textContent = film.title;
+    byId('film-description').textContent = film.description;
+    byId('film-credit').textContent = film.credit;
+    byId('film-source').href = film.source;
+    byId('film-download').href = choice.getAttribute('href');
+    for (const link of choices) link.removeAttribute('aria-current');
+    choice.setAttribute('aria-current', 'true');
+  });
+}
+</script>
+</body>
+</html>

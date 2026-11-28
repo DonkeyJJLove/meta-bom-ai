@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "metabom-monitor"
+version = "1.0.0"
+description = "Lokalny monitor mandatu i skutku z odtwarzaniem pomiarów SO-101"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+metabom-monitor = "metabom_monitor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+namespaces = false
+
+[tool.setuptools.package-data]
+metabom_monitor = ["profiles/*.json"]
+"metabom_monitor.robotdata" = ["*.json", "*.csv", "*.gz", "*.jpg", "*.sha256", "*.md", "*.txt"]

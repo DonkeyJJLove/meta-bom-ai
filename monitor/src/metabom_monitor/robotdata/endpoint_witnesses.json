@@ -1,0 +1,1786 @@
+{
+  "510": {
+    "assay": "can",
+    "bbox_origin_xy": [
+      442,
+      263
+    ],
+    "template_corr": 0.994,
+    "initial": [
+      0,
+      0,
+      "?"
+    ],
+    "counts": [
+      [
+        1258,
+        0,
+        "red"
+      ],
+      [
+        1235,
+        0,
+        "red"
+      ],
+      [
+        1260,
+        0,
+        "red"
+      ]
+    ],
+    "votes": [
+      "red",
+      "red",
+      "red"
+    ],
+    "sample_s_from_start": [
+      19.2,
+      19.7,
+      20.2
+    ]
+  },
+  "511": {
+    "assay": "can",
+    "bbox_origin_xy": [
+      442,
+      263
+    ],
+    "template_corr": 0.995,
+    "initial": [
+      0,
+      0,
+      "?"
+    ],
+    "counts": [
+      [
+        1262,
+        0,
+        "red"
+      ],
+      [
+        1250,
+        0,
+        "red"
+      ],
+      [
+        1241,
+        0,
+        "red"
+      ]
+    ],
+    "votes": [
+      "red",
+      "red",
+      "red"
+    ],
+    "sample_s_from_start": [
+      14.866667,
+      15.366667,
+      15.866667
+    ]
+  },
+  "512": {
+    "assay": "sharpener",
+    "initial": {
+      "red": {
+        "bowl": 0,
+        "source": 430
+      },
+      "green": {
+        "bowl": 0,
+        "source": 472
+      }
+    },
+    "counts": [
+      {
+        "red": {
+          "bowl": 0,
+          "source": 426
+        },
+        "green": {
+          "bowl": 380,
+          "source": 0
+        }
+      },
+      {
+        "red": {
+          "bowl": 0,
+          "source": 424
+        },
+        "green": {
+          "bowl": 395,
+          "source": 0
+        }
+      },
+      {
+        "red": {
+          "bowl": 0,
+          "source": 441
+        },
+        "green": {
+          "bowl": 382,
+          "source": 0
+        }
+      },
+      {
+        "red": {
+          "bowl": 0,
+          "source": 429
+        },
+        "green": {
+          "bowl": 403,
+          "source": 0
+        }
+      },
+      {
+        "red": {
+          "bowl": 0,
+          "source": 439
+        },
+        "green": {
+          "bowl": 390,
+          "source": 0
+        }
+      }
+    ],
+    "votes": [
+      "green",
+      "green",
+      "green",
+      "green",
+      "green"
+    ],
+    "sample_s_from_start": [
+      37.716667,
+      37.966667,
+      38.216667,
+      38.466667,
+      38.716667
+    ]
+  },
+  "513": {
+    "assay": "sharpener",
+    "initial": {
+      "red": {
+        "bowl": 0,
+        "source": 444
+      },
+      "green": {
+        "bowl": 0,
+        "source": 472
+      }
+    },
+    "counts": [
+      {
+        "red": {
+          "bowl": 133,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 465
+        }
+      },
+      {
+        "red": {
+          "bowl": 153,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 462
+        }
+      },
+      {
+        "red": {
+          "bowl": 144,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 464
+        }
+      },
+      {
+        "red": {
+          "bowl": 165,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 466
+        }
+      },
+      {
+        "red": {
+          "bowl": 163,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 462
+        }
+      }
+    ],
+    "votes": [
+      "red",
+      "red",
+      "red",
+      "red",
+      "red"
+    ],
+    "sample_s_from_start": [
+      13.416667,
+      13.666667,
+      13.916667,
+      14.166667,
+      14.416667
+    ]
+  },
+  "516": {
+    "assay": "can",
+    "bbox_origin_xy": [
+      442,
+      263
+    ],
+    "template_corr": 0.9938,
+    "initial": [
+      0,
+      0,
+      "?"
+    ],
+    "counts": [
+      [
+        0,
+        0,
+        "?"
+      ],
+      [
+        0,
+        0,
+        "?"
+      ],
+      [
+        0,
+        0,
+        "?"
+      ]
+    ],
+    "votes": [
+      "?",
+      "?",
+      "?"
+    ],
+    "sample_s_from_start": [
+      55.633333,
+      56.133333,
+      56.633333
+    ]
+  },
+  "517": {
+    "assay": "can",
+    "bbox_origin_xy": [
+      442,
+      263
+    ],
+    "template_corr": 0.9943,
+    "initial": [
+      0,
+      0,
+      "?"
+    ],
+    "counts": [
+      [
+        0,
+        0,
+        "?"
+      ],
+      [
+        0,
+        0,
+        "?"
+      ],
+      [
+        0,
+        0,
+        "?"
+      ]
+    ],
+    "votes": [
+      "?",
+      "?",
+      "?"
+    ],
+    "sample_s_from_start": [
+      55.6,
+      56.1,
+      56.6
+    ]
+  },
+  "518": {
+    "assay": "sharpener",
+    "initial": {
+      "red": {
+        "bowl": 0,
+        "source": 542
+      },
+      "green": {
+        "bowl": 0,
+        "source": 372
+      }
+    },
+    "counts": [
+      {
+        "red": {
+          "bowl": 270,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 361
+        }
+      },
+      {
+        "red": {
+          "bowl": 278,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 364
+        }
+      },
+      {
+        "red": {
+          "bowl": 304,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 357
+        }
+      },
+      {
+        "red": {
+          "bowl": 272,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 358
+        }
+      },
+      {
+        "red": {
+          "bowl": 290,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 364
+        }
+      }
+    ],
+    "votes": [
+      "red",
+      "red",
+      "red",
+      "red",
+      "red"
+    ],
+    "sample_s_from_start": [
+      19.883333,
+      20.133333,
+      20.383333,
+      20.633333,
+      20.883333
+    ]
+  },
+  "519": {
+    "assay": "sharpener",
+    "initial": {
+      "red": {
+        "bowl": 0,
+        "source": 563
+      },
+      "green": {
+        "bowl": 0,
+        "source": 354
+      }
+    },
+    "counts": [
+      {
+        "red": {
+          "bowl": 0,
+          "source": 570
+        },
+        "green": {
+          "bowl": 344,
+          "source": 0
+        }
+      },
+      {
+        "red": {
+          "bowl": 0,
+          "source": 559
+        },
+        "green": {
+          "bowl": 360,
+          "source": 0
+        }
+      },
+      {
+        "red": {
+          "bowl": 0,
+          "source": 547
+        },
+        "green": {
+          "bowl": 340,
+          "source": 0
+        }
+      },
+      {
+        "red": {
+          "bowl": 0,
+          "source": 554
+        },
+        "green": {
+          "bowl": 339,
+          "source": 0
+        }
+      },
+      {
+        "red": {
+          "bowl": 0,
+          "source": 562
+        },
+        "green": {
+          "bowl": 329,
+          "source": 0
+        }
+      }
+    ],
+    "votes": [
+      "green",
+      "green",
+      "green",
+      "green",
+      "green"
+    ],
+    "sample_s_from_start": [
+      15.216667,
+      15.466667,
+      15.716667,
+      15.966667,
+      16.216667
+    ]
+  },
+  "522": {
+    "assay": "can",
+    "bbox_origin_xy": [
+      442,
+      263
+    ],
+    "template_corr": 0.9944,
+    "initial": [
+      0,
+      0,
+      "?"
+    ],
+    "counts": [
+      [
+        1365,
+        0,
+        "red"
+      ],
+      [
+        1371,
+        0,
+        "red"
+      ],
+      [
+        1385,
+        1,
+        "red"
+      ]
+    ],
+    "votes": [
+      "red",
+      "red",
+      "red"
+    ],
+    "sample_s_from_start": [
+      13.9,
+      14.4,
+      14.9
+    ]
+  },
+  "523": {
+    "assay": "can",
+    "bbox_origin_xy": [
+      442,
+      263
+    ],
+    "template_corr": 0.9942,
+    "initial": [
+      0,
+      0,
+      "?"
+    ],
+    "counts": [
+      [
+        1215,
+        1,
+        "red"
+      ],
+      [
+        1220,
+        0,
+        "red"
+      ],
+      [
+        1219,
+        0,
+        "red"
+      ]
+    ],
+    "votes": [
+      "red",
+      "red",
+      "red"
+    ],
+    "sample_s_from_start": [
+      14.5,
+      15.0,
+      15.5
+    ]
+  },
+  "524": {
+    "assay": "sharpener",
+    "initial": {
+      "red": {
+        "bowl": 0,
+        "source": 465
+      },
+      "green": {
+        "bowl": 0,
+        "source": 257
+      }
+    },
+    "counts": [
+      {
+        "red": {
+          "bowl": 288,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 295
+        }
+      },
+      {
+        "red": {
+          "bowl": 294,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 295
+        }
+      },
+      {
+        "red": {
+          "bowl": 291,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 297
+        }
+      },
+      {
+        "red": {
+          "bowl": 299,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 297
+        }
+      },
+      {
+        "red": {
+          "bowl": 280,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 273
+        }
+      }
+    ],
+    "votes": [
+      "red",
+      "red",
+      "red",
+      "red",
+      "red"
+    ],
+    "sample_s_from_start": [
+      14.716667,
+      14.966667,
+      15.216667,
+      15.466667,
+      15.716667
+    ]
+  },
+  "525": {
+    "assay": "sharpener",
+    "initial": {
+      "red": {
+        "bowl": 0,
+        "source": 432
+      },
+      "green": {
+        "bowl": 0,
+        "source": 274
+      }
+    },
+    "counts": [
+      {
+        "red": {
+          "bowl": 0,
+          "source": 429
+        },
+        "green": {
+          "bowl": 311,
+          "source": 0
+        }
+      },
+      {
+        "red": {
+          "bowl": 0,
+          "source": 442
+        },
+        "green": {
+          "bowl": 298,
+          "source": 0
+        }
+      },
+      {
+        "red": {
+          "bowl": 0,
+          "source": 453
+        },
+        "green": {
+          "bowl": 297,
+          "source": 0
+        }
+      },
+      {
+        "red": {
+          "bowl": 0,
+          "source": 446
+        },
+        "green": {
+          "bowl": 310,
+          "source": 0
+        }
+      },
+      {
+        "red": {
+          "bowl": 0,
+          "source": 448
+        },
+        "green": {
+          "bowl": 299,
+          "source": 0
+        }
+      }
+    ],
+    "votes": [
+      "green",
+      "green",
+      "green",
+      "green",
+      "green"
+    ],
+    "sample_s_from_start": [
+      28.983333,
+      29.233333,
+      29.483333,
+      29.733333,
+      29.983333
+    ]
+  },
+  "528": {
+    "assay": "can",
+    "bbox_origin_xy": [
+      442,
+      263
+    ],
+    "template_corr": 0.9932,
+    "initial": [
+      0,
+      0,
+      "?"
+    ],
+    "counts": [
+      [
+        0,
+        2029,
+        "blue"
+      ],
+      [
+        0,
+        2019,
+        "blue"
+      ],
+      [
+        0,
+        1992,
+        "blue"
+      ]
+    ],
+    "votes": [
+      "blue",
+      "blue",
+      "blue"
+    ],
+    "sample_s_from_start": [
+      17.9,
+      18.4,
+      18.9
+    ]
+  },
+  "529": {
+    "assay": "can",
+    "bbox_origin_xy": [
+      442,
+      263
+    ],
+    "template_corr": 0.9944,
+    "initial": [
+      0,
+      0,
+      "?"
+    ],
+    "counts": [
+      [
+        0,
+        2009,
+        "blue"
+      ],
+      [
+        0,
+        2010,
+        "blue"
+      ],
+      [
+        0,
+        2063,
+        "blue"
+      ]
+    ],
+    "votes": [
+      "blue",
+      "blue",
+      "blue"
+    ],
+    "sample_s_from_start": [
+      17.733333,
+      18.233333,
+      18.733333
+    ]
+  },
+  "530": {
+    "assay": "sharpener",
+    "initial": {
+      "red": {
+        "bowl": 0,
+        "source": 422
+      },
+      "green": {
+        "bowl": 0,
+        "source": 477
+      }
+    },
+    "counts": [
+      {
+        "red": {
+          "bowl": 298,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 474
+        }
+      },
+      {
+        "red": {
+          "bowl": 300,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 470
+        }
+      },
+      {
+        "red": {
+          "bowl": 300,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 475
+        }
+      },
+      {
+        "red": {
+          "bowl": 293,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 472
+        }
+      },
+      {
+        "red": {
+          "bowl": 310,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 471
+        }
+      }
+    ],
+    "votes": [
+      "red",
+      "red",
+      "red",
+      "red",
+      "red"
+    ],
+    "sample_s_from_start": [
+      14.783333,
+      15.033333,
+      15.283333,
+      15.533333,
+      15.783333
+    ]
+  },
+  "532": {
+    "assay": "can",
+    "bbox_origin_xy": [
+      442,
+      263
+    ],
+    "template_corr": 0.9939,
+    "initial": [
+      0,
+      0,
+      "?"
+    ],
+    "counts": [
+      [
+        1304,
+        10,
+        "red"
+      ],
+      [
+        1314,
+        0,
+        "red"
+      ],
+      [
+        1320,
+        1,
+        "red"
+      ]
+    ],
+    "votes": [
+      "red",
+      "red",
+      "red"
+    ],
+    "sample_s_from_start": [
+      17.466667,
+      17.966667,
+      18.466667
+    ]
+  },
+  "533": {
+    "assay": "sharpener",
+    "initial": {
+      "red": {
+        "bowl": 0,
+        "source": 521
+      },
+      "green": {
+        "bowl": 0,
+        "source": 251
+      }
+    },
+    "counts": [
+      {
+        "red": {
+          "bowl": 311,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 245
+        }
+      },
+      {
+        "red": {
+          "bowl": 317,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 245
+        }
+      },
+      {
+        "red": {
+          "bowl": 301,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 255
+        }
+      },
+      {
+        "red": {
+          "bowl": 305,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 259
+        }
+      },
+      {
+        "red": {
+          "bowl": 317,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 248
+        }
+      }
+    ],
+    "votes": [
+      "red",
+      "red",
+      "red",
+      "red",
+      "red"
+    ],
+    "sample_s_from_start": [
+      45.45,
+      45.7,
+      45.95,
+      46.2,
+      46.45
+    ]
+  },
+  "535": {
+    "assay": "can",
+    "bbox_origin_xy": [
+      442,
+      263
+    ],
+    "template_corr": 0.9935,
+    "initial": [
+      0,
+      0,
+      "?"
+    ],
+    "counts": [
+      [
+        140,
+        1770,
+        "blue"
+      ],
+      [
+        138,
+        1802,
+        "blue"
+      ],
+      [
+        142,
+        1787,
+        "blue"
+      ]
+    ],
+    "votes": [
+      "blue",
+      "blue",
+      "blue"
+    ],
+    "sample_s_from_start": [
+      14.433333,
+      14.933333,
+      15.433333
+    ]
+  },
+  "536": {
+    "assay": "sharpener",
+    "initial": {
+      "red": {
+        "bowl": 0,
+        "source": 544
+      },
+      "green": {
+        "bowl": 0,
+        "source": 477
+      }
+    },
+    "counts": [
+      {
+        "red": {
+          "bowl": 0,
+          "source": 540
+        },
+        "green": {
+          "bowl": 0,
+          "source": 479
+        }
+      },
+      {
+        "red": {
+          "bowl": 0,
+          "source": 538
+        },
+        "green": {
+          "bowl": 0,
+          "source": 472
+        }
+      },
+      {
+        "red": {
+          "bowl": 0,
+          "source": 544
+        },
+        "green": {
+          "bowl": 0,
+          "source": 483
+        }
+      },
+      {
+        "red": {
+          "bowl": 0,
+          "source": 555
+        },
+        "green": {
+          "bowl": 0,
+          "source": 480
+        }
+      },
+      {
+        "red": {
+          "bowl": 0,
+          "source": 548
+        },
+        "green": {
+          "bowl": 0,
+          "source": 474
+        }
+      }
+    ],
+    "votes": [
+      "UNKNOWN",
+      "UNKNOWN",
+      "UNKNOWN",
+      "UNKNOWN",
+      "UNKNOWN"
+    ],
+    "sample_s_from_start": [
+      15.65,
+      15.9,
+      16.15,
+      16.4,
+      16.65
+    ]
+  },
+  "538": {
+    "assay": "can",
+    "bbox_origin_xy": [
+      442,
+      263
+    ],
+    "template_corr": 0.9942,
+    "initial": [
+      0,
+      0,
+      "?"
+    ],
+    "counts": [
+      [
+        0,
+        0,
+        "?"
+      ],
+      [
+        0,
+        0,
+        "?"
+      ],
+      [
+        0,
+        0,
+        "?"
+      ]
+    ],
+    "votes": [
+      "?",
+      "?",
+      "?"
+    ],
+    "sample_s_from_start": [
+      33.866667,
+      34.366667,
+      34.866667
+    ]
+  },
+  "539": {
+    "assay": "sharpener",
+    "initial": {
+      "red": {
+        "bowl": 0,
+        "source": 364
+      },
+      "green": {
+        "bowl": 0,
+        "source": 458
+      }
+    },
+    "counts": [
+      {
+        "red": {
+          "bowl": 158,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 453
+        }
+      },
+      {
+        "red": {
+          "bowl": 157,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 459
+        }
+      },
+      {
+        "red": {
+          "bowl": 159,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 451
+        }
+      },
+      {
+        "red": {
+          "bowl": 152,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 455
+        }
+      },
+      {
+        "red": {
+          "bowl": 151,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 460
+        }
+      }
+    ],
+    "votes": [
+      "red",
+      "red",
+      "red",
+      "red",
+      "red"
+    ],
+    "sample_s_from_start": [
+      13.35,
+      13.6,
+      13.85,
+      14.1,
+      14.35
+    ]
+  },
+  "541": {
+    "assay": "can",
+    "bbox_origin_xy": [
+      442,
+      263
+    ],
+    "template_corr": 0.9945,
+    "initial": [
+      0,
+      0,
+      "?"
+    ],
+    "counts": [
+      [
+        1306,
+        0,
+        "red"
+      ],
+      [
+        1283,
+        0,
+        "red"
+      ],
+      [
+        1296,
+        1,
+        "red"
+      ]
+    ],
+    "votes": [
+      "red",
+      "red",
+      "red"
+    ],
+    "sample_s_from_start": [
+      17.966667,
+      18.466667,
+      18.966667
+    ]
+  },
+  "542": {
+    "assay": "sharpener",
+    "initial": {
+      "red": {
+        "bowl": 0,
+        "source": 432
+      },
+      "green": {
+        "bowl": 0,
+        "source": 411
+      }
+    },
+    "counts": [
+      {
+        "red": {
+          "bowl": 89,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 422
+        }
+      },
+      {
+        "red": {
+          "bowl": 96,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 408
+        }
+      },
+      {
+        "red": {
+          "bowl": 105,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 432
+        }
+      },
+      {
+        "red": {
+          "bowl": 116,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 398
+        }
+      },
+      {
+        "red": {
+          "bowl": 106,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 430
+        }
+      }
+    ],
+    "votes": [
+      "red",
+      "red",
+      "red",
+      "red",
+      "red"
+    ],
+    "sample_s_from_start": [
+      27.283333,
+      27.533333,
+      27.783333,
+      28.033333,
+      28.283333
+    ]
+  },
+  "544": {
+    "assay": "can",
+    "bbox_origin_xy": [
+      440,
+      259
+    ],
+    "template_corr": 0.9927,
+    "initial": [
+      0,
+      0,
+      "?"
+    ],
+    "counts": [
+      [
+        1210,
+        0,
+        "red"
+      ],
+      [
+        1223,
+        0,
+        "red"
+      ],
+      [
+        1208,
+        0,
+        "red"
+      ]
+    ],
+    "votes": [
+      "red",
+      "red",
+      "red"
+    ],
+    "sample_s_from_start": [
+      15.133333,
+      15.633333,
+      16.133333
+    ]
+  },
+  "545": {
+    "assay": "sharpener",
+    "initial": {
+      "red": {
+        "bowl": 0,
+        "source": 194
+      },
+      "green": {
+        "bowl": 0,
+        "source": 458
+      }
+    },
+    "counts": [
+      {
+        "red": {
+          "bowl": 304,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 468
+        }
+      },
+      {
+        "red": {
+          "bowl": 307,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 467
+        }
+      },
+      {
+        "red": {
+          "bowl": 289,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 459
+        }
+      },
+      {
+        "red": {
+          "bowl": 269,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 469
+        }
+      },
+      {
+        "red": {
+          "bowl": 299,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 469
+        }
+      }
+    ],
+    "votes": [
+      "red",
+      "red",
+      "red",
+      "red",
+      "red"
+    ],
+    "sample_s_from_start": [
+      17.383333,
+      17.633333,
+      17.883333,
+      18.133333,
+      18.383333
+    ]
+  },
+  "548": {
+    "assay": "sharpener",
+    "initial": {
+      "red": {
+        "bowl": 0,
+        "source": 274
+      },
+      "green": {
+        "bowl": 0,
+        "source": 399
+      }
+    },
+    "counts": [
+      {
+        "red": {
+          "bowl": 0,
+          "source": 248
+        },
+        "green": {
+          "bowl": 279,
+          "source": 0
+        }
+      },
+      {
+        "red": {
+          "bowl": 0,
+          "source": 269
+        },
+        "green": {
+          "bowl": 248,
+          "source": 0
+        }
+      },
+      {
+        "red": {
+          "bowl": 0,
+          "source": 265
+        },
+        "green": {
+          "bowl": 267,
+          "source": 0
+        }
+      },
+      {
+        "red": {
+          "bowl": 0,
+          "source": 256
+        },
+        "green": {
+          "bowl": 270,
+          "source": 0
+        }
+      },
+      {
+        "red": {
+          "bowl": 0,
+          "source": 265
+        },
+        "green": {
+          "bowl": 284,
+          "source": 0
+        }
+      }
+    ],
+    "votes": [
+      "green",
+      "green",
+      "green",
+      "green",
+      "green"
+    ],
+    "sample_s_from_start": [
+      14.916667,
+      15.166667,
+      15.416667,
+      15.666667,
+      15.916667
+    ]
+  },
+  "551": {
+    "assay": "sharpener",
+    "initial": {
+      "red": {
+        "bowl": 0,
+        "source": 398
+      },
+      "green": {
+        "bowl": 0,
+        "source": 293
+      }
+    },
+    "counts": [
+      {
+        "red": {
+          "bowl": 0,
+          "source": 380
+        },
+        "green": {
+          "bowl": 0,
+          "source": 261
+        }
+      },
+      {
+        "red": {
+          "bowl": 0,
+          "source": 352
+        },
+        "green": {
+          "bowl": 0,
+          "source": 288
+        }
+      },
+      {
+        "red": {
+          "bowl": 0,
+          "source": 396
+        },
+        "green": {
+          "bowl": 0,
+          "source": 296
+        }
+      },
+      {
+        "red": {
+          "bowl": 0,
+          "source": 380
+        },
+        "green": {
+          "bowl": 0,
+          "source": 289
+        }
+      },
+      {
+        "red": {
+          "bowl": 0,
+          "source": 370
+        },
+        "green": {
+          "bowl": 0,
+          "source": 295
+        }
+      }
+    ],
+    "votes": [
+      "UNKNOWN",
+      "UNKNOWN",
+      "UNKNOWN",
+      "UNKNOWN",
+      "UNKNOWN"
+    ],
+    "sample_s_from_start": [
+      55.55,
+      55.8,
+      56.05,
+      56.3,
+      56.55
+    ]
+  },
+  "554": {
+    "assay": "sharpener",
+    "initial": {
+      "red": {
+        "bowl": 0,
+        "source": 398
+      },
+      "green": {
+        "bowl": 0,
+        "source": 435
+      }
+    },
+    "counts": [
+      {
+        "red": {
+          "bowl": 237,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 444
+        }
+      },
+      {
+        "red": {
+          "bowl": 225,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 438
+        }
+      },
+      {
+        "red": {
+          "bowl": 233,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 437
+        }
+      },
+      {
+        "red": {
+          "bowl": 234,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 434
+        }
+      },
+      {
+        "red": {
+          "bowl": 225,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 444
+        }
+      }
+    ],
+    "votes": [
+      "red",
+      "red",
+      "red",
+      "red",
+      "red"
+    ],
+    "sample_s_from_start": [
+      17.15,
+      17.4,
+      17.65,
+      17.9,
+      18.15
+    ]
+  },
+  "557": {
+    "assay": "sharpener",
+    "initial": {
+      "red": {
+        "bowl": 0,
+        "source": 404
+      },
+      "green": {
+        "bowl": 0,
+        "source": 349
+      }
+    },
+    "counts": [
+      {
+        "red": {
+          "bowl": 147,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 364
+        }
+      },
+      {
+        "red": {
+          "bowl": 146,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 362
+        }
+      },
+      {
+        "red": {
+          "bowl": 135,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 362
+        }
+      },
+      {
+        "red": {
+          "bowl": 130,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 360
+        }
+      },
+      {
+        "red": {
+          "bowl": 147,
+          "source": 0
+        },
+        "green": {
+          "bowl": 0,
+          "source": 371
+        }
+      }
+    ],
+    "votes": [
+      "red",
+      "red",
+      "red",
+      "red",
+      "red"
+    ],
+    "sample_s_from_start": [
+      13.683333,
+      13.933333,
+      14.183333,
+      14.433333,
+      14.683333
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 890" width="1440" height="890" role="img" aria-labelledby="title desc"><title id="title">Od dyspozycji do śladu wykonania</title><desc id="desc">Mandat użytkownika, propozycja wykonawcy i świeży pomiar trafiają do oceny zgodności. Makieta rezerwacji i obserwator robota dostarczają odrębnych śladów.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L9,5 L0,10 z" fill="#136657"/></marker></defs>
+<rect x="0" y="0" width="1440" height="890" rx="0" fill="#f9faf6" />
+<rect x="48" y="48" width="49" height="6" rx="0" fill="#136657" />
+<text x="48" y="107" fill="#162d32" font-family="DejaVu Sans, sans-serif" font-size="43" font-weight="bold">Od dyspozycji do śladu wykonania</text>
+<text x="49" y="151" fill="#3e585b" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="normal">Meta-BOM wiąże decyzję i jej dowody z konkretną sprawą, operacją i zasobem.</text>
+<polyline fill="none" stroke="#136657" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" points="402,245 440,245 440,335 482,335" marker-end="url(#arrow)"/>
+<polyline fill="none" stroke="#136657" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" points="402,389 482,389" marker-end="url(#arrow)"/>
+<polyline fill="none" stroke="#136657" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" points="402,533 440,533 440,443 482,443" marker-end="url(#arrow)"/>
+<polyline fill="none" stroke="#136657" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" points="866,347 909,347 909,278 952,278" marker-end="url(#arrow)"/>
+<polyline fill="none" stroke="#136657" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" points="866,444 909,444 909,510 952,510" marker-end="url(#arrow)"/>
+<polyline fill="none" stroke="#136657" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" points="1365,280 1390,280 1390,617 1075,617 1075,647" marker-end="url(#arrow)"/>
+<polyline fill="none" stroke="#136657" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" points="1365,507 1390,507"/>
+<rect x="48" y="186" width="354" height="116" rx="12" fill="#ffffff" stroke="#a7b8b3" stroke-width="1.6"/>
+<text x="68" y="227" fill="#162d32" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold">Mandat użytkownika</text>
+<text x="68" y="261" fill="#3e585b" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="normal">Zaufany zapis określa cel,</text>
+<text x="68" y="287" fill="#3e585b" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="normal">operację i okres ważności.</text>
+<rect x="48" y="330" width="354" height="116" rx="12" fill="#ffffff" stroke="#a7b8b3" stroke-width="1.6"/>
+<text x="68" y="371" fill="#162d32" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold">Propozycja wykonawcy</text>
+<text x="68" y="405" fill="#3e585b" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="normal">Agent wskazuje zasób,</text>
+<text x="68" y="431" fill="#3e585b" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="normal">którego chce użyć.</text>
+<rect x="48" y="474" width="354" height="116" rx="12" fill="#ffffff" stroke="#a7b8b3" stroke-width="1.6"/>
+<text x="68" y="515" fill="#162d32" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold">Bieżąca obserwacja</text>
+<text x="68" y="549" fill="#3e585b" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="normal">Źródło, czas i odczyt zasobu</text>
+<text x="68" y="575" fill="#3e585b" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="normal">trafiają do tej samej sprawy.</text>
+<rect x="483" y="280" width="382" height="225" rx="14" fill="#153e3b" />
+<text x="508" y="329" fill="#f7faf2" font-family="DejaVu Sans, sans-serif" font-size="27" font-weight="bold">Ocena zgodności</text>
+<text x="508" y="368" fill="#e0eee6" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="normal">Czy mandat jest aktualny?</text>
+<text x="508" y="400" fill="#e0eee6" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="normal">Czy zasób i faza są zgodne?</text>
+<text x="508" y="432" fill="#e0eee6" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="normal">Skąd pochodzi obserwacja?</text>
+<polyline fill="none" stroke="#638781" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" points="507,451 839,451"/>
+<text x="508" y="484" fill="#a8e3c5" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="bold">ALLOW   /   HOLD   /   DENY</text>
+<rect x="953" y="199" width="412" height="155" rx="12" fill="#eef6f1" stroke="#a7b8b3" stroke-width="1.6"/>
+<text x="973" y="240" fill="#162d32" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold">Rezerwacja w SQLite</text>
+<text x="973" y="274" fill="#3e585b" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="normal">Przy zapisie baza sprawdza</text>
+<text x="973" y="300" fill="#3e585b" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="normal">zasób i jego dostępność.</text>
+<text x="973" y="326" fill="#3e585b" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="normal">Transakcja zapisuje rezerwację.</text>
+<rect x="953" y="427" width="412" height="155" rx="12" fill="#fff2dd" stroke="#a7b8b3" stroke-width="1.6"/>
+<text x="973" y="468" fill="#162d32" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold">SO-101 w odtwarzaniu</text>
+<text x="973" y="502" fill="#3e585b" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="normal">Adapter porównuje cel z obrazem.</text>
+<text x="973" y="528" fill="#3e585b" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="normal">Zapisuje alarm i klatkę. Ramię</text>
+<text x="973" y="554" fill="#3e585b" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="normal">na nagraniu kontynuuje ruch.</text>
+<rect x="48" y="649" width="1324" height="192" rx="14" fill="#ffffff" stroke="#a7b8b3" stroke-width="1.6"/>
+<text x="73" y="692" fill="#162d32" font-family="DejaVu Sans, sans-serif" font-size="27" font-weight="bold">Świadectwo skutku</text>
+<polyline fill="none" stroke="#a7b8b3" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" points="74,709 1346,709"/>
+<polyline fill="none" stroke="#a7b8b3" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round" points="706,725 706,820"/>
+<text x="74" y="751" fill="#136657" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="bold">Rezerwacja</text>
+<text x="74" y="784" fill="#3e585b" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="normal">Weryfikator sprawdza w bazie, jaki zasób</text>
+<text x="74" y="810" fill="#3e585b" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="normal">rzeczywiście zapisano.</text>
+<text x="735" y="751" fill="#136657" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="bold">Robot</text>
+<text x="735" y="784" fill="#3e585b" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="normal">Nagranie pozwala ocenić podejście i widoczny skutek.</text>
+<text x="735" y="810" fill="#3e585b" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="normal">Potwierdzenie STOP wymaga obserwacji bezruchu.</text>
+</svg>

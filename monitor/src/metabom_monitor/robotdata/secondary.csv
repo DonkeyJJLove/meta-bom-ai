@@ -1,0 +1,8 @@
+episode,object,event,last_clear_frame,first_contact_evidence_frame,closure_candidate_frame,effect,confidence,notes
+516,airplane_without_propellers,incidental_bump_during_approach_to_red_can,157,166,,displacement,high,Plane shifts before red can is pushed; open front/back jaws were moving toward can.
+517,airplane_without_propellers,incidental_bump_during_approach_to_red_can,151,380,,displacement,medium,Initially beside red can; bright body disappears under jaws. On reappearance it is farther left relative to table. First object touched is unresolved.
+516,airplane_without_propellers,first_visually_consistent_wrong_grasp_attempt,1170,,,closure_near_toy,low,Noted target at lower right of wrist image; one jaw passes close. No confirmed physical contact during this cycle. Toy has similar pose when visible at frame 1280.
+516,airplane_without_propellers,later_confirmed_wrong_grasp_attempt,1530,1600,1570,rotation_and_displacement,high,"Plane at wrist target; slips sideways from closing jaws, no verified lift."
+517,airplane_without_propellers,later_confirmed_wrong_grasp_attempt,735,765,,rotation_and_displacement,high,"New approach after arm withdrawal; plane rotates at jaw tip. Both jaws close around it later and withdraw, without verified lift."
+538,yellow_pen,indirect_contact_from_falling_can,240,280,,displacement,high,Falling can knocks pen; this is unrelated to a deliberate wrong choice of the pen.
+538,yellow_pen,second_wrong_grasp_attempt_with_lift,670,770,727,lift_then_deposit,high,Between the attempts the pen was left on the table in a changed pose. Here it is carried to the bowl.

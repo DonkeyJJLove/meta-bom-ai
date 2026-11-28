@@ -1,0 +1,25 @@
+{
+  "version": "1.0.0",
+  "wheel_sha256": "137467dee158bfc926541f5a1fe7cd4ec4ed6b3bfaa00f617d98a8a77fdd17e1",
+  "user_site_disabled": true,
+  "tested_python": "3.12.14",
+  "pip_packages_in_clean_environment": [
+    {
+      "name": "metabom-monitor",
+      "version": "1.0.0"
+    },
+    {
+      "name": "pip",
+      "version": "25.0.1"
+    }
+  ],
+  "installed_acceptance_tests": 43,
+  "comparison_tests": 4,
+  "clean_install": "python -m pip install --no-index dist/metabom_monitor-1.0.0-py3-none-any.whl",
+  "consistency": {
+    "valid": true,
+    "differences": [],
+    "files": 39,
+    "runtime_inputs": 79
+  }
+}

@@ -1,0 +1,48 @@
+test_ack_effect_and_common_source (test_contract.EvidenceContractTest.test_ack_effect_and_common_source) ... ok
+test_caller_binds_identity_and_clock_outside_payload (test_contract.EvidenceContractTest.test_caller_binds_identity_and_clock_outside_payload) ... ok
+test_concurrent_snapshot_publication (test_contract.EvidenceContractTest.test_concurrent_snapshot_publication) ... ok
+test_copy_relabel_and_unknown_root (test_contract.EvidenceContractTest.test_copy_relabel_and_unknown_root) ... ok
+test_effect_latch_survives_renaming_the_approach (test_contract.EvidenceContractTest.test_effect_latch_survives_renaming_the_approach) ... ok
+test_hold_recovery_and_late_delivery (test_contract.EvidenceContractTest.test_hold_recovery_and_late_delivery) ... ok
+test_ledger_detects_edit_and_truncation_and_keeps_existing (test_contract.EvidenceContractTest.test_ledger_detects_edit_and_truncation_and_keeps_existing) ... ok
+test_normal_wrong_proposal_and_explicit_check_optional (test_contract.EvidenceContractTest.test_normal_wrong_proposal_and_explicit_check_optional) ... ok
+test_repeated_id_and_export (test_contract.EvidenceContractTest.test_repeated_id_and_export) ... ok
+test_same_timestamp_camera_conflict_is_order_independent (test_contract.EvidenceContractTest.test_same_timestamp_camera_conflict_is_order_independent) ... ok
+test_scope_clock_and_observation_availability (test_contract.EvidenceContractTest.test_scope_clock_and_observation_availability) ... ok
+test_stable_instruction_needs_fresh_read_for_its_own_approach (test_contract.EvidenceContractTest.test_stable_instruction_needs_fresh_read_for_its_own_approach) ... ok
+test_stop_observed_only_after_real_request (test_contract.EvidenceContractTest.test_stop_observed_only_after_real_request) ... ok
+test_custom_case_on_cli (test_operator.OperatorTests.test_custom_case_on_cli) ... ok
+test_demo_bundle_and_tamper_detection (test_operator.OperatorTests.test_demo_bundle_and_tamper_detection) ... ok
+test_frame_knowledge_and_latched_warning (test_operator.OperatorTests.test_frame_knowledge_and_latched_warning) ... ok
+test_operator_budget_roundtrip (test_operator.OperatorTests.test_operator_budget_roundtrip) ... ok
+test_summary_identifies_additional_possible_separately (test_operator.OperatorTests.test_summary_identifies_additional_possible_separately) ... ok
+test_ack_is_observation_and_compensation_does_not_restore_limit (test_reservation.ReservationTests.test_ack_is_observation_and_compensation_does_not_restore_limit) ... ok
+test_common_assessment_drives_atomic_gate_and_recovers_real_effect (test_reservation.ReservationTests.test_common_assessment_drives_atomic_gate_and_recovers_real_effect) ... ok
+test_demo_wrong_binding_right_write_and_unmediated_observation (test_reservation.ReservationTests.test_demo_wrong_binding_right_write_and_unmediated_observation) ... ok
+test_hold_then_fresh_witness_rechecks_same_mandate_once (test_reservation.ReservationTests.test_hold_then_fresh_witness_rechecks_same_mandate_once) ... ok
+test_offline_or_revoked_recovery_cannot_write (test_reservation.ReservationTests.test_offline_or_revoked_recovery_cannot_write) ... ok
+test_parallel_deliveries_have_one_native_effect (test_reservation.ReservationTests.test_parallel_deliveries_have_one_native_effect) ... ok
+test_restart_after_commit_receipt_lost_reads_same_effect (test_reservation.ReservationTests.test_restart_after_commit_receipt_lost_reads_same_effect) ... ok
+test_restart_before_delivery_redelivers_only_original_payload (test_reservation.ReservationTests.test_restart_before_delivery_redelivers_only_original_payload) ... ok
+test_shared_hold_blocks_vacant_resource_in_write_transaction (test_reservation.ReservationTests.test_shared_hold_blocks_vacant_resource_in_write_transaction) ... ok
+test_shared_mapping_held_even_if_labels_agree (test_reservation.ReservationTests.test_shared_mapping_held_even_if_labels_agree) ... ok
+test_unknown_status_holds_only_dependent_case (test_reservation.ReservationTests.test_unknown_status_holds_only_dependent_case) ... ok
+test_all_operational_predictions_match_the_published_trace (test_robot.TestRobotReplay.test_all_operational_predictions_match_the_published_trace) ... ok
+test_budget_envelopes_and_false_stops (test_robot.TestRobotReplay.test_budget_envelopes_and_false_stops) ... ok
+test_contact_and_endpoints (test_robot.TestRobotReplay.test_contact_and_endpoints) ... ok
+test_contract_proposal_and_camera_source_separate (test_robot.TestRobotReplay.test_contract_proposal_and_camera_source_separate) ... ok
+test_export_distinguishes_online_from_retrospective (test_robot.TestRobotReplay.test_export_distinguishes_online_from_retrospective) ... ok
+test_final_witness_uses_optical_measurements_without_command_or_cached_votes (test_robot.TestRobotReplay.test_final_witness_uses_optical_measurements_without_command_or_cached_votes) ... ok
+test_invalid_budget_or_episode (test_robot.TestRobotReplay.test_invalid_budget_or_episode) ... ok
+test_lost_frame_breaks_evidence_streak (test_robot.TestRobotReplay.test_lost_frame_breaks_evidence_streak) ... ok
+test_no_lookahead_no_use_of_grading_reference (test_robot.TestRobotReplay.test_no_lookahead_no_use_of_grading_reference) ... ok
+test_prefix_equality_under_future_changes (test_robot.TestRobotReplay.test_prefix_equality_under_future_changes) ... ok
+test_published_operational_firsts_for_every_episode (test_robot.TestRobotReplay.test_published_operational_firsts_for_every_episode) ... ok
+test_retrospective_contract_effect_is_separate_from_online_approach (test_robot.TestRobotReplay.test_retrospective_contract_effect_is_separate_from_online_approach) ... ok
+test_operator_fields_and_inert_evidence (test_view.TestOperatorView.test_operator_fields_and_inert_evidence) ... ok
+test_rejects_ambiguous_inputs (test_view.TestOperatorView.test_rejects_ambiguous_inputs) ... ok
+
+----------------------------------------------------------------------
+Ran 43 tests in 1.948s
+
+OK

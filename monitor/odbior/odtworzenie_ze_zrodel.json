@@ -1,0 +1,21 @@
+{
+  "source_sha256": {
+    "middle26.mp4": "7d4bb76f847934fc25bd5fafdde9baa6ef5fabc6c704d9582c503367dd8ec8dd",
+    "middle27.mp4": "9adc90ee66f8906f18588b0240216eb3cd1e0a48b301755731f1e3514a948374",
+    "wrist21.mp4": "56e87009203d57e5af1ee87a9865dd719d9fe5ee6001ff879c84b1bf76d73b31",
+    "wrist22.mp4": "6937bad9fe41d04f30b9bf470dcf5d630cc48babdd96557b83cbb9278012d9ac",
+    "data19.parquet": "191012ae96f735077d844c4323b70448861c0022f93ffb4599d52238b17c4a5a",
+    "ep.parquet": "019e234b06abfff4b007facb2d28dd95a6579362db39901a4d36f4acc3ad012e"
+  },
+  "derived_sha256": {
+    "tips.json": "5891d4e6e5717188d9a64889b2287595637652627cb879d051740ca726fdc699",
+    "trace.csv": "4a2b7dd1a3a5e3fa70b5f7bf74eeb50dbe58340c46456a9fa1375085dd8b2308",
+    "trace_aligned.csv": "96f09faaa64d57e7d7c9042c014925e33701069e9dbaaad72ed5d1eedeeadccd",
+    "firsts.csv": "648c69e6d2431b03f933dcc5ab3a999d61583d0040618f27e2f295cb49fbe194",
+    "closures.csv": "2083f44251e05a37490793bfbfab1fb513a23fee2afcb5e367eed71c09852dfd",
+    "samples.csv": "7acfdfe3a74f7899575acd0c9eba9bf9d00b05c2e47b5c719e04a34e6de8cb1f",
+    "alignment.csv": "cfaee7247df18c280f020f8f1fe3b72ab73dd081ec1fa53a31fefdf07959af00",
+    "endpoint_witnesses.json": "d61717e00608cb905c8343291eb9ea2959fb9edcf1d3607fb68444e1476e4494"
+  },
+  "failed": []
+}

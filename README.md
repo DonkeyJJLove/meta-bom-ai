@@ -1,6 +1,49 @@
-# Jak zatrzymuje się fizyczny SO-101?
+# Meta-BOM AI
 
-**W 20 próbach VoiceGuard ramię zatrzymało się 20 razy. Mediana czasu od końca słowa „stop” do ostatniego ruchu przegubów wyniosła 210 ms.** Co to mówi o robocie sięgającym po niewłaściwy przedmiot? Aby policzyć, ile takich kontaktów udało się powstrzymać, trzeba w tej samej próbie znać wskazany przedmiot, chwilę alarmu, reakcję ramienia i szczęk oraz wynik podejścia. Repozytorium zestawia publiczne dane z rzeczywistych prób SO-101 dostępne do 28 listopada 2026 r. [Pełny raport z nagraniami i źródłami](badanie/RAPORT.md)
+Meta-BOM porównuje przedmiot wskazany przez użytkownika z tym, do którego zbliża się chwytak. W epizodzie 512 polecenie wskazywało czerwoną temperówkę. Ramię podeszło do zielonej. Monitor zgłosił alarm w 4,00 s, a na klatce z 4,50 s nadal było widać odstęp od przedmiotu. Poniższy film pokazuje tę samą scenę z kamery stałej i z nadgarstka.
+
+[![Dwa widoki fizycznego SO-101 podczas podejścia do temperówek. Odtwórz film.](media/podglad.jpg)](media/meta-bom-so101.mp4)
+
+**[Otwórz demonstrację Meta-BOM AI](https://donkeyjjlove.github.io/meta-bom-ai/)** · [Obejrzyj film demonstracyjny (MP4)](media/meta-bom-so101.mp4) · [Nagrania, źródła i opis czasu](media/README.md) · [Panel z 29 epizodami do otwarcia lokalnie](panel/Panel_Meta_BOM_SO101.html)
+
+Do porównania dołączono dwa nagrania rzeczywistej interwencji operatora. W E175 operator przerywa składanie ramienia, a w E186 naciska Enter podczas obrotu podstawy. Oba filmy zachowują przyspieszone tempo oryginałów. W analizie czasowej użyto znaczników wykonania i odczytów enkoderów. [Fizyczny STOP E175 (MP4)](media/stop/e175.mp4) · [Fizyczny STOP E186 (MP4)](media/stop/e186.mp4)
+
+W repozytorium są dwie działające demonstracje. W pierwszej można odtworzyć rzeczywisty ruch robota i przejść od alarmu do pomiarów oraz oceny kontaktu. Druga wykonuje rezerwację w lokalnej bazie SQLite, gdzie osobno sprawdza uprawnienie do zapisu i obserwuje skutek na zasobie. Niezależny przegląd fizycznych prób STOP dokumentuje, jakich czasów i przemieszczeń dostarczają publiczne pomiary innych stanowisk SO-101.
+
+## Co robią Meta-BOM i cyklometr semantyczny
+
+**Meta-BOM** zapisuje, co użytkownik zlecił, na którym obiekcie wolno wykonać operację, skąd pochodzi każdy odczyt i jaki skutek można później potwierdzić. Dla rezerwacji da się porównać mandat z identyfikatorem użytym w transakcji i sprawdzić stan bazy. Dla ramienia porównuje się cel z polecenia z obiektem wskazanym przez obraz. Odczyt szczęk może potwierdzić, że się domykają. Sam nie rozróżnia czerwonej i zielonej temperówki.
+
+**Cyklometr semantyczny** to badany sposób zestawiania tego samego śladu z możliwymi stanami świata. Jeśli identyczne pokwitowanie pasuje zarówno do zapisu na A, jak i na B, a mandat obejmuje tylko A, trzeba znaleźć obserwację rozstrzygającą tę różnicę. Repozytorium zawiera kod eksperymentów z takim katalogiem hipotez oraz działający monitor oparty na konkretnych regułach dla SQLite i robota. Trajektorie robota pochodzą z polityki AI π0.5. Wydanie 1.0.0 oblicza alarmy lokalnie i powtarzalnie. [Model, implementacja i przykład](docs/META_BOM_I_CYKLOMETR.md) · [Grafy działania](docs/GRAFY.md)
+
+![Graf obiegu mandatu, obserwacji i dowodu w Meta-BOM AI](docs/architektura.svg)
+
+## Uruchomienie
+
+Do odtworzenia wbudowanych epizodów i uruchomienia testów wystarcza Python 3.10 lub nowszy. Pobierz projekt poleceniem poniżej lub przez [Download ZIP](https://github.com/DonkeyJJLove/meta-bom-ai/archive/refs/heads/main.zip).
+
+```sh
+git clone https://github.com/DonkeyJJLove/meta-bom-ai.git
+cd meta-bom-ai/monitor
+python check.py
+python start.py explain 512 --frame 120
+python start.py
+```
+
+Ostatnie polecenie wypisuje ścieżkę do nowego pliku `panel.html`. Otwórz go w przeglądarce, wybierz epizod 512 i porównaj cel użytkownika, wskazanie kamery oraz odczyt szczęk. Gotowy panel z katalogu `panel/` również można pobrać i otworzyć bez serwera. [Instalacja, pozostałe polecenia i odtwarzanie śladów](monitor/README.md)
+
+## Dokumentacja i materiały
+
+| Materiał | Co można w nim sprawdzić |
+|---|---|
+| [Model Meta-BOM i cyklometru](docs/META_BOM_I_CYKLOMETR.md) oraz [grafy](docs/GRAFY.md) | Jakie stany pozostają możliwe po odczycie i kiedy potrzebna jest kolejna obserwacja |
+| [Architektura monitora](docs/ARCHITEKTURA.md) | Kontrakt operacji, źródła obserwacji, reguła pierwszego alarmu, decyzja zapisu i dowód skutku |
+| [Walidacja i wyniki](docs/WALIDACJA.md) | Wyniki w 29 wcześniejszych epizodach i 20 dodatkowych, fałszywe alarmy, opóźnienia oraz przypadki nierozstrzygnięte |
+| [Źródła monitora](monitor/src/metabom_monitor), [testy](monitor/tests) i [eksperymenty](monitor/research) | Implementacja, dane domyślne, procedury porównawcze i wyniki do ponownego przeliczenia |
+| [Wcześniejsze etapy badania](badania/README.md) | Kiedy odczyt fizyczny ujawnia inny obiekt, jak rozpoznać go przed chwytem i jakie pomiary prowadziły do projektu |
+| [Protokoły badawcze](badania/teoria/README.md) i [cztery metaprompty](badania/teoria/prompty) | Od pytania o zgodność mandatu ze skutkiem do odbioru monitora |
+| [Pełny raport o publicznych próbach STOP](badanie/RAPORT.md) i [instrukcja sprawdzenia telemetrii](badanie/ODTWORZENIE.md) | Opóźnienie wysłania STOP, pomiary wokół HOLD i obserwacje kontaktu z przeszkodą |
+| [Nagrania](media/README.md) | Film z audytu wyboru obiektu oraz materiał z fizycznych interwencji na innych stanowiskach |
 
 ## Co da się zmierzyć
 

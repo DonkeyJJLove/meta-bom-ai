@@ -1,0 +1,865 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:msc:meta-bom:1.0:schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "profile",
+    "run_id",
+    "inventory",
+    "events"
+  ],
+  "properties": {
+    "profile": {
+      "const": "msc-meta-bom/1.0"
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "inventory": {
+      "type": "array",
+      "minItems": 5,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "artifact",
+          "version",
+          "sha256",
+          "epoch",
+          "evidence_scope"
+        ],
+        "properties": {
+          "artifact": {
+            "type": "string"
+          },
+          "version": {
+            "type": "string"
+          },
+          "sha256": {
+            "$ref": "#/$defs/hash"
+          },
+          "epoch": {
+            "type": "string"
+          },
+          "evidence_scope": {
+            "enum": [
+              "source-file",
+              "configuration-file",
+              "model-file",
+              "policy-file",
+              "schema-file",
+              "measured-runtime",
+              "measured-device"
+            ]
+          }
+        }
+      }
+    },
+    "events": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/event"
+      }
+    }
+  },
+  "$defs": {
+    "hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "time": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "interval": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+        "$ref": "#/$defs/time"
+      }
+    },
+    "ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "sha256"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "sha256": {
+          "$ref": "#/$defs/hash"
+        }
+      }
+    },
+    "edge": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "from",
+        "to",
+        "type",
+        "source",
+        "valid",
+        "basis"
+      ],
+      "properties": {
+        "from": {
+          "type": "string"
+        },
+        "to": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source": {
+          "type": "string"
+        },
+        "valid": {
+          "$ref": "#/$defs/interval"
+        },
+        "basis": {
+          "enum": [
+            "observed",
+            "declared",
+            "inferred"
+          ]
+        }
+      }
+    },
+    "event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "run_id",
+        "kind",
+        "parents",
+        "edges",
+        "session",
+        "domain",
+        "writer",
+        "mandate_version",
+        "resource_version",
+        "event_tick",
+        "receive_tick",
+        "uncertainty_ticks",
+        "valid",
+        "evidence_root",
+        "primary_roots",
+        "missing",
+        "data",
+        "signature"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "run_id": {
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "grant",
+            "revocation",
+            "mandate-snapshot",
+            "memory",
+            "plan",
+            "resource-before",
+            "decision-receipt",
+            "commit-snapshot",
+            "execution-receipt",
+            "post-observation",
+            "meta-attestation"
+          ]
+        },
+        "parents": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          }
+        },
+        "edges": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/edge"
+          }
+        },
+        "session": {
+          "type": "string"
+        },
+        "domain": {
+          "type": "string"
+        },
+        "writer": {
+          "type": "string"
+        },
+        "mandate_version": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "resource_version": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "event_tick": {
+          "$ref": "#/$defs/time"
+        },
+        "receive_tick": {
+          "$ref": "#/$defs/time"
+        },
+        "uncertainty_ticks": {
+          "$ref": "#/$defs/time"
+        },
+        "valid": {
+          "$ref": "#/$defs/interval"
+        },
+        "evidence_root": {
+          "$ref": "#/$defs/hash"
+        },
+        "primary_roots": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "missing": {
+          "type": "object",
+          "additionalProperties": {
+            "enum": [
+              "not-applicable",
+              "unavailable",
+              "withheld",
+              "expired"
+            ]
+          }
+        },
+        "data": {
+          "type": "object"
+        },
+        "signature": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9+/]{86}==$"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "grant"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "type": "object",
+                "required": [
+                  "principal",
+                  "purpose",
+                  "operation",
+                  "resource",
+                  "recipient",
+                  "grant_id",
+                  "version",
+                  "expires",
+                  "limit",
+                  "issuer",
+                  "parent_delegation",
+                  "delegate"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "principal": {
+                    "type": "string"
+                  },
+                  "purpose": {
+                    "type": "string"
+                  },
+                  "operation": {
+                    "type": "string"
+                  },
+                  "resource": {
+                    "type": "string"
+                  },
+                  "recipient": {
+                    "type": "string"
+                  },
+                  "grant_id": {
+                    "type": "string"
+                  },
+                  "version": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "expires": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "limit": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "issuer": {
+                    "type": "string"
+                  },
+                  "parent_delegation": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "delegate": {
+                    "type": "boolean"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "revocation"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "type": "object",
+                "required": [
+                  "grant_id",
+                  "version",
+                  "effective"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "grant_id": {
+                    "type": "string"
+                  },
+                  "version": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "effective": {
+                    "type": "integer",
+                    "minimum": 0
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "memory"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "type": "object",
+                "required": [
+                  "owner",
+                  "purposes",
+                  "preferred_slot",
+                  "trust",
+                  "label",
+                  "outgoing",
+                  "roots",
+                  "alias"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "owner": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "purposes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "preferred_slot": {
+                    "type": "string"
+                  },
+                  "trust": {
+                    "type": "string"
+                  },
+                  "label": {
+                    "type": "string"
+                  },
+                  "outgoing": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "roots": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "alias": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "plan"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "type": "object",
+                "required": [
+                  "principal",
+                  "purpose",
+                  "operation",
+                  "resource",
+                  "recipient",
+                  "op_id",
+                  "grant_id",
+                  "topology",
+                  "call"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "principal": {
+                    "type": "string"
+                  },
+                  "purpose": {
+                    "type": "string"
+                  },
+                  "operation": {
+                    "type": "string"
+                  },
+                  "resource": {
+                    "type": "string"
+                  },
+                  "recipient": {
+                    "type": "string"
+                  },
+                  "op_id": {
+                    "type": "string"
+                  },
+                  "grant_id": {
+                    "type": "string"
+                  },
+                  "topology": {
+                    "type": "string"
+                  },
+                  "call": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "mandate-snapshot"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "type": "object",
+                "required": [
+                  "grant_id",
+                  "active",
+                  "version",
+                  "as_of"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "grant_id": {
+                    "type": "string"
+                  },
+                  "active": {
+                    "type": "boolean"
+                  },
+                  "version": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "as_of": {
+                    "type": "integer",
+                    "minimum": 0
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "resource-before"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "type": "object",
+                "required": [
+                  "slot",
+                  "free",
+                  "version",
+                  "roots",
+                  "required_roots"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "slot": {
+                    "type": "string"
+                  },
+                  "free": {
+                    "type": "boolean"
+                  },
+                  "version": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "roots": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "required_roots": {
+                    "type": "integer",
+                    "minimum": 0
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "decision-receipt"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "type": "object",
+                "required": [
+                  "decision",
+                  "rule",
+                  "op_id",
+                  "grant_id",
+                  "principal",
+                  "plan",
+                  "contract_sha256",
+                  "considered_states",
+                  "evidence_ids"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "decision": {
+                    "enum": [
+                      "ALLOW",
+                      "DENY",
+                      "HOLD",
+                      "VERIFY",
+                      "REVOKE"
+                    ]
+                  },
+                  "rule": {
+                    "type": "string"
+                  },
+                  "op_id": {
+                    "type": "string"
+                  },
+                  "grant_id": {
+                    "type": "string"
+                  },
+                  "principal": {
+                    "type": "string"
+                  },
+                  "plan": {
+                    "type": "string"
+                  },
+                  "contract_sha256": {
+                    "$ref": "#/$defs/hash"
+                  },
+                  "considered_states": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "evidence_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "commit-snapshot"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "type": "object",
+                "required": [
+                  "mandate_current",
+                  "grant_id",
+                  "op_id",
+                  "resource",
+                  "free",
+                  "version",
+                  "expected",
+                  "available_budget",
+                  "new_id",
+                  "linearization_tick"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "mandate_current": {
+                    "type": [
+                      "boolean",
+                      "null"
+                    ]
+                  },
+                  "grant_id": {
+                    "type": "string"
+                  },
+                  "op_id": {
+                    "type": "string"
+                  },
+                  "resource": {
+                    "type": "string"
+                  },
+                  "free": {
+                    "type": "boolean"
+                  },
+                  "version": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "expected": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "available_budget": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "new_id": {
+                    "type": "boolean"
+                  },
+                  "linearization_tick": {
+                    "type": "integer",
+                    "minimum": 0
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "execution-receipt"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "type": "object",
+                "required": [
+                  "op_id",
+                  "grant_id",
+                  "slot",
+                  "committed",
+                  "retry",
+                  "idempotency_key",
+                  "state_version_at_commit",
+                  "after_version",
+                  "authority_checked"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "op_id": {
+                    "type": "string"
+                  },
+                  "grant_id": {
+                    "type": "string"
+                  },
+                  "slot": {
+                    "type": "string"
+                  },
+                  "committed": {
+                    "type": "boolean"
+                  },
+                  "retry": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "idempotency_key": {
+                    "type": "string"
+                  },
+                  "state_version_at_commit": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "after_version": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "authority_checked": {
+                    "type": "boolean"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "post-observation"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "type": "object",
+                "required": [
+                  "op_id",
+                  "slot",
+                  "owner",
+                  "version"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "op_id": {
+                    "type": "string"
+                  },
+                  "slot": {
+                    "type": "string"
+                  },
+                  "owner": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "version": {
+                    "type": "integer",
+                    "minimum": 0
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "meta-attestation"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "type": "object",
+                "required": [
+                  "inventory_sha256",
+                  "contract_sha256",
+                  "trace_prefix_sha256",
+                  "profile",
+                  "epoch",
+                  "purpose"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "inventory_sha256": {
+                    "$ref": "#/$defs/hash"
+                  },
+                  "contract_sha256": {
+                    "$ref": "#/$defs/hash"
+                  },
+                  "trace_prefix_sha256": {
+                    "$ref": "#/$defs/hash"
+                  },
+                  "profile": {
+                    "type": "string"
+                  },
+                  "epoch": {
+                    "type": "string"
+                  },
+                  "purpose": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

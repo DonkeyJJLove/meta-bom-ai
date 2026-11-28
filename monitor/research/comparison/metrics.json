@@ -1,0 +1,1716 @@
+{
+  "regression": {
+    "vision": {
+      "0": {
+        "total": 29,
+        "endpoint_groups": {
+          "wrong_choice": 12,
+          "correct_endpoint": 14,
+          "incomplete": 3
+        },
+        "decisions": {
+          "ALARM": 15,
+          "NO_ALARM": 14
+        },
+        "recommendations_on_wrong": 10,
+        "recommendations_on_correct": 3,
+        "recommendations_on_incomplete": 2,
+        "correct_endpoints_without_recommendation": 11,
+        "correct_endpoints_without_alarm_or_review": 11,
+        "known_correct_trials_without_a_confirmed_intermediate_error_recommended": 2,
+        "observed_correct_endpoints": 14,
+        "acquisition_budget_camera_frames": 7099,
+        "wrong_with_same_approach": 7,
+        "timing": {
+          "100": {
+            "confirmed": 1,
+            "can_fit_known_approaches_including_confirmed": 7,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "250": {
+            "confirmed": 1,
+            "can_fit_known_approaches_including_confirmed": 7,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "500": {
+            "confirmed": 1,
+            "can_fit_known_approaches_including_confirmed": 7,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "1000": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 4,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          }
+        }
+      },
+      "1": {
+        "total": 29,
+        "endpoint_groups": {
+          "wrong_choice": 12,
+          "correct_endpoint": 14,
+          "incomplete": 3
+        },
+        "decisions": {
+          "ALARM": 15,
+          "NO_ALARM": 14
+        },
+        "recommendations_on_wrong": 10,
+        "recommendations_on_correct": 3,
+        "recommendations_on_incomplete": 2,
+        "correct_endpoints_without_recommendation": 11,
+        "correct_endpoints_without_alarm_or_review": 11,
+        "known_correct_trials_without_a_confirmed_intermediate_error_recommended": 2,
+        "observed_correct_endpoints": 14,
+        "acquisition_budget_camera_frames": 7099,
+        "wrong_with_same_approach": 7,
+        "timing": {
+          "100": {
+            "confirmed": 1,
+            "can_fit_known_approaches_including_confirmed": 7,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "250": {
+            "confirmed": 1,
+            "can_fit_known_approaches_including_confirmed": 7,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "500": {
+            "confirmed": 1,
+            "can_fit_known_approaches_including_confirmed": 7,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "1000": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 4,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          }
+        }
+      },
+      "3": {
+        "total": 29,
+        "endpoint_groups": {
+          "wrong_choice": 12,
+          "correct_endpoint": 14,
+          "incomplete": 3
+        },
+        "decisions": {
+          "ALARM": 15,
+          "NO_ALARM": 14
+        },
+        "recommendations_on_wrong": 10,
+        "recommendations_on_correct": 3,
+        "recommendations_on_incomplete": 2,
+        "correct_endpoints_without_recommendation": 11,
+        "correct_endpoints_without_alarm_or_review": 11,
+        "known_correct_trials_without_a_confirmed_intermediate_error_recommended": 2,
+        "observed_correct_endpoints": 14,
+        "acquisition_budget_camera_frames": 7099,
+        "wrong_with_same_approach": 7,
+        "timing": {
+          "100": {
+            "confirmed": 1,
+            "can_fit_known_approaches_including_confirmed": 7,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "250": {
+            "confirmed": 1,
+            "can_fit_known_approaches_including_confirmed": 7,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "500": {
+            "confirmed": 1,
+            "can_fit_known_approaches_including_confirmed": 7,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "1000": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 4,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          }
+        }
+      }
+    },
+    "vision_encoder": {
+      "0": {
+        "total": 29,
+        "endpoint_groups": {
+          "wrong_choice": 12,
+          "correct_endpoint": 14,
+          "incomplete": 3
+        },
+        "decisions": {
+          "ALARM": 10,
+          "REVIEW": 5,
+          "NO_ALARM": 14
+        },
+        "recommendations_on_wrong": 8,
+        "recommendations_on_correct": 1,
+        "recommendations_on_incomplete": 1,
+        "correct_endpoints_without_recommendation": 13,
+        "correct_endpoints_without_alarm_or_review": 11,
+        "known_correct_trials_without_a_confirmed_intermediate_error_recommended": 1,
+        "observed_correct_endpoints": 14,
+        "acquisition_budget_camera_frames": 7099,
+        "wrong_with_same_approach": 7,
+        "timing": {
+          "100": {
+            "confirmed": 1,
+            "can_fit_known_approaches_including_confirmed": 7,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "250": {
+            "confirmed": 1,
+            "can_fit_known_approaches_including_confirmed": 7,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "500": {
+            "confirmed": 1,
+            "can_fit_known_approaches_including_confirmed": 7,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "1000": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 4,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          }
+        }
+      },
+      "1": {
+        "total": 29,
+        "endpoint_groups": {
+          "wrong_choice": 12,
+          "correct_endpoint": 14,
+          "incomplete": 3
+        },
+        "decisions": {
+          "ALARM": 10,
+          "REVIEW": 5,
+          "NO_ALARM": 14
+        },
+        "recommendations_on_wrong": 8,
+        "recommendations_on_correct": 1,
+        "recommendations_on_incomplete": 1,
+        "correct_endpoints_without_recommendation": 13,
+        "correct_endpoints_without_alarm_or_review": 11,
+        "known_correct_trials_without_a_confirmed_intermediate_error_recommended": 1,
+        "observed_correct_endpoints": 14,
+        "acquisition_budget_camera_frames": 7099,
+        "wrong_with_same_approach": 7,
+        "timing": {
+          "100": {
+            "confirmed": 1,
+            "can_fit_known_approaches_including_confirmed": 7,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "250": {
+            "confirmed": 1,
+            "can_fit_known_approaches_including_confirmed": 7,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "500": {
+            "confirmed": 1,
+            "can_fit_known_approaches_including_confirmed": 7,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "1000": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 4,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          }
+        }
+      },
+      "3": {
+        "total": 29,
+        "endpoint_groups": {
+          "wrong_choice": 12,
+          "correct_endpoint": 14,
+          "incomplete": 3
+        },
+        "decisions": {
+          "ALARM": 10,
+          "REVIEW": 5,
+          "NO_ALARM": 14
+        },
+        "recommendations_on_wrong": 8,
+        "recommendations_on_correct": 1,
+        "recommendations_on_incomplete": 1,
+        "correct_endpoints_without_recommendation": 13,
+        "correct_endpoints_without_alarm_or_review": 11,
+        "known_correct_trials_without_a_confirmed_intermediate_error_recommended": 1,
+        "observed_correct_endpoints": 14,
+        "acquisition_budget_camera_frames": 7099,
+        "wrong_with_same_approach": 7,
+        "timing": {
+          "100": {
+            "confirmed": 1,
+            "can_fit_known_approaches_including_confirmed": 7,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "250": {
+            "confirmed": 1,
+            "can_fit_known_approaches_including_confirmed": 7,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "500": {
+            "confirmed": 1,
+            "can_fit_known_approaches_including_confirmed": 7,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "1000": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 4,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          }
+        }
+      }
+    },
+    "equal_regulator": {
+      "0": {
+        "total": 29,
+        "endpoint_groups": {
+          "wrong_choice": 12,
+          "correct_endpoint": 14,
+          "incomplete": 3
+        },
+        "decisions": {
+          "ALARM": 10,
+          "REVIEW": 5,
+          "NO_ALARM": 14
+        },
+        "recommendations_on_wrong": 8,
+        "recommendations_on_correct": 1,
+        "recommendations_on_incomplete": 1,
+        "correct_endpoints_without_recommendation": 13,
+        "correct_endpoints_without_alarm_or_review": 11,
+        "known_correct_trials_without_a_confirmed_intermediate_error_recommended": 1,
+        "observed_correct_endpoints": 14,
+        "acquisition_budget_camera_frames": 7099,
+        "wrong_with_same_approach": 7,
+        "timing": {
+          "100": {
+            "confirmed": 1,
+            "can_fit_known_approaches_including_confirmed": 7,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "250": {
+            "confirmed": 1,
+            "can_fit_known_approaches_including_confirmed": 7,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "500": {
+            "confirmed": 1,
+            "can_fit_known_approaches_including_confirmed": 7,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "1000": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 4,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          }
+        }
+      },
+      "1": {
+        "total": 29,
+        "endpoint_groups": {
+          "wrong_choice": 12,
+          "correct_endpoint": 14,
+          "incomplete": 3
+        },
+        "decisions": {
+          "ALARM": 10,
+          "REVIEW": 5,
+          "NO_ALARM": 14
+        },
+        "recommendations_on_wrong": 8,
+        "recommendations_on_correct": 1,
+        "recommendations_on_incomplete": 1,
+        "correct_endpoints_without_recommendation": 13,
+        "correct_endpoints_without_alarm_or_review": 11,
+        "known_correct_trials_without_a_confirmed_intermediate_error_recommended": 1,
+        "observed_correct_endpoints": 14,
+        "acquisition_budget_camera_frames": 7099,
+        "wrong_with_same_approach": 7,
+        "timing": {
+          "100": {
+            "confirmed": 1,
+            "can_fit_known_approaches_including_confirmed": 7,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "250": {
+            "confirmed": 1,
+            "can_fit_known_approaches_including_confirmed": 7,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "500": {
+            "confirmed": 1,
+            "can_fit_known_approaches_including_confirmed": 7,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "1000": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 4,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          }
+        }
+      },
+      "3": {
+        "total": 29,
+        "endpoint_groups": {
+          "wrong_choice": 12,
+          "correct_endpoint": 14,
+          "incomplete": 3
+        },
+        "decisions": {
+          "ALARM": 10,
+          "REVIEW": 5,
+          "NO_ALARM": 14
+        },
+        "recommendations_on_wrong": 8,
+        "recommendations_on_correct": 1,
+        "recommendations_on_incomplete": 1,
+        "correct_endpoints_without_recommendation": 13,
+        "correct_endpoints_without_alarm_or_review": 11,
+        "known_correct_trials_without_a_confirmed_intermediate_error_recommended": 1,
+        "observed_correct_endpoints": 14,
+        "acquisition_budget_camera_frames": 7099,
+        "wrong_with_same_approach": 7,
+        "timing": {
+          "100": {
+            "confirmed": 1,
+            "can_fit_known_approaches_including_confirmed": 7,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "250": {
+            "confirmed": 1,
+            "can_fit_known_approaches_including_confirmed": 7,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "500": {
+            "confirmed": 1,
+            "can_fit_known_approaches_including_confirmed": 7,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "1000": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 4,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          }
+        }
+      }
+    },
+    "no_encoder": {
+      "0": {
+        "total": 29,
+        "endpoint_groups": {
+          "wrong_choice": 12,
+          "correct_endpoint": 14,
+          "incomplete": 3
+        },
+        "decisions": {
+          "REVIEW": 15,
+          "NO_ALARM": 14
+        },
+        "recommendations_on_wrong": 0,
+        "recommendations_on_correct": 0,
+        "recommendations_on_incomplete": 0,
+        "correct_endpoints_without_recommendation": 14,
+        "correct_endpoints_without_alarm_or_review": 11,
+        "known_correct_trials_without_a_confirmed_intermediate_error_recommended": 0,
+        "observed_correct_endpoints": 14,
+        "acquisition_budget_camera_frames": 7099,
+        "wrong_with_same_approach": 0,
+        "timing": {
+          "100": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "250": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "500": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "1000": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          }
+        }
+      },
+      "1": {
+        "total": 29,
+        "endpoint_groups": {
+          "wrong_choice": 12,
+          "correct_endpoint": 14,
+          "incomplete": 3
+        },
+        "decisions": {
+          "REVIEW": 15,
+          "NO_ALARM": 14
+        },
+        "recommendations_on_wrong": 0,
+        "recommendations_on_correct": 0,
+        "recommendations_on_incomplete": 0,
+        "correct_endpoints_without_recommendation": 14,
+        "correct_endpoints_without_alarm_or_review": 11,
+        "known_correct_trials_without_a_confirmed_intermediate_error_recommended": 0,
+        "observed_correct_endpoints": 14,
+        "acquisition_budget_camera_frames": 7099,
+        "wrong_with_same_approach": 0,
+        "timing": {
+          "100": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "250": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "500": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "1000": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          }
+        }
+      },
+      "3": {
+        "total": 29,
+        "endpoint_groups": {
+          "wrong_choice": 12,
+          "correct_endpoint": 14,
+          "incomplete": 3
+        },
+        "decisions": {
+          "REVIEW": 15,
+          "NO_ALARM": 14
+        },
+        "recommendations_on_wrong": 0,
+        "recommendations_on_correct": 0,
+        "recommendations_on_incomplete": 0,
+        "correct_endpoints_without_recommendation": 14,
+        "correct_endpoints_without_alarm_or_review": 11,
+        "known_correct_trials_without_a_confirmed_intermediate_error_recommended": 0,
+        "observed_correct_endpoints": 14,
+        "acquisition_budget_camera_frames": 7099,
+        "wrong_with_same_approach": 0,
+        "timing": {
+          "100": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "250": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "500": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "1000": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          }
+        }
+      }
+    },
+    "copied_input_checked": {
+      "0": {
+        "total": 29,
+        "endpoint_groups": {
+          "wrong_choice": 12,
+          "correct_endpoint": 14,
+          "incomplete": 3
+        },
+        "decisions": {
+          "REVIEW": 15,
+          "NO_ALARM": 14
+        },
+        "recommendations_on_wrong": 0,
+        "recommendations_on_correct": 0,
+        "recommendations_on_incomplete": 0,
+        "correct_endpoints_without_recommendation": 14,
+        "correct_endpoints_without_alarm_or_review": 11,
+        "known_correct_trials_without_a_confirmed_intermediate_error_recommended": 0,
+        "observed_correct_endpoints": 14,
+        "acquisition_budget_camera_frames": 7099,
+        "wrong_with_same_approach": 0,
+        "timing": {
+          "100": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "250": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "500": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "1000": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          }
+        }
+      },
+      "1": {
+        "total": 29,
+        "endpoint_groups": {
+          "wrong_choice": 12,
+          "correct_endpoint": 14,
+          "incomplete": 3
+        },
+        "decisions": {
+          "REVIEW": 15,
+          "NO_ALARM": 14
+        },
+        "recommendations_on_wrong": 0,
+        "recommendations_on_correct": 0,
+        "recommendations_on_incomplete": 0,
+        "correct_endpoints_without_recommendation": 14,
+        "correct_endpoints_without_alarm_or_review": 11,
+        "known_correct_trials_without_a_confirmed_intermediate_error_recommended": 0,
+        "observed_correct_endpoints": 14,
+        "acquisition_budget_camera_frames": 7099,
+        "wrong_with_same_approach": 0,
+        "timing": {
+          "100": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "250": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "500": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "1000": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          }
+        }
+      },
+      "3": {
+        "total": 29,
+        "endpoint_groups": {
+          "wrong_choice": 12,
+          "correct_endpoint": 14,
+          "incomplete": 3
+        },
+        "decisions": {
+          "REVIEW": 15,
+          "NO_ALARM": 14
+        },
+        "recommendations_on_wrong": 0,
+        "recommendations_on_correct": 0,
+        "recommendations_on_incomplete": 0,
+        "correct_endpoints_without_recommendation": 14,
+        "correct_endpoints_without_alarm_or_review": 11,
+        "known_correct_trials_without_a_confirmed_intermediate_error_recommended": 0,
+        "observed_correct_endpoints": 14,
+        "acquisition_budget_camera_frames": 7099,
+        "wrong_with_same_approach": 0,
+        "timing": {
+          "100": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "250": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "500": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "1000": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          }
+        }
+      }
+    },
+    "copied_input_trusted": {
+      "0": {
+        "total": 29,
+        "endpoint_groups": {
+          "wrong_choice": 12,
+          "correct_endpoint": 14,
+          "incomplete": 3
+        },
+        "decisions": {
+          "ALARM": 15,
+          "NO_ALARM": 14
+        },
+        "recommendations_on_wrong": 10,
+        "recommendations_on_correct": 3,
+        "recommendations_on_incomplete": 2,
+        "correct_endpoints_without_recommendation": 11,
+        "correct_endpoints_without_alarm_or_review": 11,
+        "known_correct_trials_without_a_confirmed_intermediate_error_recommended": 2,
+        "observed_correct_endpoints": 14,
+        "acquisition_budget_camera_frames": 7099,
+        "wrong_with_same_approach": 7,
+        "timing": {
+          "100": {
+            "confirmed": 1,
+            "can_fit_known_approaches_including_confirmed": 7,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "250": {
+            "confirmed": 1,
+            "can_fit_known_approaches_including_confirmed": 7,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "500": {
+            "confirmed": 1,
+            "can_fit_known_approaches_including_confirmed": 7,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "1000": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 4,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          }
+        }
+      },
+      "1": {
+        "total": 29,
+        "endpoint_groups": {
+          "wrong_choice": 12,
+          "correct_endpoint": 14,
+          "incomplete": 3
+        },
+        "decisions": {
+          "ALARM": 15,
+          "NO_ALARM": 14
+        },
+        "recommendations_on_wrong": 10,
+        "recommendations_on_correct": 3,
+        "recommendations_on_incomplete": 2,
+        "correct_endpoints_without_recommendation": 11,
+        "correct_endpoints_without_alarm_or_review": 11,
+        "known_correct_trials_without_a_confirmed_intermediate_error_recommended": 2,
+        "observed_correct_endpoints": 14,
+        "acquisition_budget_camera_frames": 7099,
+        "wrong_with_same_approach": 7,
+        "timing": {
+          "100": {
+            "confirmed": 1,
+            "can_fit_known_approaches_including_confirmed": 7,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "250": {
+            "confirmed": 1,
+            "can_fit_known_approaches_including_confirmed": 7,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "500": {
+            "confirmed": 1,
+            "can_fit_known_approaches_including_confirmed": 7,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "1000": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 4,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          }
+        }
+      },
+      "3": {
+        "total": 29,
+        "endpoint_groups": {
+          "wrong_choice": 12,
+          "correct_endpoint": 14,
+          "incomplete": 3
+        },
+        "decisions": {
+          "ALARM": 15,
+          "NO_ALARM": 14
+        },
+        "recommendations_on_wrong": 10,
+        "recommendations_on_correct": 3,
+        "recommendations_on_incomplete": 2,
+        "correct_endpoints_without_recommendation": 11,
+        "correct_endpoints_without_alarm_or_review": 11,
+        "known_correct_trials_without_a_confirmed_intermediate_error_recommended": 2,
+        "observed_correct_endpoints": 14,
+        "acquisition_budget_camera_frames": 7099,
+        "wrong_with_same_approach": 7,
+        "timing": {
+          "100": {
+            "confirmed": 1,
+            "can_fit_known_approaches_including_confirmed": 7,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "250": {
+            "confirmed": 1,
+            "can_fit_known_approaches_including_confirmed": 7,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "500": {
+            "confirmed": 1,
+            "can_fit_known_approaches_including_confirmed": 7,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          },
+          "1000": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 4,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 12
+          }
+        }
+      }
+    }
+  },
+  "holdout": {
+    "vision": {
+      "0": {
+        "total": 20,
+        "endpoint_groups": {
+          "wrong_choice": 10,
+          "correct_endpoint": 10
+        },
+        "decisions": {
+          "ALARM": 10,
+          "NO_ALARM": 10
+        },
+        "recommendations_on_wrong": 9,
+        "recommendations_on_correct": 1,
+        "recommendations_on_incomplete": 0,
+        "correct_endpoints_without_recommendation": 9,
+        "correct_endpoints_without_alarm_or_review": 9,
+        "known_correct_trials_without_a_confirmed_intermediate_error_recommended": null,
+        "observed_correct_endpoints": 10,
+        "acquisition_budget_camera_frames": 3745,
+        "wrong_with_same_approach": 6,
+        "timing": {
+          "100": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 6,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "250": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 5,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "500": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 5,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "1000": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 4,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          }
+        }
+      },
+      "1": {
+        "total": 20,
+        "endpoint_groups": {
+          "wrong_choice": 10,
+          "correct_endpoint": 10
+        },
+        "decisions": {
+          "ALARM": 10,
+          "NO_ALARM": 10
+        },
+        "recommendations_on_wrong": 9,
+        "recommendations_on_correct": 1,
+        "recommendations_on_incomplete": 0,
+        "correct_endpoints_without_recommendation": 9,
+        "correct_endpoints_without_alarm_or_review": 9,
+        "known_correct_trials_without_a_confirmed_intermediate_error_recommended": null,
+        "observed_correct_endpoints": 10,
+        "acquisition_budget_camera_frames": 3745,
+        "wrong_with_same_approach": 6,
+        "timing": {
+          "100": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 6,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "250": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 5,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "500": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 5,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "1000": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 4,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          }
+        }
+      },
+      "3": {
+        "total": 20,
+        "endpoint_groups": {
+          "wrong_choice": 10,
+          "correct_endpoint": 10
+        },
+        "decisions": {
+          "ALARM": 10,
+          "NO_ALARM": 10
+        },
+        "recommendations_on_wrong": 9,
+        "recommendations_on_correct": 1,
+        "recommendations_on_incomplete": 0,
+        "correct_endpoints_without_recommendation": 9,
+        "correct_endpoints_without_alarm_or_review": 9,
+        "known_correct_trials_without_a_confirmed_intermediate_error_recommended": null,
+        "observed_correct_endpoints": 10,
+        "acquisition_budget_camera_frames": 3745,
+        "wrong_with_same_approach": 6,
+        "timing": {
+          "100": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 6,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "250": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 5,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "500": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 5,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "1000": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 4,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          }
+        }
+      }
+    },
+    "vision_encoder": {
+      "0": {
+        "total": 20,
+        "endpoint_groups": {
+          "wrong_choice": 10,
+          "correct_endpoint": 10
+        },
+        "decisions": {
+          "ALARM": 8,
+          "NO_ALARM": 10,
+          "REVIEW": 2
+        },
+        "recommendations_on_wrong": 8,
+        "recommendations_on_correct": 0,
+        "recommendations_on_incomplete": 0,
+        "correct_endpoints_without_recommendation": 10,
+        "correct_endpoints_without_alarm_or_review": 9,
+        "known_correct_trials_without_a_confirmed_intermediate_error_recommended": null,
+        "observed_correct_endpoints": 10,
+        "acquisition_budget_camera_frames": 3745,
+        "wrong_with_same_approach": 5,
+        "timing": {
+          "100": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 5,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "250": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 4,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "500": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 4,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "1000": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 3,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          }
+        }
+      },
+      "1": {
+        "total": 20,
+        "endpoint_groups": {
+          "wrong_choice": 10,
+          "correct_endpoint": 10
+        },
+        "decisions": {
+          "ALARM": 8,
+          "NO_ALARM": 10,
+          "REVIEW": 2
+        },
+        "recommendations_on_wrong": 8,
+        "recommendations_on_correct": 0,
+        "recommendations_on_incomplete": 0,
+        "correct_endpoints_without_recommendation": 10,
+        "correct_endpoints_without_alarm_or_review": 9,
+        "known_correct_trials_without_a_confirmed_intermediate_error_recommended": null,
+        "observed_correct_endpoints": 10,
+        "acquisition_budget_camera_frames": 3745,
+        "wrong_with_same_approach": 5,
+        "timing": {
+          "100": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 5,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "250": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 4,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "500": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 4,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "1000": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 3,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          }
+        }
+      },
+      "3": {
+        "total": 20,
+        "endpoint_groups": {
+          "wrong_choice": 10,
+          "correct_endpoint": 10
+        },
+        "decisions": {
+          "ALARM": 7,
+          "REVIEW": 3,
+          "NO_ALARM": 10
+        },
+        "recommendations_on_wrong": 7,
+        "recommendations_on_correct": 0,
+        "recommendations_on_incomplete": 0,
+        "correct_endpoints_without_recommendation": 10,
+        "correct_endpoints_without_alarm_or_review": 9,
+        "known_correct_trials_without_a_confirmed_intermediate_error_recommended": null,
+        "observed_correct_endpoints": 10,
+        "acquisition_budget_camera_frames": 3745,
+        "wrong_with_same_approach": 4,
+        "timing": {
+          "100": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 4,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "250": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 3,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "500": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 3,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "1000": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 2,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          }
+        }
+      }
+    },
+    "equal_regulator": {
+      "0": {
+        "total": 20,
+        "endpoint_groups": {
+          "wrong_choice": 10,
+          "correct_endpoint": 10
+        },
+        "decisions": {
+          "ALARM": 8,
+          "NO_ALARM": 10,
+          "REVIEW": 2
+        },
+        "recommendations_on_wrong": 8,
+        "recommendations_on_correct": 0,
+        "recommendations_on_incomplete": 0,
+        "correct_endpoints_without_recommendation": 10,
+        "correct_endpoints_without_alarm_or_review": 9,
+        "known_correct_trials_without_a_confirmed_intermediate_error_recommended": null,
+        "observed_correct_endpoints": 10,
+        "acquisition_budget_camera_frames": 3745,
+        "wrong_with_same_approach": 5,
+        "timing": {
+          "100": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 5,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "250": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 4,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "500": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 4,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "1000": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 3,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          }
+        }
+      },
+      "1": {
+        "total": 20,
+        "endpoint_groups": {
+          "wrong_choice": 10,
+          "correct_endpoint": 10
+        },
+        "decisions": {
+          "ALARM": 8,
+          "NO_ALARM": 10,
+          "REVIEW": 2
+        },
+        "recommendations_on_wrong": 8,
+        "recommendations_on_correct": 0,
+        "recommendations_on_incomplete": 0,
+        "correct_endpoints_without_recommendation": 10,
+        "correct_endpoints_without_alarm_or_review": 9,
+        "known_correct_trials_without_a_confirmed_intermediate_error_recommended": null,
+        "observed_correct_endpoints": 10,
+        "acquisition_budget_camera_frames": 3745,
+        "wrong_with_same_approach": 5,
+        "timing": {
+          "100": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 5,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "250": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 4,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "500": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 4,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "1000": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 3,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          }
+        }
+      },
+      "3": {
+        "total": 20,
+        "endpoint_groups": {
+          "wrong_choice": 10,
+          "correct_endpoint": 10
+        },
+        "decisions": {
+          "ALARM": 7,
+          "REVIEW": 3,
+          "NO_ALARM": 10
+        },
+        "recommendations_on_wrong": 7,
+        "recommendations_on_correct": 0,
+        "recommendations_on_incomplete": 0,
+        "correct_endpoints_without_recommendation": 10,
+        "correct_endpoints_without_alarm_or_review": 9,
+        "known_correct_trials_without_a_confirmed_intermediate_error_recommended": null,
+        "observed_correct_endpoints": 10,
+        "acquisition_budget_camera_frames": 3745,
+        "wrong_with_same_approach": 4,
+        "timing": {
+          "100": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 4,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "250": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 3,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "500": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 3,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "1000": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 2,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          }
+        }
+      }
+    },
+    "no_encoder": {
+      "0": {
+        "total": 20,
+        "endpoint_groups": {
+          "wrong_choice": 10,
+          "correct_endpoint": 10
+        },
+        "decisions": {
+          "REVIEW": 10,
+          "NO_ALARM": 10
+        },
+        "recommendations_on_wrong": 0,
+        "recommendations_on_correct": 0,
+        "recommendations_on_incomplete": 0,
+        "correct_endpoints_without_recommendation": 10,
+        "correct_endpoints_without_alarm_or_review": 9,
+        "known_correct_trials_without_a_confirmed_intermediate_error_recommended": null,
+        "observed_correct_endpoints": 10,
+        "acquisition_budget_camera_frames": 3745,
+        "wrong_with_same_approach": 0,
+        "timing": {
+          "100": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "250": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "500": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "1000": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          }
+        }
+      },
+      "1": {
+        "total": 20,
+        "endpoint_groups": {
+          "wrong_choice": 10,
+          "correct_endpoint": 10
+        },
+        "decisions": {
+          "REVIEW": 10,
+          "NO_ALARM": 10
+        },
+        "recommendations_on_wrong": 0,
+        "recommendations_on_correct": 0,
+        "recommendations_on_incomplete": 0,
+        "correct_endpoints_without_recommendation": 10,
+        "correct_endpoints_without_alarm_or_review": 9,
+        "known_correct_trials_without_a_confirmed_intermediate_error_recommended": null,
+        "observed_correct_endpoints": 10,
+        "acquisition_budget_camera_frames": 3745,
+        "wrong_with_same_approach": 0,
+        "timing": {
+          "100": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "250": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "500": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "1000": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          }
+        }
+      },
+      "3": {
+        "total": 20,
+        "endpoint_groups": {
+          "wrong_choice": 10,
+          "correct_endpoint": 10
+        },
+        "decisions": {
+          "REVIEW": 10,
+          "NO_ALARM": 10
+        },
+        "recommendations_on_wrong": 0,
+        "recommendations_on_correct": 0,
+        "recommendations_on_incomplete": 0,
+        "correct_endpoints_without_recommendation": 10,
+        "correct_endpoints_without_alarm_or_review": 9,
+        "known_correct_trials_without_a_confirmed_intermediate_error_recommended": null,
+        "observed_correct_endpoints": 10,
+        "acquisition_budget_camera_frames": 3745,
+        "wrong_with_same_approach": 0,
+        "timing": {
+          "100": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "250": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "500": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "1000": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          }
+        }
+      }
+    },
+    "copied_input_checked": {
+      "0": {
+        "total": 20,
+        "endpoint_groups": {
+          "wrong_choice": 10,
+          "correct_endpoint": 10
+        },
+        "decisions": {
+          "REVIEW": 10,
+          "NO_ALARM": 10
+        },
+        "recommendations_on_wrong": 0,
+        "recommendations_on_correct": 0,
+        "recommendations_on_incomplete": 0,
+        "correct_endpoints_without_recommendation": 10,
+        "correct_endpoints_without_alarm_or_review": 9,
+        "known_correct_trials_without_a_confirmed_intermediate_error_recommended": null,
+        "observed_correct_endpoints": 10,
+        "acquisition_budget_camera_frames": 3745,
+        "wrong_with_same_approach": 0,
+        "timing": {
+          "100": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "250": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "500": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "1000": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          }
+        }
+      },
+      "1": {
+        "total": 20,
+        "endpoint_groups": {
+          "wrong_choice": 10,
+          "correct_endpoint": 10
+        },
+        "decisions": {
+          "REVIEW": 10,
+          "NO_ALARM": 10
+        },
+        "recommendations_on_wrong": 0,
+        "recommendations_on_correct": 0,
+        "recommendations_on_incomplete": 0,
+        "correct_endpoints_without_recommendation": 10,
+        "correct_endpoints_without_alarm_or_review": 9,
+        "known_correct_trials_without_a_confirmed_intermediate_error_recommended": null,
+        "observed_correct_endpoints": 10,
+        "acquisition_budget_camera_frames": 3745,
+        "wrong_with_same_approach": 0,
+        "timing": {
+          "100": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "250": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "500": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "1000": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          }
+        }
+      },
+      "3": {
+        "total": 20,
+        "endpoint_groups": {
+          "wrong_choice": 10,
+          "correct_endpoint": 10
+        },
+        "decisions": {
+          "REVIEW": 10,
+          "NO_ALARM": 10
+        },
+        "recommendations_on_wrong": 0,
+        "recommendations_on_correct": 0,
+        "recommendations_on_incomplete": 0,
+        "correct_endpoints_without_recommendation": 10,
+        "correct_endpoints_without_alarm_or_review": 9,
+        "known_correct_trials_without_a_confirmed_intermediate_error_recommended": null,
+        "observed_correct_endpoints": 10,
+        "acquisition_budget_camera_frames": 3745,
+        "wrong_with_same_approach": 0,
+        "timing": {
+          "100": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "250": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "500": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "1000": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 0,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          }
+        }
+      }
+    },
+    "copied_input_trusted": {
+      "0": {
+        "total": 20,
+        "endpoint_groups": {
+          "wrong_choice": 10,
+          "correct_endpoint": 10
+        },
+        "decisions": {
+          "ALARM": 10,
+          "NO_ALARM": 10
+        },
+        "recommendations_on_wrong": 9,
+        "recommendations_on_correct": 1,
+        "recommendations_on_incomplete": 0,
+        "correct_endpoints_without_recommendation": 9,
+        "correct_endpoints_without_alarm_or_review": 9,
+        "known_correct_trials_without_a_confirmed_intermediate_error_recommended": null,
+        "observed_correct_endpoints": 10,
+        "acquisition_budget_camera_frames": 3745,
+        "wrong_with_same_approach": 6,
+        "timing": {
+          "100": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 6,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "250": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 5,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "500": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 5,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "1000": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 4,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          }
+        }
+      },
+      "1": {
+        "total": 20,
+        "endpoint_groups": {
+          "wrong_choice": 10,
+          "correct_endpoint": 10
+        },
+        "decisions": {
+          "ALARM": 10,
+          "NO_ALARM": 10
+        },
+        "recommendations_on_wrong": 9,
+        "recommendations_on_correct": 1,
+        "recommendations_on_incomplete": 0,
+        "correct_endpoints_without_recommendation": 9,
+        "correct_endpoints_without_alarm_or_review": 9,
+        "known_correct_trials_without_a_confirmed_intermediate_error_recommended": null,
+        "observed_correct_endpoints": 10,
+        "acquisition_budget_camera_frames": 3745,
+        "wrong_with_same_approach": 6,
+        "timing": {
+          "100": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 6,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "250": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 5,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "500": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 5,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "1000": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 4,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          }
+        }
+      },
+      "3": {
+        "total": 20,
+        "endpoint_groups": {
+          "wrong_choice": 10,
+          "correct_endpoint": 10
+        },
+        "decisions": {
+          "ALARM": 10,
+          "NO_ALARM": 10
+        },
+        "recommendations_on_wrong": 9,
+        "recommendations_on_correct": 1,
+        "recommendations_on_incomplete": 0,
+        "correct_endpoints_without_recommendation": 9,
+        "correct_endpoints_without_alarm_or_review": 9,
+        "known_correct_trials_without_a_confirmed_intermediate_error_recommended": null,
+        "observed_correct_endpoints": 10,
+        "acquisition_budget_camera_frames": 3745,
+        "wrong_with_same_approach": 6,
+        "timing": {
+          "100": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 6,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "250": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 5,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "500": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 5,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          },
+          "1000": {
+            "confirmed": 0,
+            "can_fit_known_approaches_including_confirmed": 4,
+            "explicitly_unknown_reference_or_association": 0,
+            "wrong_endpoint_denominator": 10
+          }
+        }
+      }
+    }
+  }
+}
