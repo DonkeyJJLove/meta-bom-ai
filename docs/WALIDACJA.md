@@ -1,4 +1,16 @@
-# Walidacja alarmu na nagraniach fizycznego SO-101
+# Walidacja Meta-BOM AI
+
+| Badanie | Jednostka próby | Wynik, który można sprawdzić |
+|---|---|---|
+| [Dwa miliony nowych prób](../badanie/proby-2m/README.md) | Zakup, rezerwacja, przelew albo syntetyczny zestaw odczytów przed chwytem | Poprawność odmów i poprawność dopuszczeń. W SQLite rozstrzyga stan po transakcji, w kontroli chwytu zwrócona decyzja. |
+| [Porównanie wersji na milionie przypadków](../badanie/walidacja-kontroli-zasobu/README.md) | Ta sama sprawa i te same dane wejściowe w obu wersjach | Los 382 000 prób niedozwolonej zmiany, w tym podmian rozpoznawanych dawniej dopiero po zapisie. |
+| [Telemetria fizycznego STOP](../badanie/RAPORT.md) | Pojedyncza interwencja na stanowisku z publicznym zapisem | Zależnie od źródła można sprawdzić komendę, czas odczytu albo ruch przegubu. |
+
+Kryterium odbioru obejmuje zgodność decyzji i wymaganych dowodów. Spełniło je **1 984 375 z 2 000 000** przypadków w wersji 1.2.0 i **2 000 000 z 2 000 000** po poprawce 1.2.1. W 1 500 000 próbach SQLite oceniający odczytał poprawny stan po 530 000 dopuszczonych operacji i po 970 000 wymaganych odmów lub wstrzymań. Pozostałe 500 000 prób dotyczyło programowej oceny zgody na chwyt.
+
+W serii kontroli chwytu wersja 1.2.0 wydała oczekiwaną decyzję we wszystkich 500 000 przypadków. W 15 625 poprawnych wstrzymaniach zapis uzasadnienia pomijał identyfikator pomiaru z wcześniejszego podejścia. Wersja 1.2.1 przywraca to powiązanie. W jej ponownym przebiegu odtworzono 156 250 oczekiwanych zgód i 343 750 wymaganych blokad, wraz z identyfikatorami dowodów. [Wynik i przykładowy ślad z poprawką](../badanie/proby-2m/robot.md)
+
+## Alarm na nagraniu fizycznego SO-101
 
 Pytanie dotyczy pierwszego kontaktu z niewłaściwym przedmiotem w tym samym podejściu. Za potwierdzone okno 500 ms uznajemy przypadek, w którym monitor poprawnie wskazał obiekt i po kolejnych 500 ms wciąż widać odstęp. Jeśli alarm i przyjęty budżet mieszczą się dopiero w niepewnym przedziale kontaktu, wynik to „możliwe”. Taka ocena wykorzystuje identyfikację przedmiotu i ocenę kolejności zdarzeń na filmie. Fizyczne zatrzymanie wymaga osobnej obserwacji ruchu po interwencji. [Protokół](../monitor/research/comparison/PROTOKOL.md) · [Wyniki publicznych prób STOP](../badanie/RAPORT.md)
 

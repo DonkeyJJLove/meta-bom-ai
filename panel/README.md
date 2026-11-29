@@ -21,3 +21,5 @@ Panel korzysta z lokalnej bazy IndexedDB. Ponowienie dotyczy tego samego mandatu
 | Próba zmiany już zapisanego A4 na A3 | DENY, order_immutable | pierwotna pozycja A4 | 6 → 6 |
 
 Wybierz **Podmiana SKU po zapisaniu zakupu**, złóż zamówienie, a następnie naciśnij **Spróbuj zmienić zapis na A3**. Panel wysyła drugi wpis z A3 pod kluczem pierwszego zamówienia. IndexedDB odrzuca go z błędem `ConstraintError`. Następna transakcja odczytuje pierwotne zamówienie i zapas. Test porównuje ten rezultat z próbą aktualizacji zapisanego SKU przez osobne polecenie SQL w wersji Python. Zakres ochrony w przeglądarce obejmuje operacje wykonane przez interfejs sklepu. Kod z bezpośrednim dostępem do IndexedDB może nadpisać jej zawartość. Wersja SQLite egzekwuje regułę przy modyfikowaniu tabeli zamówień.
+
+Panel pozwala prześledzić jedną próbę i obejrzeć wynik odczytu po jej wykonaniu. W kampanii dwóch milionów przypadków działanie sklepu sprawdza się przez jego interfejs programowy oraz stan tabel SQLite. Wyniki prezentowane w raporcie mają własne identyfikatory prób. [Raport i instrukcja powtórzenia prób](../badanie/proby-2m/README.md)

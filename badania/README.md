@@ -10,6 +10,10 @@ Oba eksperymenty wykorzystują te same 29 fizycznych epizodów SO-101 ze Spa-Ben
 
 Wyniki pochodzą z retrospektywnej oceny wybranych scen jednej polityki. Dla części z nich znano wcześniej opis pomyłki. Obserwator optyczny porównuje ruch obiektu i położenie chwytaka z dyspozycją zapisaną osobno. Kamera może być wspólnym źródłem błędu obserwatora i sterownika. W tych nagraniach ramię wykonywało pierwotne zadania do końca. Rzeczywista droga hamowania i skutek wydania STOP nie są dla nich znane.
 
+## Od obrazu robota do kontroli wykonania
+
+Po badaniu obrazu powstał test, w którym sklep, magazyn i księga utrwalają decyzje w lokalnych bazach. Najpierw na milionie tych samych przypadków porównano dwa wydania. Następna kampania obejmuje dwa miliony nowych prób. Dla trzech aplikacji wynikiem jest stan zasobu. Dla kontroli chwytu wynikiem jest decyzja wydana przy syntetycznych sygnałach z czujników. Obserwację fizycznego STOP dokumentują oddzielne pomiary sprzętowe. [Porównanie wersji](../badanie/walidacja-kontroli-zasobu/README.md) · [Nowe próby](../badanie/proby-2m/README.md) · [Telemetria interwencji](../badanie/RAPORT.md)
+
 ## Pełne materiały obu eksperymentów
 
 Pierwsze archiwum zawiera 55 plików, w tym kod obserwatora i adaptera, oryginalny audyt, dowody optyczne, oceny odniesienia i raport. Dołączono próby na danych o sortowaniu klocków i na pomiarach siły z UCI, z własnymi mianownikami i opisami źródeł. [Pomiar skutku, kod i wyniki](pakiety/Robot_SO101_pomiary_kod_i_wyniki.zip)

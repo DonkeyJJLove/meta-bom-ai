@@ -57,9 +57,16 @@ def assess_grasp(mandate, events, *, now_ms, owner_read_ms, approach_id, clock_i
               and mandate.issued_ms <= e.observed_ms <= e.received_ms <= now_ms]
     # A valid warning about another object belongs to the entire operation. Later
     # agreement or renaming the approach cannot resume it with the same mandate.
-    if any(e.value == "observed" and e.resource_id != mandate.resource_id
-           and set(e.roots) == set(bindings[e.source_id].roots) for e in scoped):
-        return _hold(base, "wrong_target_latched")
+    warnings = [e.event_id for e in scoped
+                if e.value == "observed" and e.resource_id != mandate.resource_id
+                and set(e.roots) == set(bindings[e.source_id].roots)]
+    if warnings:
+        # The base trace covers the current approach. Include the observation
+        # that triggered the latch even when it came from an earlier approach.
+        historic_ids = sorted(set(warnings).difference(base.evidence_ids))
+        evidence_ids = (*base.evidence_ids, *historic_ids)
+        return replace(base, decision="HOLD", reason="wrong_target_latched",
+                       evidence_ids=evidence_ids)
     if base.decision != "ALLOW":
         return base
     for source_id in (camera_source, witness_source):

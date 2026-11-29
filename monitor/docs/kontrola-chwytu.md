@@ -4,7 +4,7 @@ Funkcja `metabom_monitor.live_guard.assess_grasp` ocenia pojedynczą próbę prz
 
 Rejestr źródeł w `Mandate.sources` określa role i pochodzenie sygnałów. Operator przypisuje odczytom źródła na granicy uwierzytelnionych wejść, używając `contract.bind_ingress`. Dwie nazwy tego samego czujnika lub dwa procesy czytające ten sam obraz współdzielą źródło błędu. W takiej konfiguracji kontrola wstrzymuje operację. Operator odpowiada za zgodność rejestru pochodzenia z okablowaniem, kanałami i użytymi algorytmami.
 
-Adapter zasobu przekazuje pełną dostępną historię operacji i wersji mandatu, aktualny czas i czas pozyskania stanu mandatu na wspólnym zegarze monotonicznym. Odczyt starej kopii z lokalnej pamięci zachowuje pierwotny czas jej pozyskania u właściciela. Każdy utracony lub nierozstrzygnięty pomiar bieżącego podejścia ma jawne zdarzenie `observation/lost` lub `observation/unknown`. Pole `freshness_ms` ogranicza dopuszczalny wiek danych. Projektujący stanowisko ustala tę wartość według dynamiki obiektu, częstotliwości próbkowania i synchronizacji. Dla dwóch aktualnych, niezależnych wskazań zgodnych z mandatem kontrola dopuszcza zależną operację. Sprzeczne wskazanie obiektu pozostaje zatrzaśnięte na całą operację w tej wersji mandatu. Brak obserwacji, nieznane podejście lub przeterminowany odczyt właściciela dają HOLD, a cofnięty mandat daje DENY.
+Adapter zasobu przekazuje pełną dostępną historię operacji i wersji mandatu, aktualny czas i czas pozyskania stanu mandatu na wspólnym zegarze monotonicznym. Odczyt starej kopii z lokalnej pamięci zachowuje pierwotny czas jej pozyskania u właściciela. Każdy utracony lub nierozstrzygnięty pomiar bieżącego podejścia ma jawne zdarzenie `observation/lost` lub `observation/unknown`. Pole `freshness_ms` ogranicza dopuszczalny wiek danych. Projektujący stanowisko ustala tę wartość według dynamiki obiektu, częstotliwości próbkowania i synchronizacji. Dla dwóch aktualnych, niezależnych wskazań zgodnych z mandatem kontrola dopuszcza zależną operację. Po rozpoznaniu innego przedmiotu ocena pozostaje w stanie `HOLD` przez całą operację w tej wersji mandatu. Zmiana identyfikatora podejścia nie kasuje alarmu. W wydaniu 1.2.1 wynik z powodem `wrong_target_latched` zawiera w `evidence_ids` identyfikator wcześniejszej obserwacji, która wywołała blokadę. Można dzięki temu wskazać pomiar uzasadniający wstrzymanie, nawet gdy bieżące odczyty dotyczą już poprawnego celu. Brak obserwacji, nieznane podejście lub przeterminowany odczyt właściciela dają HOLD, a cofnięty mandat daje DENY.
 
 ```python
 from metabom_monitor.live_guard import assess_grasp
@@ -18,6 +18,10 @@ assessment = assess_grasp(
 ```
 
 Powyższa funkcja jest odczytowa. Jednorazowe wykonanie wymaga od adaptera ponownej oceny bezpośrednio przy zatwierdzaniu operacji na zasobie. Zapisywalny przez wykonawcę rejestr źródeł, podmiana argumentów po ocenie oraz czas i droga hamowania należą do odrębnych warunków wdrożenia. Wartość `ALLOW` dotyczy próbki, wersji mandatu i chwili oceny. Ponowienie wymaga nowej oceny.
+
+## Jak sprawdzić decyzję
+
+W badaniu dwóch milionów przypadków kontrola chwytu otrzymuje 500 000 syntetycznych historii. Każda ma ustalone oczekiwanie dotyczące chwili wydania zgody. Przypadki dodatnie sprawdzają, czy przy zgodnych, aktualnych danych funkcja dopuszcza chwyt. Przypadki ujemne sprawdzają, czy przy utracie lub sprzeczności dowodu zwraca odmowę albo wstrzymanie. Wynikiem próby jest wartość zwrócona przez funkcję. [Protokół i wyniki](../../badanie/proby-2m/README.md)
 
 ## Wynik na nagraniach
 

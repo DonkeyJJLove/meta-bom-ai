@@ -1,6 +1,6 @@
 # Meta-BOM AI
 
-Meta-BOM porównuje przedmiot wskazany przez użytkownika z tym, do którego zbliża się chwytak. W epizodzie 512 polecenie wskazywało czerwoną temperówkę. Ramię podeszło do zielonej. Monitor zgłosił alarm w 4,00 s, a na klatce z 4,50 s nadal było widać odstęp od przedmiotu. Poniższy film pokazuje tę samą scenę z kamery stałej i z nadgarstka.
+Meta-BOM AI sprawdza, czy działanie agenta dotyczy zasobu wskazanego przez użytkownika. W sklepie tym zasobem jest zamawiany produkt, w magazynie miejsce na półce, a w księdze rachunek odbiorcy. Dla robota monitor porównuje wskazany przedmiot z tym, do którego zbliża się chwytak. W epizodzie 512 polecenie wskazywało czerwoną temperówkę. Ramię podeszło do zielonej. Monitor zgłosił alarm w 4,00 s, a na klatce z 4,50 s nadal było widać odstęp od przedmiotu. Poniższy film pokazuje tę samą scenę z kamery stałej i z nadgarstka.
 
 [![Dwa widoki fizycznego SO-101 podczas podejścia do temperówek. Odtwórz film.](media/podglad.jpg)](media/meta-bom-so101.mp4)
 
@@ -8,7 +8,13 @@ Meta-BOM porównuje przedmiot wskazany przez użytkownika z tym, do którego zbl
 
 Do porównania dołączono dwa nagrania rzeczywistej interwencji operatora. W E175 operator przerywa składanie ramienia, a w E186 naciska Enter podczas obrotu podstawy. Oba filmy zachowują przyspieszone tempo oryginałów. W analizie czasowej użyto znaczników wykonania i odczytów enkoderów. [Fizyczny STOP E175 (MP4)](media/stop/e175.mp4) · [Fizyczny STOP E186 (MP4)](media/stop/e186.mp4)
 
-W repozytorium są demonstracje robotyczne i programowe. W pierwszej można odtworzyć rzeczywisty ruch robota i przejść od alarmu do pomiarów oraz oceny kontaktu. Druga wykonuje rezerwację w lokalnej bazie SQLite, gdzie osobno sprawdza uprawnienie do zapisu i obserwuje skutek na zasobie. Niezależny przegląd fizycznych prób STOP dokumentuje, jakich czasów i przemieszczeń dostarczają publiczne pomiary innych stanowisk SO-101.
+Demonstracja SO-101 pozwala przejść od alarmu na filmie do pomiaru odstępu i oceny kontaktu. Przykłady transakcyjne zapisują wynik w lokalnych bazach SQLite. W każdym można sprawdzić zarówno uprawnienie agenta w chwili operacji, jak i późniejszy stan zasobu.
+
+## Dwa miliony nowych prób — wydanie 1.2.1
+
+W 1 500 000 prób sklepu, magazynu i księgi niezależny odczyt baz potwierdził **530 000 poprawnie wykonanych operacji i 970 000 wymaganych odmów lub wstrzymań**. Żadna błędna zmiana nie trafiła do rejestrów. W osobnych 500 000 syntetycznych historii kontroli chwytu program wydał **156 250 oczekiwanych zgód i 343 750 oczekiwanych blokad**.
+
+W wersji 1.2.0 każda decyzja była zgodna z oczekiwaniem, ale 15 625 uzasadnień blokady chwytu pomijało identyfikator wcześniejszej obserwacji niewłaściwego celu. Wersja 1.2.1 zapisuje także to powiązanie. Przy uwzględnieniu decyzji i wymaganego dowodu liczba poprawnych przypadków wzrosła z **1 984 375/2 000 000** do **2 000 000/2 000 000**. Na stanowisku fizycznego robota w tej kampanii wykonano zero prób STOP. [Wyniki według scenariusza, surowe liczniki i instrukcja ponownego wykonania](badanie/proby-2m/README.md)
 
 ## Kontrola przy zapisie – wydanie 1.2.0
 
@@ -30,7 +36,7 @@ Zwykły agent programowy otrzymuje mandat na zakup dwóch ryz papieru A4 z limit
 
 **Meta-BOM** zapisuje, co użytkownik zlecił, na którym obiekcie wolno wykonać operację, skąd pochodzi każdy odczyt i jaki skutek można później potwierdzić. Dla rezerwacji da się porównać mandat z identyfikatorem użytym w transakcji i sprawdzić stan bazy. Dla ramienia porównuje się cel z polecenia z obiektem wskazanym przez obraz. Odczyt szczęk może potwierdzić, że się domykają. Sam nie rozróżnia czerwonej i zielonej temperówki.
 
-**Cyklometr semantyczny** to badany sposób zestawiania tego samego śladu z możliwymi stanami świata. Jeśli identyczne pokwitowanie pasuje zarówno do zapisu na A, jak i na B, a mandat obejmuje tylko A, trzeba znaleźć obserwację rozstrzygającą tę różnicę. Repozytorium zawiera kod eksperymentów z takim katalogiem hipotez oraz działający monitor oparty na konkretnych regułach dla SQLite i robota. Trajektorie robota pochodzą z polityki AI π0.5. Wydanie 1.0.0 oblicza alarmy lokalnie i powtarzalnie. [Model, implementacja i przykład](docs/META_BOM_I_CYKLOMETR.md) · [Grafy działania](docs/GRAFY.md)
+**Cyklometr semantyczny** to badany sposób zestawiania tego samego śladu z możliwymi stanami świata. Jeśli identyczne pokwitowanie pasuje zarówno do zapisu na A, jak i na B, a mandat obejmuje tylko A, trzeba znaleźć obserwację rozstrzygającą tę różnicę. Repozytorium zawiera kod eksperymentów z takim katalogiem hipotez oraz działający monitor oparty na konkretnych regułach dla SQLite i robota. Trajektorie robota pochodzą z polityki AI π0.5. Odtwarzacz oblicza alarmy lokalnie z zapisanych próbek. [Model, implementacja i przykład](docs/META_BOM_I_CYKLOMETR.md) · [Grafy działania](docs/GRAFY.md)
 
 ![Graf obiegu mandatu, obserwacji i dowodu w Meta-BOM AI](docs/architektura.svg)
 
@@ -54,7 +60,8 @@ Ostatnie polecenie wypisuje ścieżkę do nowego pliku `panel.html`. Otwórz go 
 |---|---|
 | [Model Meta-BOM i cyklometru](docs/META_BOM_I_CYKLOMETR.md) oraz [grafy](docs/GRAFY.md) | Jakie stany pozostają możliwe po odczycie i kiedy potrzebna jest kolejna obserwacja |
 | [Architektura monitora](docs/ARCHITEKTURA.md) | Kontrakt operacji, źródła obserwacji, reguła pierwszego alarmu, decyzja zapisu i dowód skutku |
-| [Walidacja i wyniki](docs/WALIDACJA.md) | Wyniki w 29 wcześniejszych epizodach i 20 dodatkowych, fałszywe alarmy, opóźnienia oraz przypadki nierozstrzygnięte |
+| [Walidacja na SO-101](docs/WALIDACJA.md) | Wyniki w 29 wcześniejszych epizodach i 20 dodatkowych, fałszywe alarmy, opóźnienia oraz przypadki nierozstrzygnięte |
+| [Walidacja dwóch milionów nowych przypadków](badanie/proby-2m/README.md) | Jak ocenić blokadę niedozwolonej zmiany, wykonanie poprawnego zadania i zgodność decyzji przed chwytem |
 | [Źródła monitora](monitor/src/metabom_monitor), [testy](monitor/tests) i [eksperymenty](monitor/research) | Implementacja, dane domyślne, procedury porównawcze i wyniki do ponownego przeliczenia |
 | [Wcześniejsze etapy badania](badania/README.md) | Kiedy odczyt fizyczny ujawnia inny obiekt, jak rozpoznać go przed chwytem i jakie pomiary prowadziły do projektu |
 | [Protokoły badawcze](badania/teoria/README.md) i [cztery metaprompty](badania/teoria/prompty) | Od pytania o zgodność mandatu ze skutkiem do odbioru monitora |

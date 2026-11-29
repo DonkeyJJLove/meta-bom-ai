@@ -68,8 +68,16 @@ class LiveTargetTest(unittest.TestCase):
 
     def test_prior_contradiction_stays_latched_across_approaches(self):
         wrong=replace(self.event("reader", t=81, resource="B"), approach_id="step-0")
-        result=self.evaluate([wrong, *self.events])
+        unrelated = replace(wrong, event_id="other-operation", operation_id="other")
+        other_warning = replace(wrong, event_id="another-warning", approach_id="step-older")
+        result = self.evaluate([unrelated, wrong, wrong, *self.events, other_warning])
+        reordered = self.evaluate([other_warning, unrelated, wrong, *self.events])
+        self.assertEqual(result.evidence_ids, reordered.evidence_ids)
+        self.assertIn(other_warning.event_id, result.evidence_ids)
         self.assertEqual((result.decision, result.reason), ("HOLD", "wrong_target_latched"))
+        self.assertEqual(result.evidence_ids.count(wrong.event_id), 1)
+        self.assertNotIn(unrelated.event_id, result.evidence_ids)
+        self.assertTrue(all(e.event_id in result.evidence_ids for e in self.events))
 
     def test_new_lost_frame_blocks_previous_qualified_target(self):
         self.assertEqual(self.evaluate(self.events+[self.event("camera", t=110,

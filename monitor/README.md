@@ -1,6 +1,6 @@
 # Meta-BOM · monitor mandatu i skutku
 
-Lokalne wydanie 1.2.0 dla Pythona 3.10 lub nowszego. Działa bez sieci po rozpakowaniu. Rezerwacje zmieniają stan w lokalnej bazie demonstracyjnej SQLite. Adapter SO-101 pracuje pasywnie na zarejestrowanych ruchach. Wygenerowany panel HTML działa w przeglądarce bez serwera.
+Lokalne wydanie 1.2.1 dla Pythona 3.10 lub nowszego. Działa bez sieci po rozpakowaniu. Rezerwacje zmieniają stan w lokalnej bazie demonstracyjnej SQLite. Adapter SO-101 pracuje pasywnie na zarejestrowanych ruchach. Wygenerowany panel HTML działa w przeglądarce bez serwera.
 
 ## Uruchomienie
 
@@ -17,6 +17,7 @@ Pierwsze polecenie tworzy odrębny katalog w `wyniki-monitor` i drukuje ścieżk
 ~~~sh
 python start.py summary --budget-ms 250
 python start.py explain 512 --frame 120
+python start.py robot-gate 512 --frame 120
 python start.py replay 512 --budget-ms 500 --out moje-dowody
 python start.py demo --out moje-demonstracje
 python start.py verify ŚCIEŻKA_DO_KATALOGU_PRZEBIEGU
@@ -25,7 +26,7 @@ python start.py verify ŚCIEŻKA_DO_KATALOGU_PRZEBIEGU
 Możesz także zainstalować załączone koło Pythona w swoim środowisku wirtualnym. Pakiet wykonawczy korzysta wyłącznie z biblioteki standardowej. Uruchomienie po instalacji działa spoza katalogu źródłowego.
 
 ~~~sh
-python -m pip install --no-index dist/metabom_monitor-1.2.0-py3-none-any.whl
+python -m pip install --no-index dist/metabom_monitor-1.2.1-py3-none-any.whl
 python -m metabom_monitor demo
 python check.py --installed
 ~~~
@@ -63,7 +64,7 @@ Z katalogu monitor wykonaj poniższe polecenie na istniejącym rejestrze. Monito
 python start.py booking moja-baza reconcile
 ~~~
 
-Instrukcja integracji czujników i kryteria HOLD przed chwytem są w [opisie kontroli chwytu](docs/kontrola-chwytu.md). Zestawienie prób aplikacji jest w [raporcie porównawczym](../badanie/walidacja-kontroli-zasobu/README.md).
+Polecenie `robot-gate` stosuje wymagania kontroli chwytu do konkretnej klatki archiwum. Gdy alarm z wcześniejszego podejścia nadal obowiązuje, pole `evidence_ids` wskazuje także zdarzenie, które wywołało wstrzymanie. Dla próby syntetycznej można podać oba kanały identyfikacji celu i sprawdzić decyzję przed chwytem. Osobną część nowej kampanii stanowią zapisy oceniane przez bezpośredni odczyt baz danych. [Konfiguracja kontroli chwytu](docs/kontrola-chwytu.md) · [Wyniki dwóch milionów nowych przypadków](../badanie/proby-2m/README.md) · [Wcześniejsze porównanie wersji na milionie przypadków](../badanie/walidacja-kontroli-zasobu/README.md)
 
 ## Odtworzenie od surowego obrazu
 

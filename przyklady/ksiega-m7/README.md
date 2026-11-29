@@ -49,3 +49,7 @@ W 200 000 sparowanych przypadkach dla tych samych identyfikatorów i tych samych
 Właściciel inicjalizuje saldo, rejestruje mandat i może go cofnąć. Cofnięcie zapisane przed pobraniem blokady przez transakcję wykonawcy powstrzymuje pierwszy zapis. Odczyt już zatwierdzonej, identycznej operacji zwraca pokwitowanie. Każdy nowy mandat ma własny identyfikator i jednorazowy nonce. Wykonawca składa dane przez funkcję submit. Uchwyt SQLite jest wewnętrzny dla procesu usługi. Ograniczenie roli blokuje samodzielne modyfikowanie mandatu, otwarcia rachunków i istniejących przelewów przez ten uchwyt. Właściciel pliku, kod z pełną kontrolą procesu lub administrator systemu mają szersze możliwości niż badany wykonawca. Archiwalne klucze testowe M7 są publiczne. Kod uruchamia demonstracyjną, odrębną bazę. Skrypty historyczne nadal odtwarzają wcześniejsze zachowanie.
 
 [Archiwalny kod i protokół M7](../../badanie/proby-100000-2026-11-28/README.md)
+
+## Wyniki 500 000 nowych prób księgowych
+
+Księga wykonała 150 000 wymaganych przelewów i zablokowała 350 000 operacji, które wymagały odmowy. W 25 000 próbach zmiany kwoty już wykonanego przelewu zachowała pierwotny wpis i oba salda. Dlatego po całej serii oceniający odczytał 175 000 zatwierdzonych wpisów, w tym 25 000 pochodzących z poprawnego wykonania sprzed próby podmiany. W żadnej z tych prób podmiana nie utworzyła drugiego przelewu. [Wyniki i odtworzenie serii M7](../../badanie/proby-2m/m7.md) · [Porównanie wszystkich czterech rodzin](../../badanie/proby-2m/README.md)

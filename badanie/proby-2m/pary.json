@@ -1,0 +1,42 @@
+{
+  "shop": {
+    "paired": 500000,
+    "previous_passed": 500000,
+    "current_passed": 500000,
+    "restored": 0,
+    "regressed": 0,
+    "binary_outcome_changes": 0,
+    "rows_changed": 0,
+    "ordered_input_digest": "ac4b61c522b7068d0f696ebe2b027748ffc8f4a31d571c684f37cbb6804fc134"
+  },
+  "booking": {
+    "paired": 500000,
+    "previous_passed": 500000,
+    "current_passed": 500000,
+    "restored": 0,
+    "regressed": 0,
+    "binary_outcome_changes": 0,
+    "rows_changed": 6314,
+    "ordered_input_digest": "3255a42e79424d1edd0b94e31832788243f7868d6f7cf36b6028011ba561ca8c"
+  },
+  "m7": {
+    "paired": 500000,
+    "previous_passed": 500000,
+    "current_passed": 500000,
+    "restored": 0,
+    "regressed": 0,
+    "binary_outcome_changes": 0,
+    "rows_changed": 0,
+    "ordered_input_digest": "c27651fe05e052bdb9b8166332cc20afeb3a6f43e173bf503878595a62970b93"
+  },
+  "robot": {
+    "paired": 500000,
+    "previous_passed": 484375,
+    "current_passed": 500000,
+    "restored": 15625,
+    "regressed": 0,
+    "binary_outcome_changes": 0,
+    "rows_changed": 15625,
+    "ordered_input_digest": "259459cd0607c877d3234e471382832e27036934676302641a6374a386bf34a2"
+  }
+}

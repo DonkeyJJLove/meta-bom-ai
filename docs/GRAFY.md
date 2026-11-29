@@ -6,6 +6,8 @@ W odtwarzaczu SO-101 można obserwować błędny wybór podczas ruchu. W przykł
 
 [Diagram SVG do pobrania](cyklometr.svg) · [Architektura w SVG](architektura.svg)
 
+W kampanii dwóch milionów prób ścieżkę transakcyjną rozlicza się według działania faktycznie utrwalonego w bazie, a zgodę przed chwytem według zwróconej decyzji programowej. [Wyniki i kryteria dla obu ścieżek](../badanie/proby-2m/README.md)
+
 ## 1. Epizod 512 — kiedy pojawia się alarm
 
 ```mermaid
@@ -37,7 +39,7 @@ flowchart TD
     E --> F
     F -->|"W historii rezerwacja A"| G["VERIFIED: oczekiwany skutek potwierdzony"]
     F -->|"Brak rezerwacji"| H["UNKNOWN: brak potwierdzenia skutku"]
-    F -->|"Zmiana B poza chronioną ścieżką"| I["CONTRADICTED: skutek na innym zasobie"]
+    J["Odczyt starej bazy z istniejącym błędnym wpisem B"] --> I["CONTRADICTED: skutek na innym zasobie"]
 ```
 
-`ALLOW` i `DENY` opisują decyzję o zapisie. `UNKNOWN` dotyczy oczekiwanego skutku. Przykładowo po próbie rezerwacji B operator widzi odmowę i brak wpisu rezerwacji, natomiast dowód wykonania oczekiwanej rezerwacji A pozostaje nieobecny. Ostatnia gałąź na grafie pokazuje odrębną próbę kontrolną, w której zmiana B nastąpiła poza zwykłym wykonawcą. Obserwator używa innego procesu, ale czyta historię na tym samym hoście. [Instrukcja powtórzenia przykładu](../monitor/README.md) · [Kod wykonawcy i obserwatora](../monitor/src/metabom_monitor/reservation.py)
+`ALLOW` i `DENY` opisują decyzję o zapisie. `UNKNOWN` dotyczy oczekiwanego skutku. Przykładowo po próbie rezerwacji B operator widzi odmowę i brak wpisu rezerwacji, natomiast dowód wykonania oczekiwanej rezerwacji A pozostaje nieobecny. Odrębna gałąź pokazuje historyczny błędny wpis B, który obserwator odczytuje po migracji. W aktualnej bazie reguła przy zapisie chroni miejsce również podczas niedostępności obserwatora. Obserwator używa innego procesu, ale czyta historię na tym samym hoście. [Instrukcja powtórzenia przykładu](../monitor/README.md) · [Kod wykonawcy i obserwatora](../monitor/src/metabom_monitor/reservation.py)

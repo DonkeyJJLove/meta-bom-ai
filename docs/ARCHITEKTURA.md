@@ -1,4 +1,4 @@
-# Jak działa monitor Meta-BOM 1.0.0
+# Jak działa monitor Meta-BOM
 
 Operator zezwala na przeniesienie konkretnego przedmiotu. Monitor porównuje jego identyfikator z obiektem, do którego według kamery zbliżają się szczęki. W epizodzie 512 dyspozycja dotyczy czerwonej temperówki. W 4,00 s monitor po raz trzeci z rzędu wskazuje zieloną, zapisuje pierwszy alarm i wydaje `HOLD` w odtwarzaczu. Przebieg pochodzi z fizycznego SO-101. Decyzja powstała przy odtwarzaniu nagrania. [Kod odtwarzacza](../monitor/src/metabom_monitor/robot.py) · [Wyjaśnienie decyzji w konkretnej klatce](../monitor/src/metabom_monitor/explain.py)
 
@@ -31,9 +31,19 @@ Wynik operacji otrzymuje osobny status. `VERIFIED` oznacza, że świadectwo skut
 
 ## Gdzie działa egzekwowanie
 
-**W lokalnym przykładzie SQLite** wykonawca porównuje ostateczny identyfikator zasobu z uprawnieniem wewnątrz transakcji zapisu. Odczyt jest dozwolony dla miejsc A i B, lecz zapis tylko dla A. Plan dla A połączony z próbą zapisu B kończy się odmową. Osobny proces sprawdza historię zasobu po operacji. Wykonawca i obserwator zależą od tej samej bazy i hosta. [Adapter rezerwacji](../monitor/src/metabom_monitor/reservation.py)
+**Zasób sprawdza mandat przy zapisie.** Agent może przygotować poprawny plan, a do wykonawcy może trafić inny identyfikator. Każda z trzech aplikacji lokalnych wiąże decyzję z konkretną zmianą stanu.
+
+| Zasób | Co sprawdza przy operacji | Co odczytuje weryfikator |
+|---|---|---|
+| Sklep | Aktualną ofertę i warunki zakupu. Przyjęta pozycja zamówienia jest chroniona przed ponowną modyfikacją. | Wiersz zamówienia, cenę i stan zapasu. |
+| Magazyn | Powiązanie miejsca z mandatem oraz decyzją w chwili zajmowania miejsca. | Zajętość miejsca i historię rezerwacji. |
+| Księga M7 | Treść dyspozycji, odbiorcę, kwotę, aktualną wersję uprawnienia i środki. | Wpis przelewu i salda rachunków. |
+
+W magazynie użytkownik może pozwolić na odczyt A i B, a na zapis tylko A. Próba zajęcia B pod takim mandatem kończy się odmową. Wyłączenie świadka może pozbawić monitor wiedzy o skutku. Reguła w bazie nadal działa, a po powrocie obserwacji można odczytać stan ponownie. Weryfikator korzystający z osobnego połączenia z tą samą bazą nadal zależy od jej hosta. [Adapter rezerwacji](../monitor/src/metabom_monitor/reservation.py) · [Sklep](../przyklady/agent-zamawiajacy/README.md) · [Księga](../przyklady/ksiega-m7/README.md)
 
 **W adapterze SO-101** `physical_stop_channel` ma wartość `null`. `ALLOW` i `HOLD` są zapisane jako wynik oceny. Model kontraktowy przewiduje także żądanie STOP, jego potwierdzenie transportowe i odrębne świadectwo bezruchu. W nagraniach Meta-BOM brakuje interwencji i takiego świadectwa. Włączenie modelu do toru wykonawczego robota wymagałoby integracji wyjścia ze sterownikiem oraz pomiaru chwili, w której ramię i szczęki przestały się poruszać. [Jakie dane o STOP udało się znaleźć w publicznych próbach](../badanie/RAPORT.md)
+
+**Przy ocenie zgody na chwyt** funkcja `assess_grasp` otrzymuje mandat od właściciela i historię sygnałów. Dwa kanały mają niezależnie wskazać ten sam przedmiot, w ramach bieżącego podejścia i dopuszczalnego wieku pomiaru. Funkcja zwraca decyzję programową. Gdy wcześniejsze wskazanie innego przedmiotu nadal blokuje tę samą operację, identyfikator tego pomiaru trafia do listy dowodów. W kampanii dwóch milionów przypadków trzy aplikacje oceniano na podstawie stanu rejestrów po próbie, a tę funkcję na podstawie zwróconej decyzji. [Opis kontroli chwytu](../monitor/docs/kontrola-chwytu.md) · [Protokół i wyniki](../badanie/proby-2m/README.md)
 
 ## Z czego składa się zapis Meta-BOM
 

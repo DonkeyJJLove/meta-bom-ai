@@ -76,3 +76,7 @@ Test przeglądarkowy porównuje rzeczywiste wyniki scenariuszy i ich ponowień z
 ```sh
 python test_panel_browser.py --chromium /sciezka/do/chromium
 ```
+
+## Wyniki 500 000 nowych prób zakupowych
+
+Sklep poprawnie wykonał 180 000 zakupów. W 240 000 przypadków odmówił niedozwolonej zmiany, a w 80 000 wstrzymał operację, gdy brakowało warunków do jej realizacji. W 20 000 spraw, w których dwaj klienci próbowali równocześnie użyć jednego mandatu, każdy mandat obciążył zapas dokładnie raz. Osobny odczyt sprawdził treść zamówienia i zapas obu ofert. [Wyniki i odtworzenie serii zakupowej](../../badanie/proby-2m/shop.md) · [Porównanie wszystkich czterech rodzin](../../badanie/proby-2m/README.md)

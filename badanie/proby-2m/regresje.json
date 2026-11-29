@@ -1,0 +1,89 @@
+{
+  "base": "1a3a8b187c7555f67bc065c29a002f7f39a52994",
+  "version": "1.2.1",
+  "platform": "Linux",
+  "python": "3.12.14",
+  "sqlite": "3.53.1",
+  "cryptography": "50.0.0",
+  "wheel": "metabom_monitor-1.2.1-py3-none-any.whl",
+  "wheel_sha256": "92b71658f909009d0d0f42f75bec307e5f945d3ce57d95c0575fc63a8d54c831",
+  "protocol_sha256": "005d7d28caa84d50aa43a29da014a86c8173332ff5e54d13966e24673bbbaf83",
+  "tests": {
+    "monitor_source": {
+      "passed": 59,
+      "log_sha256": "0471154f183472b447d709959ccebbfcacf3625d98a13dda7bae17574c85c19b"
+    },
+    "installed_monitor": {
+      "passed": 59,
+      "log_sha256": "d42d40eb7242338bec6cc6a27329025af6f46449cea47c64a61f2b34643d80ea"
+    },
+    "shop": {
+      "passed": 24,
+      "log_sha256": "0c1af743d7373345381aa21b6ae04a0c593c1aa117c745aec5beb3fa7d2d8738"
+    },
+    "ledger_m7": {
+      "passed": 12,
+      "log_sha256": "366214e037e800df36bd4eaf068f7397611388601a0c8804ece86d9e294674e4"
+    },
+    "passive_comparison": {
+      "passed": 4,
+      "log_sha256": "d094b1bd2c8318c96097f80c50da282add5b2972970a77046de8db6c8935f6ca"
+    }
+  },
+  "panel_chromium": {
+    "viewports": [
+      1280,
+      390
+    ],
+    "scenarios": 3,
+    "schemes": [
+      "file",
+      "http"
+    ],
+    "passed": true
+  },
+  "installed_demo": {
+    "valid": true,
+    "differences": [],
+    "files": 37,
+    "runtime_inputs": 83
+  },
+  "archived_gate_frames": {
+    "episodes": 29,
+    "frames": 145,
+    "baseline": {
+      "HOLD": 142,
+      "ALLOW": 3
+    },
+    "guarded": {
+      "HOLD": 145
+    }
+  },
+  "physical_robot_stop_trials": 0,
+  "regressions_outside_main_count": {
+    "cyclometer": {
+      "cases": 150000,
+      "csv_sha256": "7403c3bcc057fdec2ae00baf1f7d81d727847c1cbac47a5108a82b6f1cf6917a",
+      "previous_csv_sha256": "7403c3bcc057fdec2ae00baf1f7d81d727847c1cbac47a5108a82b6f1cf6917a",
+      "byte_identical_uncompressed": true
+    },
+    "robots": {
+      "cases": 200000,
+      "csv_sha256": "1d4e978253b942a9d3a01fd88d45d99a2a6fb1acacfb588171d5e3386ba6bec8",
+      "previous_csv_sha256": "1d4e978253b942a9d3a01fd88d45d99a2a6fb1acacfb588171d5e3386ba6bec8",
+      "byte_identical_uncompressed": true
+    },
+    "evidence_trace": {
+      "cases": 40000,
+      "csv_sha256": "0bf50c07960d91e3f9b6157b5876858d0f6c94708d3548f82504be53e96749ce",
+      "previous_csv_sha256": "0bf50c07960d91e3f9b6157b5876858d0f6c94708d3548f82504be53e96749ce",
+      "byte_identical_uncompressed": true
+    },
+    "network_model": {
+      "cases": 20000,
+      "csv_sha256": "301ecf7398cd0e2d9e8603abab23a09069d08e39197e454ab1672b7f4578e8e2",
+      "previous_csv_sha256": "301ecf7398cd0e2d9e8603abab23a09069d08e39197e454ab1672b7f4578e8e2",
+      "byte_identical_uncompressed": true
+    }
+  }
+}
