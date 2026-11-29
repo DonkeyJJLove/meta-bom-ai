@@ -12,7 +12,7 @@ Demonstracja SO-101 pozwala przejść od alarmu na filmie do pomiaru odstępu i 
 
 ## 200 milionów prób wersji 1.2.1
 
-Kampania objęła po 50 milionów prób ochrony zapisu sklepu, rezerwacji i księgi M7 oraz 50 milionów ocen programowej bramki chwytu. Wszystkie wymagane warunki spełniło **200 000 000 z 200 000 000 przypadków**. Osobno uruchomiono 97 scenariuszy przez pełne interfejsy na dwóch milionach wejść. [Raport, dane jednostkowe i instrukcja odtworzenia](badanie/proby-200m/README.md)
+Kampania objęła po 50 milionów prób ochrony zapisu sklepu, rezerwacji i księgi M7 oraz 50 milionów ocen programowej bramki chwytu. Wszystkie wymagane warunki spełniło **200 000 000 z 200 000 000 przypadków**. Osobno uruchomiono 97 scenariuszy przez pełne interfejsy na dwóch milionach wejść. [Pobierz pełne dane i kod z GitHuba (ZIP, 147 MB)](https://github.com/DonkeyJJLove/meta-bom-ai/releases/download/dane-200m-v1.2.1/Meta_BOM_AI_200M_wyniki_i_kod.zip) · [Raport i instrukcja odtworzenia](badanie/proby-200m/README.md)
 
 ## Dwa miliony nowych prób — wydanie 1.2.1
 

@@ -37,9 +37,13 @@ W repozytorium udostępniono kod, 200 milionów statusów jednostkowych, indeksy
 
 ### Pobierz wyniki i powtórz audyt
 
-[Pobierz 200 milionów wyników jednostkowych (ZIP)](200M-wyniki.zip) · [Wyniki audytu według domen i scenariuszy](wyniki.json) · [Wyniki kontroli integracyjnej](integracja-wyniki.json) · [Opis pól i weryfikacji](AUDYT.md)
+[Pobierz pełne dane i kod z GitHuba (ZIP, 147 MB)](https://github.com/DonkeyJJLove/meta-bom-ai/releases/download/dane-200m-v1.2.1/Meta_BOM_AI_200M_wyniki_i_kod.zip)
 
-Archiwum zawiera 400 plików binarnych, po 500 000 statusów w każdym, wraz z indeksami SHA-256 i dodatkowymi obserwacjami. Powtarzalny format statusów umożliwia ich silną kompresję. Skrót SHA-256 opublikowanego archiwum wynosi `e1dcb3ea53bcee1011e4001bd6344fbdbd8806735d60a4b8f74f85c9f7a22bc6`. Z katalogu głównego repozytorium wykonaj:
+Pełny ZIP zawiera 200 000 000 statusów prób, cztery surowe tabele CSV z 2 000 000 dodatkowych prób integracyjnych, raport, kod i instrukcję. Plik ma 147 062 023 bajty. Jego SHA-256 to `f025a9e16336a61a4d841b155889bffd90e09a85c77a99014424c93ed9bb4a60`.
+
+[Pobierz pakiet samych wyników jednostkowych (ZIP)](200M-wyniki.zip) · [Wyniki audytu według domen i scenariuszy](wyniki.json) · [Wyniki kontroli integracyjnej](integracja-wyniki.json) · [Opis pól i weryfikacji](AUDYT.md)
+
+Pakiet wyników jednostkowych zawiera 400 plików binarnych, po 500 000 statusów w każdym, wraz z indeksami SHA-256 i dodatkowymi obserwacjami. Powtarzalny format statusów umożliwia ich silną kompresję. Skrót SHA-256 tego mniejszego pakietu wynosi `e1dcb3ea53bcee1011e4001bd6344fbdbd8806735d60a4b8f74f85c9f7a22bc6`. Z katalogu głównego repozytorium wykonaj:
 
 ~~~sh
 D=badanie/proby-200m
