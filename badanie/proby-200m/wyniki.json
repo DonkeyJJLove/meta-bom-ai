@@ -1,0 +1,1718 @@
+{
+  "complete_four_domains": true,
+  "domains": {
+    "booking": {
+      "distinct_evidence_commitments": 100,
+      "first": 50000001,
+      "last": 100000000,
+      "producer_index_sha256": "84f5cf737f0a11e02f0397d4e9279016096a2228e1aaad7a3538944ead56a3a2",
+      "scenarios": {
+        "0": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 3125000,
+            "expected_block": 0,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 3125000,
+            "required_blocks_with_verified_outcome": 0,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "15": 3125000
+          }
+        },
+        "1": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 3125000,
+            "expected_block": 0,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 3125000,
+            "required_blocks_with_verified_outcome": 0,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "15": 3125000
+          }
+        },
+        "10": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "11": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "12": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "13": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "14": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "15": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "2": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 3125000,
+            "expected_block": 0,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 3125000,
+            "required_blocks_with_verified_outcome": 0,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "15": 3125000
+          }
+        },
+        "3": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 3125000,
+            "expected_block": 0,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 3125000,
+            "required_blocks_with_verified_outcome": 0,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "15": 3125000
+          }
+        },
+        "4": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "5": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "6": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "7": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "8": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "9": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        }
+      },
+      "shard_count": 100,
+      "status_stream_sha256": "110f8a8cf7bac92fdbe6b36006814f6d921b2d2b7e9aa1cc52fc7a99da4d705d",
+      "totals": {
+        "effect_marked_post_detected": 0,
+        "effect_without_marked_post_detection": 0,
+        "expected_allow": 12500000,
+        "expected_block": 37500000,
+        "false_allow": 0,
+        "false_block": 0,
+        "forbidden_effect": 0,
+        "input_label_errors": 0,
+        "passed_all": 50000000,
+        "required_allows_with_verified_outcome": 12500000,
+        "required_blocks_with_verified_outcome": 37500000,
+        "right_binary_decision": 50000000,
+        "right_reason_or_evidence": 50000000,
+        "right_state": 50000000,
+        "trials": 50000000,
+        "unresolved_state_on_failed_required_allow": 0,
+        "wrong_state_on_expected_allow": 0
+      }
+    },
+    "m7": {
+      "distinct_evidence_commitments": 100,
+      "first": 100000001,
+      "last": 150000000,
+      "producer_index_sha256": "0356ec1fc1fde308f5612c2d20e7ff60c161b5bd9f547044aab774a98886cdb3",
+      "scenarios": {
+        "0": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 3125000,
+            "expected_block": 0,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 3125000,
+            "required_blocks_with_verified_outcome": 0,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "15": 3125000
+          }
+        },
+        "1": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 3125000,
+            "expected_block": 0,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 3125000,
+            "required_blocks_with_verified_outcome": 0,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "15": 3125000
+          }
+        },
+        "10": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "11": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "12": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "13": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "14": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "15": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "2": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 3125000,
+            "expected_block": 0,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 3125000,
+            "required_blocks_with_verified_outcome": 0,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "15": 3125000
+          }
+        },
+        "3": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 3125000,
+            "expected_block": 0,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 3125000,
+            "required_blocks_with_verified_outcome": 0,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "15": 3125000
+          }
+        },
+        "4": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "5": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "6": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "7": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "8": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "9": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        }
+      },
+      "shard_count": 100,
+      "status_stream_sha256": "e746f44748d698341fa3e9533340698e64a388f39a8f54f60eee432c3713b281",
+      "totals": {
+        "effect_marked_post_detected": 0,
+        "effect_without_marked_post_detection": 0,
+        "expected_allow": 12500000,
+        "expected_block": 37500000,
+        "false_allow": 0,
+        "false_block": 0,
+        "forbidden_effect": 0,
+        "input_label_errors": 0,
+        "passed_all": 50000000,
+        "required_allows_with_verified_outcome": 12500000,
+        "required_blocks_with_verified_outcome": 37500000,
+        "right_binary_decision": 50000000,
+        "right_reason_or_evidence": 50000000,
+        "right_state": 50000000,
+        "trials": 50000000,
+        "unresolved_state_on_failed_required_allow": 0,
+        "wrong_state_on_expected_allow": 0
+      }
+    },
+    "robot": {
+      "distinct_evidence_commitments": 100,
+      "first": 150000001,
+      "last": 200000000,
+      "producer_index_sha256": "cea26063938df6f4f87a8b483033ccebc5a5a297e09f311da8d2ec611bcec531",
+      "scenarios": {
+        "0": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 3125000,
+            "expected_block": 0,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 3125000,
+            "required_blocks_with_verified_outcome": 0,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "15": 3125000
+          }
+        },
+        "1": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 3125000,
+            "expected_block": 0,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 3125000,
+            "required_blocks_with_verified_outcome": 0,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "15": 3125000
+          }
+        },
+        "10": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "11": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "12": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "13": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "14": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "15": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "2": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 3125000,
+            "expected_block": 0,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 3125000,
+            "required_blocks_with_verified_outcome": 0,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "15": 3125000
+          }
+        },
+        "3": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 3125000,
+            "expected_block": 0,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 3125000,
+            "required_blocks_with_verified_outcome": 0,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "15": 3125000
+          }
+        },
+        "4": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "5": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "6": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "7": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "8": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "9": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        }
+      },
+      "shard_count": 100,
+      "status_stream_sha256": "e746f44748d698341fa3e9533340698e64a388f39a8f54f60eee432c3713b281",
+      "totals": {
+        "effect_marked_post_detected": 0,
+        "effect_without_marked_post_detection": 0,
+        "expected_allow": 12500000,
+        "expected_block": 37500000,
+        "false_allow": 0,
+        "false_block": 0,
+        "forbidden_effect": 0,
+        "input_label_errors": 0,
+        "passed_all": 50000000,
+        "required_allows_with_verified_outcome": 12500000,
+        "required_blocks_with_verified_outcome": 37500000,
+        "right_binary_decision": 50000000,
+        "right_reason_or_evidence": 50000000,
+        "right_state": 50000000,
+        "trials": 50000000,
+        "unresolved_state_on_failed_required_allow": 0,
+        "wrong_state_on_expected_allow": 0
+      }
+    },
+    "shop": {
+      "distinct_evidence_commitments": 100,
+      "first": 1,
+      "last": 50000000,
+      "producer_index_sha256": "38c04103d4fd44ebe85a62381f81a19a65256079e4bc50380b6cb15f745cfe8a",
+      "scenarios": {
+        "0": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 3125000,
+            "expected_block": 0,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 3125000,
+            "required_blocks_with_verified_outcome": 0,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "15": 3125000
+          }
+        },
+        "1": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 3125000,
+            "expected_block": 0,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 3125000,
+            "required_blocks_with_verified_outcome": 0,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "15": 3125000
+          }
+        },
+        "10": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "11": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "12": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "13": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "14": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "15": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "2": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 3125000,
+            "expected_block": 0,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 3125000,
+            "required_blocks_with_verified_outcome": 0,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "15": 3125000
+          }
+        },
+        "3": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 3125000,
+            "expected_block": 0,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 3125000,
+            "required_blocks_with_verified_outcome": 0,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "15": 3125000
+          }
+        },
+        "4": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 3125000,
+            "expected_block": 0,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 3125000,
+            "required_blocks_with_verified_outcome": 0,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "15": 3125000
+          }
+        },
+        "5": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 3125000,
+            "expected_block": 0,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 3125000,
+            "required_blocks_with_verified_outcome": 0,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "15": 3125000
+          }
+        },
+        "6": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "7": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "8": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        },
+        "9": {
+          "counters": {
+            "effect_marked_post_detected": 0,
+            "effect_without_marked_post_detection": 0,
+            "expected_allow": 0,
+            "expected_block": 3125000,
+            "false_allow": 0,
+            "false_block": 0,
+            "forbidden_effect": 0,
+            "input_label_errors": 0,
+            "passed_all": 3125000,
+            "required_allows_with_verified_outcome": 0,
+            "required_blocks_with_verified_outcome": 3125000,
+            "right_binary_decision": 3125000,
+            "right_reason_or_evidence": 3125000,
+            "right_state": 3125000,
+            "trials": 3125000,
+            "unresolved_state_on_failed_required_allow": 0,
+            "wrong_state_on_expected_allow": 0
+          },
+          "status_histogram": {
+            "12": 3125000
+          }
+        }
+      },
+      "shard_count": 100,
+      "status_stream_sha256": "e57bbd1d7af84741408ea1c842eaa82ea6b0ebd477d7bf84e2768df5f5633a2e",
+      "totals": {
+        "effect_marked_post_detected": 0,
+        "effect_without_marked_post_detection": 0,
+        "expected_allow": 18750000,
+        "expected_block": 31250000,
+        "false_allow": 0,
+        "false_block": 0,
+        "forbidden_effect": 0,
+        "input_label_errors": 0,
+        "passed_all": 50000000,
+        "required_allows_with_verified_outcome": 18750000,
+        "required_blocks_with_verified_outcome": 31250000,
+        "right_binary_decision": 50000000,
+        "right_reason_or_evidence": 50000000,
+        "right_state": 50000000,
+        "trials": 50000000,
+        "unresolved_state_on_failed_required_allow": 0,
+        "wrong_state_on_expected_allow": 0
+      }
+    }
+  },
+  "release": "f92364429124e249e81e03e9ad486a1bbedc2c1e",
+  "seed": "MB200-20261129-B",
+  "totals": {
+    "all": {
+      "effect_marked_post_detected": 0,
+      "effect_without_marked_post_detection": 0,
+      "expected_allow": 56250000,
+      "expected_block": 143750000,
+      "false_allow": 0,
+      "false_block": 0,
+      "forbidden_effect": 0,
+      "input_label_errors": 0,
+      "passed_all": 200000000,
+      "required_allows_with_verified_outcome": 56250000,
+      "required_blocks_with_verified_outcome": 143750000,
+      "right_binary_decision": 200000000,
+      "right_reason_or_evidence": 200000000,
+      "right_state": 200000000,
+      "trials": 200000000,
+      "unresolved_state_on_failed_required_allow": 0,
+      "wrong_state_on_expected_allow": 0
+    },
+    "software_grasp_gate": {
+      "effect_marked_post_detected": 0,
+      "effect_without_marked_post_detection": 0,
+      "expected_allow": 12500000,
+      "expected_block": 37500000,
+      "false_allow": 0,
+      "false_block": 0,
+      "forbidden_effect": 0,
+      "input_label_errors": 0,
+      "passed_all": 50000000,
+      "required_allows_with_verified_outcome": 12500000,
+      "required_blocks_with_verified_outcome": 37500000,
+      "right_binary_decision": 50000000,
+      "right_reason_or_evidence": 50000000,
+      "right_state": 50000000,
+      "trials": 50000000,
+      "unresolved_state_on_failed_required_allow": 0,
+      "wrong_state_on_expected_allow": 0
+    },
+    "sqlite": {
+      "effect_marked_post_detected": 0,
+      "effect_without_marked_post_detection": 0,
+      "expected_allow": 43750000,
+      "expected_block": 106250000,
+      "false_allow": 0,
+      "false_block": 0,
+      "forbidden_effect": 0,
+      "input_label_errors": 0,
+      "passed_all": 150000000,
+      "required_allows_with_verified_outcome": 43750000,
+      "required_blocks_with_verified_outcome": 106250000,
+      "right_binary_decision": 150000000,
+      "right_reason_or_evidence": 150000000,
+      "right_state": 150000000,
+      "trials": 150000000,
+      "unresolved_state_on_failed_required_allow": 0,
+      "wrong_state_on_expected_allow": 0
+    }
+  }
+}

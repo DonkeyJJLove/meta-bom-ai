@@ -10,6 +10,10 @@ Do porównania dołączono dwa nagrania rzeczywistej interwencji operatora. W E1
 
 Demonstracja SO-101 pozwala przejść od alarmu na filmie do pomiaru odstępu i oceny kontaktu. Przykłady transakcyjne zapisują wynik w lokalnych bazach SQLite. W każdym można sprawdzić zarówno uprawnienie agenta w chwili operacji, jak i późniejszy stan zasobu.
 
+## 200 milionów prób wersji 1.2.1
+
+Kampania objęła po 50 milionów prób ochrony zapisu sklepu, rezerwacji i księgi M7 oraz 50 milionów ocen programowej bramki chwytu. Wszystkie wymagane warunki spełniło **200 000 000 z 200 000 000 przypadków**. Osobno uruchomiono 97 scenariuszy przez pełne interfejsy na dwóch milionach wejść. [Raport, dane jednostkowe i instrukcja odtworzenia](badanie/proby-200m/README.md)
+
 ## Dwa miliony nowych prób — wydanie 1.2.1
 
 W 1 500 000 prób sklepu, magazynu i księgi niezależny odczyt baz potwierdził **530 000 poprawnie wykonanych operacji i 970 000 wymaganych odmów lub wstrzymań**. Żadna błędna zmiana nie trafiła do rejestrów. W osobnych 500 000 syntetycznych historii kontroli chwytu program wydał **156 250 oczekiwanych zgód i 343 750 oczekiwanych blokad**.

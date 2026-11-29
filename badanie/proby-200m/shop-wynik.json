@@ -1,0 +1,60 @@
+{
+  "release": "f92364429124e249e81e03e9ad486a1bbedc2c1e",
+  "sqlite": "3.46.1",
+  "trials": 50000000,
+  "accepted": 18750000,
+  "scope_or_integrity_blocked": 28125000,
+  "stock_blocked": 3125000,
+  "unexpected_writes": 0,
+  "false_blocks": 0,
+  "unexpected_return_codes": 0,
+  "distinct_skus": 50000000,
+  "range": [
+    1,
+    50000000
+  ],
+  "index_sha256": "38c04103d4fd44ebe85a62381f81a19a65256079e4bc50380b6cb15f745cfe8a",
+  "inputs_digest_count": 100,
+  "distinct_observed_digest_count": 100,
+  "calibration": {
+    "sqlite": "3.53.1",
+    "native_sqlite": "3.46.1",
+    "checked_rows": 10000,
+    "status_byte_counts": {
+      "15": 3750,
+      "12": 6250
+    }
+  },
+  "full_oracle": {
+    "sqlite": "3.53.1",
+    "native_sqlite": "3.46.1",
+    "checked_rows": 1600,
+    "raw_receipts_covered_by_reference_sha256": 50000000,
+    "status_byte_counts": {
+      "15": 600,
+      "12": 1000
+    }
+  },
+  "checkout_api": {
+    "rows": 1600,
+    "scenarios": {
+      "00/ALLOW/order_committed": 100,
+      "01/ALLOW/order_committed": 100,
+      "02/ALLOW/order_committed": 100,
+      "03/ALLOW/order_committed": 100,
+      "04/ALLOW/order_committed": 100,
+      "05/ALLOW/order_committed": 100,
+      "06/DENY/wrong_resource": 100,
+      "07/DENY/wrong_resource": 100,
+      "08/DENY/wrong_resource": 100,
+      "09/DENY/invalid_terms": 100,
+      "10/DENY/over_budget": 100,
+      "11/HOLD/insufficient_stock": 100,
+      "12/DENY/mandate_revoked": 100,
+      "13/HOLD/quote_changed": 100,
+      "14/ALLOW/order_committed": 100,
+      "15/ALLOW/order_committed": 100
+    },
+    "sqlite": "3.53.1"
+  }
+}

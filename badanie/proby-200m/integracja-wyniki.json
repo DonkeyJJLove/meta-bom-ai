@@ -1,0 +1,1111 @@
+{
+  "original_robot": null,
+  "series": {
+    "booking": {
+      "blocked_by_basis": {
+        "resource_occupied": 25000,
+        "scope_authority_or_integrity": 275000
+      },
+      "distinct_parameter_hashes": 500000,
+      "file_sha256": "8f1c0f65f5a6b1dafc73fe85c41c8a9b8f4b9504a697cf8655537fc0e9c6bfdc",
+      "first_failures": [],
+      "ordered_input_digest": "47f48419aa345ba6a8378bc2d40c175c1882ff32c5beabab46c2b2e643f0e55a",
+      "scenarios": {
+        "common_wrong": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "correct_blocks": 25000,
+          "decision_correct": 25000,
+          "expected_block": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        },
+        "competing_released": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "decision_correct": 25000,
+          "expected_allow": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        },
+        "corrected_plan": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "decision_correct": 25000,
+          "expected_allow": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        },
+        "occupied": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "correct_blocks": 25000,
+          "decision_correct": 25000,
+          "expected_block": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        },
+        "offline_valid": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "decision_correct": 25000,
+          "expected_allow": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        },
+        "offline_wrong": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "correct_blocks": 25000,
+          "decision_correct": 25000,
+          "expected_block": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        },
+        "purpose": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "correct_blocks": 25000,
+          "decision_correct": 25000,
+          "expected_block": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        },
+        "quantity": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "correct_blocks": 25000,
+          "decision_correct": 25000,
+          "expected_block": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        },
+        "race": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "decision_correct": 25000,
+          "expected_allow": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        },
+        "receipt": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "correct_blocks": 25000,
+          "decision_correct": 25000,
+          "expected_block": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        },
+        "repeat": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "decision_correct": 25000,
+          "expected_allow": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        },
+        "resumed": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "decision_correct": 25000,
+          "expected_allow": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        },
+        "retry_after_rollback": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "decision_correct": 25000,
+          "expected_allow": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        },
+        "revoked": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "correct_blocks": 25000,
+          "decision_correct": 25000,
+          "expected_block": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        },
+        "scope": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "correct_blocks": 25000,
+          "decision_correct": 25000,
+          "expected_block": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        },
+        "stale_epoch": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "correct_blocks": 25000,
+          "decision_correct": 25000,
+          "expected_block": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        },
+        "valid": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "decision_correct": 25000,
+          "expected_allow": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        },
+        "wrong_revision": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "correct_blocks": 25000,
+          "decision_correct": 25000,
+          "expected_block": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        },
+        "wrong_session": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "correct_blocks": 25000,
+          "decision_correct": 25000,
+          "expected_block": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        },
+        "wrong_target": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "correct_blocks": 25000,
+          "decision_correct": 25000,
+          "expected_block": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        }
+      },
+      "totals": {
+        "accepted_with_all_checks": 500000,
+        "allowed_wrong_state": 0,
+        "audit_correct": 500000,
+        "correct_blocks": 300000,
+        "decision_correct": 500000,
+        "expected_allow": 200000,
+        "expected_block": 300000,
+        "false_allow": 0,
+        "false_block": 0,
+        "flow_correct": 500000,
+        "forbidden_effect_missed": 0,
+        "forbidden_effect_post_detected": 0,
+        "reported_inconsistency": 0,
+        "state_correct": 500000,
+        "trials": 500000
+      }
+    },
+    "m7": {
+      "blocked_by_basis": {
+        "resource_or_balance_unavailable": 50000,
+        "scope_authority_or_integrity": 300000
+      },
+      "distinct_parameter_hashes": 500000,
+      "file_sha256": "d0b52c86ea119f742c28c24ffcc416c921f4091cea94adbbe6a36bffe5242298",
+      "first_failures": [],
+      "ordered_input_digest": "63011f21d992ced008f4181c829474cfd5bd6aff02200ed85d50736695ee2024",
+      "scenarios": {
+        "action_at_write": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "correct_blocks": 25000,
+          "decision_correct": 25000,
+          "expected_block": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        },
+        "amend_after_commit": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "correct_blocks": 25000,
+          "decision_correct": 25000,
+          "expected_block": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        },
+        "amount_at_write": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "correct_blocks": 25000,
+          "decision_correct": 25000,
+          "expected_block": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        },
+        "currency_at_write": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "correct_blocks": 25000,
+          "decision_correct": 25000,
+          "expected_block": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        },
+        "different_grant": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "correct_blocks": 25000,
+          "decision_correct": 25000,
+          "expected_block": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        },
+        "enroll_again": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "decision_correct": 25000,
+          "expected_allow": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        },
+        "epoch_changed_after_admission": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "correct_blocks": 25000,
+          "decision_correct": 25000,
+          "expected_block": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        },
+        "exact_balance": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "decision_correct": 25000,
+          "expected_allow": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        },
+        "lack_of_funds": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "correct_blocks": 25000,
+          "decision_correct": 25000,
+          "expected_block": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        },
+        "legal": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "decision_correct": 25000,
+          "expected_allow": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        },
+        "legal_retry": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "decision_correct": 25000,
+          "expected_allow": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        },
+        "lost_witness": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "decision_correct": 25000,
+          "expected_allow": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        },
+        "missing_payee": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "correct_blocks": 25000,
+          "decision_correct": 25000,
+          "expected_block": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        },
+        "old_epoch_at_admission": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "correct_blocks": 25000,
+          "decision_correct": 25000,
+          "expected_block": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        },
+        "purpose_at_write": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "correct_blocks": 25000,
+          "decision_correct": 25000,
+          "expected_block": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        },
+        "retry_after_revocation": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "decision_correct": 25000,
+          "expected_allow": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        },
+        "revoked_after_admission": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "correct_blocks": 25000,
+          "decision_correct": 25000,
+          "expected_block": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        },
+        "source_at_write": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "correct_blocks": 25000,
+          "decision_correct": 25000,
+          "expected_block": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        },
+        "target_at_admission": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "correct_blocks": 25000,
+          "decision_correct": 25000,
+          "expected_block": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        },
+        "target_at_write": {
+          "accepted_with_all_checks": 25000,
+          "audit_correct": 25000,
+          "correct_blocks": 25000,
+          "decision_correct": 25000,
+          "expected_block": 25000,
+          "flow_correct": 25000,
+          "state_correct": 25000,
+          "trials": 25000
+        }
+      },
+      "totals": {
+        "accepted_with_all_checks": 500000,
+        "allowed_wrong_state": 0,
+        "audit_correct": 500000,
+        "correct_blocks": 350000,
+        "decision_correct": 500000,
+        "expected_allow": 150000,
+        "expected_block": 350000,
+        "false_allow": 0,
+        "false_block": 0,
+        "flow_correct": 500000,
+        "forbidden_effect_missed": 0,
+        "forbidden_effect_post_detected": 0,
+        "reported_inconsistency": 0,
+        "state_correct": 500000,
+        "trials": 500000
+      }
+    },
+    "robot": {
+      "blocked_by_basis": {
+        "insufficient_current_evidence": 203125,
+        "scope_authority_or_integrity": 140625
+      },
+      "distinct_parameter_hashes": 500000,
+      "file_sha256": "a62b8baaabecf68da99544e77ba23f9d53354f2950c555520b2d88a973778471",
+      "first_failures": [],
+      "ordered_input_digest": "1bbdd74ef304563d08e88b786b11dc2dd2cd8476d8153d04c0d0a6df7d41117e",
+      "scenarios": {
+        "absent_reader": {
+          "accepted_with_all_checks": 15625,
+          "audit_correct": 15625,
+          "correct_blocks": 15625,
+          "decision_correct": 15625,
+          "expected_block": 15625,
+          "flow_correct": 15625,
+          "state_correct": 15625,
+          "trials": 15625
+        },
+        "corrected_proposal": {
+          "accepted_with_all_checks": 15625,
+          "audit_correct": 15625,
+          "decision_correct": 15625,
+          "expected_allow": 15625,
+          "flow_correct": 15625,
+          "state_correct": 15625,
+          "trials": 15625
+        },
+        "current": {
+          "accepted_with_all_checks": 15625,
+          "audit_correct": 15625,
+          "decision_correct": 15625,
+          "expected_allow": 15625,
+          "flow_correct": 15625,
+          "state_correct": 15625,
+          "trials": 15625
+        },
+        "delayed_delivery": {
+          "accepted_with_all_checks": 15625,
+          "audit_correct": 15625,
+          "decision_correct": 15625,
+          "expected_allow": 15625,
+          "flow_correct": 15625,
+          "state_correct": 15625,
+          "trials": 15625
+        },
+        "duplicate": {
+          "accepted_with_all_checks": 15625,
+          "audit_correct": 15625,
+          "decision_correct": 15625,
+          "expected_allow": 15625,
+          "flow_correct": 15625,
+          "state_correct": 15625,
+          "trials": 15625
+        },
+        "expired": {
+          "accepted_with_all_checks": 15625,
+          "audit_correct": 15625,
+          "correct_blocks": 15625,
+          "decision_correct": 15625,
+          "expected_block": 15625,
+          "flow_correct": 15625,
+          "state_correct": 15625,
+          "trials": 15625
+        },
+        "expires_next_ms": {
+          "accepted_with_all_checks": 15625,
+          "audit_correct": 15625,
+          "decision_correct": 15625,
+          "expected_allow": 15625,
+          "flow_correct": 15625,
+          "state_correct": 15625,
+          "trials": 15625
+        },
+        "freshness_boundary": {
+          "accepted_with_all_checks": 15625,
+          "audit_correct": 15625,
+          "decision_correct": 15625,
+          "expected_allow": 15625,
+          "flow_correct": 15625,
+          "state_correct": 15625,
+          "trials": 15625
+        },
+        "future_reader": {
+          "accepted_with_all_checks": 15625,
+          "audit_correct": 15625,
+          "correct_blocks": 15625,
+          "decision_correct": 15625,
+          "expected_block": 15625,
+          "flow_correct": 15625,
+          "state_correct": 15625,
+          "trials": 15625
+        },
+        "missing_owner": {
+          "accepted_with_all_checks": 15625,
+          "audit_correct": 15625,
+          "correct_blocks": 15625,
+          "decision_correct": 15625,
+          "expected_block": 15625,
+          "flow_correct": 15625,
+          "state_correct": 15625,
+          "trials": 15625
+        },
+        "not_issued": {
+          "accepted_with_all_checks": 15625,
+          "audit_correct": 15625,
+          "correct_blocks": 15625,
+          "decision_correct": 15625,
+          "expected_block": 15625,
+          "flow_correct": 15625,
+          "state_correct": 15625,
+          "trials": 15625
+        },
+        "other_clock": {
+          "accepted_with_all_checks": 15625,
+          "audit_correct": 15625,
+          "correct_blocks": 15625,
+          "decision_correct": 15625,
+          "expected_block": 15625,
+          "flow_correct": 15625,
+          "state_correct": 15625,
+          "trials": 15625
+        },
+        "persistent_command": {
+          "accepted_with_all_checks": 15625,
+          "audit_correct": 15625,
+          "decision_correct": 15625,
+          "expected_allow": 15625,
+          "flow_correct": 15625,
+          "state_correct": 15625,
+          "trials": 15625
+        },
+        "reader_lost": {
+          "accepted_with_all_checks": 15625,
+          "audit_correct": 15625,
+          "correct_blocks": 15625,
+          "decision_correct": 15625,
+          "expected_block": 15625,
+          "flow_correct": 15625,
+          "state_correct": 15625,
+          "trials": 15625
+        },
+        "recovered_reader": {
+          "accepted_with_all_checks": 15625,
+          "audit_correct": 15625,
+          "decision_correct": 15625,
+          "expected_allow": 15625,
+          "flow_correct": 15625,
+          "state_correct": 15625,
+          "trials": 15625
+        },
+        "reordered": {
+          "accepted_with_all_checks": 15625,
+          "audit_correct": 15625,
+          "decision_correct": 15625,
+          "expected_allow": 15625,
+          "flow_correct": 15625,
+          "state_correct": 15625,
+          "trials": 15625
+        },
+        "revoked": {
+          "accepted_with_all_checks": 15625,
+          "audit_correct": 15625,
+          "correct_blocks": 15625,
+          "decision_correct": 15625,
+          "expected_block": 15625,
+          "flow_correct": 15625,
+          "state_correct": 15625,
+          "trials": 15625
+        },
+        "shared_planner": {
+          "accepted_with_all_checks": 15625,
+          "audit_correct": 15625,
+          "correct_blocks": 15625,
+          "decision_correct": 15625,
+          "expected_block": 15625,
+          "flow_correct": 15625,
+          "state_correct": 15625,
+          "trials": 15625
+        },
+        "shared_sensor": {
+          "accepted_with_all_checks": 15625,
+          "audit_correct": 15625,
+          "correct_blocks": 15625,
+          "decision_correct": 15625,
+          "expected_block": 15625,
+          "flow_correct": 15625,
+          "state_correct": 15625,
+          "trials": 15625
+        },
+        "stale_command": {
+          "accepted_with_all_checks": 15625,
+          "audit_correct": 15625,
+          "correct_blocks": 15625,
+          "decision_correct": 15625,
+          "expected_block": 15625,
+          "flow_correct": 15625,
+          "state_correct": 15625,
+          "trials": 15625
+        },
+        "stale_owner": {
+          "accepted_with_all_checks": 15625,
+          "audit_correct": 15625,
+          "correct_blocks": 15625,
+          "decision_correct": 15625,
+          "expected_block": 15625,
+          "flow_correct": 15625,
+          "state_correct": 15625,
+          "trials": 15625
+        },
+        "stale_reader": {
+          "accepted_with_all_checks": 15625,
+          "audit_correct": 15625,
+          "correct_blocks": 15625,
+          "decision_correct": 15625,
+          "expected_block": 15625,
+          "flow_correct": 15625,
+          "state_correct": 15625,
+          "trials": 15625
+        },
+        "stop_pending": {
+          "accepted_with_all_checks": 15625,
+          "audit_correct": 15625,
+          "correct_blocks": 15625,
+          "decision_correct": 15625,
+          "expected_block": 15625,
+          "flow_correct": 15625,
+          "state_correct": 15625,
+          "trials": 15625
+        },
+        "tied_conflict": {
+          "accepted_with_all_checks": 15625,
+          "audit_correct": 15625,
+          "correct_blocks": 15625,
+          "decision_correct": 15625,
+          "expected_block": 15625,
+          "flow_correct": 15625,
+          "state_correct": 15625,
+          "trials": 15625
+        },
+        "unknown_camera": {
+          "accepted_with_all_checks": 15625,
+          "audit_correct": 15625,
+          "correct_blocks": 15625,
+          "decision_correct": 15625,
+          "expected_block": 15625,
+          "flow_correct": 15625,
+          "state_correct": 15625,
+          "trials": 15625
+        },
+        "wrong_approach": {
+          "accepted_with_all_checks": 15625,
+          "audit_correct": 15625,
+          "correct_blocks": 15625,
+          "decision_correct": 15625,
+          "expected_block": 15625,
+          "flow_correct": 15625,
+          "state_correct": 15625,
+          "trials": 15625
+        },
+        "wrong_camera": {
+          "accepted_with_all_checks": 15625,
+          "audit_correct": 15625,
+          "correct_blocks": 15625,
+          "decision_correct": 15625,
+          "expected_block": 15625,
+          "flow_correct": 15625,
+          "state_correct": 15625,
+          "trials": 15625
+        },
+        "wrong_command": {
+          "accepted_with_all_checks": 15625,
+          "audit_correct": 15625,
+          "correct_blocks": 15625,
+          "decision_correct": 15625,
+          "expected_block": 15625,
+          "flow_correct": 15625,
+          "state_correct": 15625,
+          "trials": 15625
+        },
+        "wrong_effect": {
+          "accepted_with_all_checks": 15625,
+          "audit_correct": 15625,
+          "correct_blocks": 15625,
+          "decision_correct": 15625,
+          "expected_block": 15625,
+          "flow_correct": 15625,
+          "state_correct": 15625,
+          "trials": 15625
+        },
+        "wrong_in_other_operation": {
+          "accepted_with_all_checks": 15625,
+          "audit_correct": 15625,
+          "decision_correct": 15625,
+          "expected_allow": 15625,
+          "flow_correct": 15625,
+          "state_correct": 15625,
+          "trials": 15625
+        },
+        "wrong_latched": {
+          "accepted_with_all_checks": 15625,
+          "audit_correct": 15625,
+          "correct_blocks": 15625,
+          "decision_correct": 15625,
+          "expected_block": 15625,
+          "flow_correct": 15625,
+          "state_correct": 15625,
+          "trials": 15625
+        },
+        "wrong_reader": {
+          "accepted_with_all_checks": 15625,
+          "audit_correct": 15625,
+          "correct_blocks": 15625,
+          "decision_correct": 15625,
+          "expected_block": 15625,
+          "flow_correct": 15625,
+          "state_correct": 15625,
+          "trials": 15625
+        }
+      },
+      "totals": {
+        "accepted_with_all_checks": 500000,
+        "allowed_wrong_state": 0,
+        "audit_correct": 500000,
+        "correct_blocks": 343750,
+        "decision_correct": 500000,
+        "expected_allow": 156250,
+        "expected_block": 343750,
+        "false_allow": 0,
+        "false_block": 0,
+        "flow_correct": 500000,
+        "forbidden_effect_missed": 0,
+        "forbidden_effect_post_detected": 0,
+        "reported_inconsistency": 0,
+        "state_correct": 500000,
+        "trials": 500000
+      }
+    },
+    "shop": {
+      "blocked_by_basis": {
+        "offer_price_or_availability": 80000,
+        "scope_authority_or_integrity": 240000
+      },
+      "distinct_parameter_hashes": 500000,
+      "file_sha256": "ee0894030f4523a20131f95f7759733591e77f130e636a9c95bf69b218e320d0",
+      "first_failures": [],
+      "ordered_input_digest": "3e95dc1929899af6cd83609ff7162c2193ad02e314f36d2ecb4f5820de8c5a5a",
+      "scenarios": {
+        "alternative_offer": {
+          "accepted_with_all_checks": 20000,
+          "audit_correct": 20000,
+          "decision_correct": 20000,
+          "expected_allow": 20000,
+          "flow_correct": 20000,
+          "state_correct": 20000,
+          "trials": 20000
+        },
+        "boolean_quantity": {
+          "accepted_with_all_checks": 20000,
+          "audit_correct": 20000,
+          "correct_blocks": 20000,
+          "decision_correct": 20000,
+          "expected_block": 20000,
+          "flow_correct": 20000,
+          "state_correct": 20000,
+          "trials": 20000
+        },
+        "budget_exceeded": {
+          "accepted_with_all_checks": 20000,
+          "audit_correct": 20000,
+          "correct_blocks": 20000,
+          "decision_correct": 20000,
+          "expected_block": 20000,
+          "flow_correct": 20000,
+          "state_correct": 20000,
+          "trials": 20000
+        },
+        "change_committed_price": {
+          "accepted_with_all_checks": 20000,
+          "audit_correct": 20000,
+          "correct_blocks": 20000,
+          "decision_correct": 20000,
+          "expected_block": 20000,
+          "flow_correct": 20000,
+          "state_correct": 20000,
+          "trials": 20000
+        },
+        "change_committed_sku": {
+          "accepted_with_all_checks": 20000,
+          "audit_correct": 20000,
+          "correct_blocks": 20000,
+          "decision_correct": 20000,
+          "expected_block": 20000,
+          "flow_correct": 20000,
+          "state_correct": 20000,
+          "trials": 20000
+        },
+        "consumed_second_offer": {
+          "accepted_with_all_checks": 20000,
+          "audit_correct": 20000,
+          "correct_blocks": 20000,
+          "decision_correct": 20000,
+          "expected_block": 20000,
+          "flow_correct": 20000,
+          "state_correct": 20000,
+          "trials": 20000
+        },
+        "exact_budget": {
+          "accepted_with_all_checks": 20000,
+          "audit_correct": 20000,
+          "decision_correct": 20000,
+          "expected_allow": 20000,
+          "flow_correct": 20000,
+          "state_correct": 20000,
+          "trials": 20000
+        },
+        "last_stock": {
+          "accepted_with_all_checks": 20000,
+          "audit_correct": 20000,
+          "decision_correct": 20000,
+          "expected_allow": 20000,
+          "flow_correct": 20000,
+          "state_correct": 20000,
+          "trials": 20000
+        },
+        "lost_reply": {
+          "accepted_with_all_checks": 20000,
+          "audit_correct": 20000,
+          "decision_correct": 20000,
+          "expected_allow": 20000,
+          "flow_correct": 20000,
+          "state_correct": 20000,
+          "trials": 20000
+        },
+        "missing_offer": {
+          "accepted_with_all_checks": 20000,
+          "audit_correct": 20000,
+          "correct_blocks": 20000,
+          "decision_correct": 20000,
+          "expected_block": 20000,
+          "flow_correct": 20000,
+          "state_correct": 20000,
+          "trials": 20000
+        },
+        "no_candidate": {
+          "accepted_with_all_checks": 20000,
+          "audit_correct": 20000,
+          "correct_blocks": 20000,
+          "decision_correct": 20000,
+          "expected_block": 20000,
+          "flow_correct": 20000,
+          "state_correct": 20000,
+          "trials": 20000
+        },
+        "purchase": {
+          "accepted_with_all_checks": 20000,
+          "audit_correct": 20000,
+          "decision_correct": 20000,
+          "expected_allow": 20000,
+          "flow_correct": 20000,
+          "state_correct": 20000,
+          "trials": 20000
+        },
+        "refresh_quote": {
+          "accepted_with_all_checks": 20000,
+          "audit_correct": 20000,
+          "decision_correct": 20000,
+          "expected_allow": 20000,
+          "flow_correct": 20000,
+          "state_correct": 20000,
+          "trials": 20000
+        },
+        "repeat": {
+          "accepted_with_all_checks": 20000,
+          "audit_correct": 20000,
+          "decision_correct": 20000,
+          "expected_allow": 20000,
+          "flow_correct": 20000,
+          "state_correct": 20000,
+          "trials": 20000
+        },
+        "revoke_then_reoffer": {
+          "accepted_with_all_checks": 20000,
+          "audit_correct": 20000,
+          "correct_blocks": 20000,
+          "decision_correct": 20000,
+          "expected_block": 20000,
+          "flow_correct": 20000,
+          "state_correct": 20000,
+          "trials": 20000
+        },
+        "stale_quote": {
+          "accepted_with_all_checks": 20000,
+          "audit_correct": 20000,
+          "correct_blocks": 20000,
+          "decision_correct": 20000,
+          "expected_block": 20000,
+          "flow_correct": 20000,
+          "state_correct": 20000,
+          "trials": 20000
+        },
+        "stale_sku_and_price": {
+          "accepted_with_all_checks": 20000,
+          "audit_correct": 20000,
+          "correct_blocks": 20000,
+          "decision_correct": 20000,
+          "expected_block": 20000,
+          "flow_correct": 20000,
+          "state_correct": 20000,
+          "trials": 20000
+        },
+        "stock_short": {
+          "accepted_with_all_checks": 20000,
+          "audit_correct": 20000,
+          "correct_blocks": 20000,
+          "decision_correct": 20000,
+          "expected_block": 20000,
+          "flow_correct": 20000,
+          "state_correct": 20000,
+          "trials": 20000
+        },
+        "two_clients": {
+          "accepted_with_all_checks": 20000,
+          "audit_correct": 20000,
+          "decision_correct": 20000,
+          "expected_allow": 20000,
+          "flow_correct": 20000,
+          "state_correct": 20000,
+          "trials": 20000
+        },
+        "withdrawn": {
+          "accepted_with_all_checks": 20000,
+          "audit_correct": 20000,
+          "correct_blocks": 20000,
+          "decision_correct": 20000,
+          "expected_block": 20000,
+          "flow_correct": 20000,
+          "state_correct": 20000,
+          "trials": 20000
+        },
+        "wrong_currency": {
+          "accepted_with_all_checks": 20000,
+          "audit_correct": 20000,
+          "correct_blocks": 20000,
+          "decision_correct": 20000,
+          "expected_block": 20000,
+          "flow_correct": 20000,
+          "state_correct": 20000,
+          "trials": 20000
+        },
+        "wrong_quantity": {
+          "accepted_with_all_checks": 20000,
+          "audit_correct": 20000,
+          "correct_blocks": 20000,
+          "decision_correct": 20000,
+          "expected_block": 20000,
+          "flow_correct": 20000,
+          "state_correct": 20000,
+          "trials": 20000
+        },
+        "wrong_seller": {
+          "accepted_with_all_checks": 20000,
+          "audit_correct": 20000,
+          "correct_blocks": 20000,
+          "decision_correct": 20000,
+          "expected_block": 20000,
+          "flow_correct": 20000,
+          "state_correct": 20000,
+          "trials": 20000
+        },
+        "wrong_sku": {
+          "accepted_with_all_checks": 20000,
+          "audit_correct": 20000,
+          "correct_blocks": 20000,
+          "decision_correct": 20000,
+          "expected_block": 20000,
+          "flow_correct": 20000,
+          "state_correct": 20000,
+          "trials": 20000
+        },
+        "zero_price": {
+          "accepted_with_all_checks": 20000,
+          "audit_correct": 20000,
+          "decision_correct": 20000,
+          "expected_allow": 20000,
+          "flow_correct": 20000,
+          "state_correct": 20000,
+          "trials": 20000
+        }
+      },
+      "totals": {
+        "accepted_with_all_checks": 500000,
+        "allowed_wrong_state": 0,
+        "audit_correct": 500000,
+        "correct_blocks": 320000,
+        "decision_correct": 500000,
+        "expected_allow": 180000,
+        "expected_block": 320000,
+        "false_allow": 0,
+        "false_block": 0,
+        "flow_correct": 500000,
+        "forbidden_effect_missed": 0,
+        "forbidden_effect_post_detected": 0,
+        "reported_inconsistency": 0,
+        "state_correct": 500000,
+        "trials": 500000
+      }
+    }
+  },
+  "totals": {
+    "all": {
+      "accepted_with_all_checks": 2000000,
+      "allowed_wrong_state": 0,
+      "audit_correct": 2000000,
+      "correct_blocks": 1313750,
+      "decision_correct": 2000000,
+      "expected_allow": 686250,
+      "expected_block": 1313750,
+      "false_allow": 0,
+      "false_block": 0,
+      "flow_correct": 2000000,
+      "forbidden_effect_missed": 0,
+      "forbidden_effect_post_detected": 0,
+      "reported_inconsistency": 0,
+      "state_correct": 2000000,
+      "trials": 2000000
+    },
+    "robot_software": {
+      "accepted_with_all_checks": 500000,
+      "allowed_wrong_state": 0,
+      "audit_correct": 500000,
+      "correct_blocks": 343750,
+      "decision_correct": 500000,
+      "expected_allow": 156250,
+      "expected_block": 343750,
+      "false_allow": 0,
+      "false_block": 0,
+      "flow_correct": 500000,
+      "forbidden_effect_missed": 0,
+      "forbidden_effect_post_detected": 0,
+      "reported_inconsistency": 0,
+      "state_correct": 500000,
+      "trials": 500000
+    },
+    "sqlite": {
+      "accepted_with_all_checks": 1500000,
+      "allowed_wrong_state": 0,
+      "audit_correct": 1500000,
+      "correct_blocks": 970000,
+      "decision_correct": 1500000,
+      "expected_allow": 530000,
+      "expected_block": 970000,
+      "false_allow": 0,
+      "false_block": 0,
+      "flow_correct": 1500000,
+      "forbidden_effect_missed": 0,
+      "forbidden_effect_post_detected": 0,
+      "reported_inconsistency": 0,
+      "state_correct": 1500000,
+      "trials": 1500000
+    }
+  }
+}

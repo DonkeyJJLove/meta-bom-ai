@@ -1,0 +1,16 @@
+{
+  "selection": "SHA-256(MB200-20261129-B/robot/portable-check)[:8], big-endian modulo 100",
+  "cpython": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "pypy": "3.11.17 (ec82f20141cf, Oct 13 2026, 15:02:27)\n[PyPy 8.0.1 with GCC 14.2.1 20250110 (Red Hat 14.2.1-11)]",
+  "outside_main_count": true,
+  "same_input_response_digest": true,
+  "same_status_bytes": true,
+  "first": 175500001,
+  "last": 176000000,
+  "sha256": "0629172aa49f7fd68103e5a60c17dbbb68850967038f0e1526480bfbabb72423",
+  "input_response_sha256": "be12d1cd67352f822cb5ca2767630f3ca26a1f6636630fe0b28f6c58826e94a7",
+  "counters": {
+    "15": 125000,
+    "12": 375000
+  }
+}
