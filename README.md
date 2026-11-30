@@ -10,6 +10,8 @@ Do porównania dołączono dwa nagrania rzeczywistej interwencji operatora. W E1
 
 Demonstracja SO-101 pozwala przejść od alarmu na filmie do pomiaru odstępu i oceny kontaktu. Przykłady transakcyjne zapisują wynik w lokalnych bazach SQLite. W każdym można sprawdzić zarówno uprawnienie agenta w chwili operacji, jak i późniejszy stan zasobu.
 
+**[Licencja badawcza i zasady modyfikacji](LICENSE.md).** Możesz uruchamiać własne próby i publikować ich wyniki. Autor odradza zmiany w mechanizmach ochrony i pomiaru. Po modyfikacji trzeba ponownie sprawdzić tożsamość obserwowanego zasobu, czas alarmu i niezależność odczytu. Zakres odpowiedzialności za skutki zmian określa licencja.
+
 ## 200 milionów prób wersji 1.2.1
 
 Kampania objęła po 50 milionów prób ochrony zapisu sklepu, rezerwacji i księgi M7 oraz 50 milionów ocen programowej bramki chwytu. Wszystkie wymagane warunki spełniło **200 000 000 z 200 000 000 przypadków**. Osobno uruchomiono 97 scenariuszy przez pełne interfejsy na dwóch milionach wejść. [Pobierz pełne dane i kod z GitHuba (ZIP, 147 MB)](https://github.com/DonkeyJJLove/meta-bom-ai/releases/download/dane-200m-v1.2.1/Meta_BOM_AI_200M_wyniki_i_kod.zip) · [Raport i instrukcja odtworzenia](badanie/proby-200m/README.md)
