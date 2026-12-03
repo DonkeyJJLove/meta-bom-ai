@@ -12,6 +12,10 @@ Demonstracja SO-101 pozwala przejść od alarmu na filmie do pomiaru odstępu i 
 
 **[Licencja badawcza i zasady modyfikacji](LICENSE.md).** Możesz uruchamiać własne próby i publikować ich wyniki. Autor odradza zmiany w mechanizmach ochrony i pomiaru. Po modyfikacji trzeba ponownie sprawdzić tożsamość obserwowanego zasobu, czas alarmu i niezależność odczytu. Zakres odpowiedzialności za skutki zmian określa licencja.
 
+## Archiwum badań Meta-BOM
+
+[Katalog źródeł i doświadczeń](https://github.com/DonkeyJJLove/writeups/tree/master/badania/meta-bom/stages/20261203) · [Writeup z dowodami](https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203) · [Pakiety ZIP i sumy kontrolne](https://github.com/DonkeyJJLove/writeups/releases/tag/meta-bom-20261203-v1) · [Próby fizyczne i monitor SO-101](https://github.com/DonkeyJJLove/writeups/tree/master/badania/meta-bom/stages/20261203/experiments/SO-PRECONTACT) · [Kampania 200M](https://github.com/DonkeyJJLove/writeups/tree/master/badania/meta-bom/stages/20261203/experiments/TX-200M).
+
 ## 200 milionów prób wersji 1.2.1
 
 Kampania objęła po 50 milionów prób ochrony zapisu sklepu, rezerwacji i księgi M7 oraz 50 milionów ocen programowej bramki chwytu. Wszystkie wymagane warunki spełniło **200 000 000 z 200 000 000 przypadków**. Osobno uruchomiono 97 scenariuszy przez pełne interfejsy na dwóch milionach wejść. [Pobierz pełne dane i kod z GitHuba (ZIP, 147 MB)](https://github.com/DonkeyJJLove/meta-bom-ai/releases/download/dane-200m-v1.2.1/Meta_BOM_AI_200M_wyniki_i_kod.zip) · [Raport i instrukcja odtworzenia](badanie/proby-200m/README.md)
