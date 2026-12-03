@@ -176,6 +176,7 @@ def run_block(spec):
           closing(sqlite3.connect(uri, uri=True)) as observer,
           gzip.open(path, "wt", compresslevel=1, newline="") as out):
         ledger.initialize(blank)
+        blank.backup(owner)  # Open writers only on an initialized resource.
         observer.execute("PRAGMA query_only=ON")
         writer = csv.writer(out, lineterminator="\n")
         for group in range(start, stop):

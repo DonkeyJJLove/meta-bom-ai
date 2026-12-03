@@ -61,6 +61,7 @@ def chunk(spec):
         gzip.open(tmp, "wt", compresslevel=2, newline="") as log,
     ):
         ledger.initialize(blank)
+        blank.backup(owner)  # Open writers only on an initialized resource.
         w = csv.writer(log, lineterminator="\n")
         for block in range(start, end):
             seed = 20261129 + block

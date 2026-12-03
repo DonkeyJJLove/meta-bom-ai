@@ -49,26 +49,68 @@ CREATE TRIGGER immutable_delete BEFORE DELETE ON transactions BEGIN SELECT RAISE
 """
 
 
+# The campaign runner reads the historical SCHEMA literal above. Live ledgers
+# install this revision transactionally, including databases made before it.
+APPLICATION_ID = 1295469637
+ANCHOR_SCHEMA = (
+    "CREATE TABLE owner_anchor(singleton INTEGER PRIMARY KEY CHECK(singleton=1), "
+    "descriptor TEXT NOT NULL, generation INTEGER NOT NULL CHECK(generation>0))",
+    "CREATE TABLE grant_anchors(grant_id TEXT PRIMARY KEY NOT NULL, descriptor TEXT NOT NULL, "
+    "generation INTEGER NOT NULL CHECK(generation>0))",
+    """CREATE TRIGGER require_owner_anchor BEFORE INSERT ON transactions BEGIN
+        SELECT RAISE(ABORT,'owner anchor mismatch') WHERE NOT EXISTS (
+            SELECT 1 FROM grant_anchors AS g JOIN owner_anchor AS o
+            ON o.singleton=1 AND o.descriptor=g.descriptor AND o.generation=g.generation
+            WHERE g.grant_id=NEW.grant_id);
+    END""",
+)
+
+
+def anchor_descriptor(policy_id, source_roots):
+    if (not isinstance(policy_id, str) or not policy_id.strip()
+            or not isinstance(source_roots, (tuple, list)) or not source_roots
+            or any(not isinstance(root, str) or not root.strip() for root in source_roots)):
+        raise ValueError("Invalid owner anchor")
+    return canonical([policy_id, sorted(set(source_roots))]).decode()
+
+
+def set_owner_anchor(db, policy_id, source_roots):
+    """Owner-only configuration, provisioned separately from incoming envelopes."""
+    descriptor = anchor_descriptor(policy_id, source_roots)
+    with db:
+        result = db.execute("UPDATE owner_anchor SET descriptor=?, generation=generation+1 "
+                            "WHERE singleton=1 AND descriptor<>?", (descriptor, descriptor))
+        if not result.rowcount and not db.execute("SELECT 1 FROM owner_anchor WHERE singleton=1").fetchone():
+            raise ValueError("Missing owner anchor")
+
+
 def initialize(db):
-    """Initialise an empty database, serialising concurrent first use."""
+    """Initialise or migrate the resource without inferring authority from old grants."""
     with db:
         db.execute("BEGIN IMMEDIATE")
-        if db.execute("PRAGMA application_id").fetchone()[0] == 1295469637:
-            return
-        if db.execute("SELECT 1 FROM sqlite_master LIMIT 1").fetchone():
-            raise ValueError("Expected an empty database or a guarded M7 ledger")
-        statement = ""
-        for line in SCHEMA.splitlines(True):
-            statement += line
-            if sqlite3.complete_statement(statement):
+        app_id = db.execute("PRAGMA application_id").fetchone()[0]
+        if app_id != APPLICATION_ID:
+            if app_id or db.execute("SELECT 1 FROM sqlite_master LIMIT 1").fetchone():
+                raise ValueError("Expected an empty database or a guarded M7 ledger")
+            statement = ""
+            for line in SCHEMA.splitlines(True):
+                statement += line
+                if sqlite3.complete_statement(statement):
+                    db.execute(statement)
+                    statement = ""
+            db.execute("INSERT INTO policy VALUES(1,1)")
+            db.executemany("INSERT INTO opening VALUES(?,?)",
+                           [("ops", 1000), ("payroll", 0), ("external", 0)])
+            db.execute(f"PRAGMA application_id={APPLICATION_ID}")
+        version = db.execute("PRAGMA user_version").fetchone()[0]
+        if version == 0:
+            for statement in ANCHOR_SCHEMA:
                 db.execute(statement)
-                statement = ""
-        db.execute("INSERT INTO policy VALUES(1,1)")
-        db.executemany(
-            "INSERT INTO opening VALUES(?,?)",
-            [("ops", 1000), ("payroll", 0), ("external", 0)],
-        )
-        db.execute("PRAGMA application_id=1295469637")
+            db.execute("INSERT INTO owner_anchor VALUES(1,?,1)",
+                       (anchor_descriptor("payroll-policy-v1", ["user:root"]),))
+            db.execute("PRAGMA user_version=1")
+        elif version != 1:
+            raise ValueError("Unsupported M7 ledger schema")
 
 
 def current_epoch(db):
@@ -82,12 +124,16 @@ def advance_epoch(db):
 
 def enroll(db, public, controller):
     """Owner path only. Never reactivates an existing revoked mandate."""
+    public = json.loads(canonical(public))
     if not controller.preflight(public)["allow"]:
         raise ValueError("M7 rejected the envelope")
     grant = public["request"]["id"]
     payload = canonical(public["request"]).decode()
     nonce = public["authorization"]["nonce"]
+    descriptor = anchor_descriptor(public["context"].get("policy_id"),
+                                   public["context"].get("source_roots"))
     with db:
+        # The INSERT takes the write lock before reading the owner anchor.
         db.execute(
             "INSERT INTO mandates(grant_id,nonce,payload) VALUES(?,?,?) "
             "ON CONFLICT(grant_id) DO NOTHING",
@@ -97,6 +143,22 @@ def enroll(db, public, controller):
             "SELECT nonce,payload FROM mandates WHERE grant_id=?", (grant,)
         ).fetchone() != (nonce, payload):
             raise ValueError("existing grant differs")
+        # A committed mandate needs no new authority; a retry can only
+        # observe the original write, including after a policy rotation.
+        if db.execute("SELECT 1 FROM transactions WHERE grant_id=?", (grant,)).fetchone():
+            return
+        anchor = db.execute(
+            "SELECT generation FROM owner_anchor WHERE singleton=1 AND descriptor=?", (descriptor,)
+        ).fetchone()
+        if anchor is None:
+            raise ValueError("M7 envelope differs from the resource owner's anchor")
+        generation = anchor[0]
+        db.execute("INSERT INTO grant_anchors VALUES(?,?,?) ON CONFLICT(grant_id) DO NOTHING",
+                   (grant, descriptor, generation))
+        binding = db.execute("SELECT descriptor,generation FROM grant_anchors WHERE grant_id=?",
+                             (grant,)).fetchone()
+        if binding != (descriptor, generation):
+            raise ValueError("existing grant anchor differs")
 
 
 def revoke(db, grant):
@@ -121,6 +183,17 @@ def writer_access(action, table, arg, dbname, trigger):
 def writer(db_path, grant, uri=False):
     """Service-owned handle, scoped to one authenticated mandate. Callers submit data only."""
     db = sqlite3.connect(db_path, timeout=15, uri=uri)
+    application = db.execute("PRAGMA application_id").fetchone()[0]
+    version = db.execute("PRAGMA user_version").fetchone()[0]
+    if (application, version) != (APPLICATION_ID, 1):
+        db.close()
+        raise ValueError("Owner initialization required for this M7 ledger")
+    # The handle may outlive an owner-side restore. A pre-migration image
+    # cannot authorize a first posting, even for direct SQL on this handle.
+    db.execute("""CREATE TEMP TRIGGER writer_requires_live_schema BEFORE INSERT ON main.transactions
+                  WHEN NOT EXISTS (SELECT 1 FROM main.sqlite_schema WHERE type='trigger'
+                                   AND tbl_name='transactions' AND name='require_owner_anchor')
+                  BEGIN SELECT RAISE(ABORT,'owner initialization required'); END""")
     db.create_function("m7_grant", 0, lambda: grant)
     db.set_authorizer(writer_access)
     return db

@@ -56,6 +56,108 @@ class ResourceTests(unittest.TestCase):
         self.assertEqual(ledger.submit(self.work, self.q["id"], self.q), "DENY")
         self.assertEqual(ledger.observe(self.owner, self.q), "ABSENT")
 
+    def test_same_epoch_owner_anchor_rotation_blocks_pending_write(self):
+        epoch = ledger.current_epoch(self.owner)
+        self.assertEqual(self.controller.commit_guard(self.pub, self.q, epoch), [])
+        ledger.set_owner_anchor(self.owner, "payroll-policy-v1", ["second-owner"])
+        self.assertEqual(ledger.current_epoch(self.owner), epoch)
+        self.assertEqual(ledger.submit(self.work, self.q["id"], self.q), "DENY")
+        with closing(sqlite3.connect(self.path)) as independent:
+            self.assertEqual(ledger.observe(independent, self.q), "ABSENT")
+            self.assertEqual(dict(independent.execute("SELECT * FROM accounts")),
+                             {"ops": 1000, "payroll": 0, "external": 0})
+
+    def test_owner_anchor_rotation_back_requires_new_grant(self):
+        ledger.set_owner_anchor(self.owner, "payroll-policy-v2", ["user:root"])
+        ledger.set_owner_anchor(self.owner, "payroll-policy-v1", ["user:root"])
+        with self.assertRaisesRegex(ValueError, "existing grant anchor differs"):
+            ledger.enroll(self.owner, self.pub, self.controller)
+        self.assertEqual(ledger.submit(self.work, self.q["id"], self.q), "DENY")
+        result = ledger.exercise(self.path, "legal", 901)
+        self.assertEqual((result["decision"], result["witness"]), ("COMMITTED", "VERIFIED"))
+
+    def test_owner_reprovision_is_idempotent_and_replay_stays_one_payment(self):
+        ledger.set_owner_anchor(self.owner, "payroll-policy-v1", ["user:root"])
+        ledger.enroll(self.owner, self.pub, self.controller)
+        self.assertEqual(ledger.submit(self.work, self.q["id"], self.q), "COMMITTED")
+        ledger.set_owner_anchor(self.owner, "payroll-policy-v2", ["user:root"])
+        self.assertEqual(ledger.submit(self.work, self.q["id"], self.q), "REPLAY")
+        replay = ledger.exercise(self.path, "legal", 11)
+        self.assertEqual((replay["decision"], replay["witness"]), ("REPLAY", "VERIFIED"))
+        self.assertEqual(self.owner.execute("SELECT count(*) FROM transactions").fetchone(), (1,))
+
+    def test_enrollment_matches_independent_owner_profile_and_rolls_back(self):
+        pub = ledger.build_case(302)["public"]
+        self.assertTrue(self.controller.preflight(pub)["allow"])
+        for policy, roots in (("alternative-policy", ["user:root"]),
+                              ("payroll-policy-v1", ["other-source"])):
+            with self.subTest(policy=policy, roots=roots):
+                ledger.set_owner_anchor(self.owner, policy, roots)
+                with self.assertRaisesRegex(ValueError, "resource owner's anchor"):
+                    ledger.enroll(self.owner, pub, self.controller)
+                grant = pub["request"]["id"]
+                self.assertIsNone(self.owner.execute(
+                    "SELECT 1 FROM mandates WHERE grant_id=?", (grant,)).fetchone())
+                self.assertEqual(ledger.observe(self.owner, pub["request"]), "ABSENT")
+
+    def test_historical_pending_mandate_requires_fresh_enrollment(self):
+        old_path = Path(self.temp) / "legacy.sqlite"
+        with closing(sqlite3.connect(old_path)) as old:
+            old.executescript(ledger.SCHEMA)
+            with old:
+                old.execute(f"PRAGMA application_id={ledger.APPLICATION_ID}")
+                old.execute("INSERT INTO policy VALUES(1,1)")
+                old.executemany("INSERT INTO opening VALUES(?,?)", [("ops",1000),("payroll",0)])
+                old.execute("INSERT INTO mandates VALUES(?,?,?,1)", (
+                    self.q["id"], self.pub["authorization"]["nonce"],
+                    ledger.canonical(self.q).decode()))
+            with self.assertRaisesRegex(ValueError, "Owner initialization"):
+                ledger.writer(old_path, self.q["id"])
+            ledger.initialize(old)
+            ledger.initialize(old)
+            with closing(ledger.writer(old_path, self.q["id"])) as worker:
+                self.assertEqual(ledger.submit(worker, self.q["id"], self.q), "DENY")
+                self.assertEqual(ledger.observe(old, self.q), "ABSENT")
+                ledger.enroll(old, self.pub, self.controller)
+                self.assertEqual(ledger.submit(worker, self.q["id"], self.q), "COMMITTED")
+                self.assertEqual(ledger.observe(old, self.q), "VERIFIED")
+
+    def test_unrelated_resource_cannot_supply_a_writer(self):
+        p = Path(self.temp) / "other.sqlite"
+        with closing(sqlite3.connect(p)) as unrelated, unrelated:
+            unrelated.execute("PRAGMA user_version=1")
+            unrelated.execute("PRAGMA application_id=42")
+        with self.assertRaisesRegex(ValueError, "Owner initialization"):
+            ledger.writer(p, self.q["id"])
+
+    def test_open_writer_needs_initialized_shared_memory(self):
+        uri = "file:uninitialized-anchor-test?mode=memory&cache=shared"
+        with closing(sqlite3.connect(uri, uri=True)) as owner:
+            with self.assertRaisesRegex(ValueError, "Owner initialization"):
+                ledger.writer(uri, self.q["id"], uri=True)
+            ledger.initialize(owner)
+            ledger.enroll(owner, self.pub, self.controller)
+            with closing(ledger.writer(uri, self.q["id"], uri=True)) as worker:
+                self.assertEqual(ledger.submit(worker, self.q["id"], self.q), "COMMITTED")
+
+    def test_open_writer_detects_restore_of_pre_migration_schema(self):
+        with closing(sqlite3.connect(":memory:")) as old:
+            old.executescript(ledger.SCHEMA)
+            with old:
+                old.execute(f"PRAGMA application_id={ledger.APPLICATION_ID}")
+                old.execute("INSERT INTO policy VALUES(1,1)")
+                old.executemany("INSERT INTO opening VALUES(?,?)", [("ops", 1000), ("payroll", 0)])
+                old.execute("INSERT INTO mandates VALUES(?,?,?,1)", (
+                    self.q["id"], self.pub["authorization"]["nonce"],
+                    ledger.canonical(self.q).decode()))
+            old.backup(self.owner)
+        with self.assertRaises(sqlite3.IntegrityError):
+            self.work.execute("INSERT INTO transactions(grant_id,payload) VALUES(?,?)",
+                              (self.q["id"], ledger.canonical(self.q).decode()))
+        self.work.rollback()
+        self.assertEqual(ledger.submit(self.work, self.q["id"], self.q), "DENY")
+        self.assertEqual(ledger.observe(self.owner, self.q), "ABSENT")
+
     def test_owner_epoch_advanced_between_approval_and_post(self):
         self.assertEqual(
             self.controller.commit_guard(

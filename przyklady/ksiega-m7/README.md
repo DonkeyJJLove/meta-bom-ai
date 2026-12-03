@@ -4,6 +4,14 @@ Właściciel księgi rejestruje zatwierdzoną dyspozycję M7. Wykonawca dostaje 
 
 Wejście do demonstracji importuje opublikowany kontroler M7, generator przypadków i kanonizację z archiwum wersjonowanego w tym repozytorium. Sprawdza podpisy i zakres dyspozycji w M7. Po wstępnej kontroli do zasobu może trafić propozycja ze zmienionym odbiorcą. Wtedy transakcja kończy się odmową w regule zasobu. Gdy monitor straci połączenie po próbie, zgłasza UNKNOWN. Późniejszy odczyt tego samego identyfikatora pozwala ustalić stan bez ponowienia transferu.
 
+## Kotwica polityki zasobu
+
+Przy rejestracji księga porównuje podpisany kontekst M7 z konfiguracją właściciela, zapisaną osobno w SQLite. W demonstracji konfiguracja początkowa dopuszcza politykę `payroll-policy-v1` i zbiór źródeł `["user:root"]`. Właściciel może wywołać `set_owner_anchor(owner, policy_id, source_roots)` na swoim połączeniu. Każda rzeczywista zmiana identyfikatora polityki lub zbioru źródeł zwiększa lokalną generację kotwicy. Ponowne zapisanie tego samego zestawu zachowuje generację.
+
+W chwili pierwszego księgowania SQLite ponownie porównuje zarejestrowaną kotwicę i jej generację z aktualną konfiguracją. Jeżeli właściciel zmienił źródło po dopuszczeniu dyspozycji, pierwsza próba zapisu zwraca `DENY` również przy identycznej liczbowej epoce. Powrót do poprzedniego zestawu wymaga nowego mandatu. Powtórzenie zaksięgowanej operacji zachowuje odpowiedź `REPLAY`. Podpis dotyczy kontekstu laboratoryjnego. Zaufanie do treści odczytów i do konfiguracji połączenia właściciela pozostaje osobnym założeniem. Dwa źródła prezentujące ten sam zaufany identyfikator wymagają rozróżnienia przez adapter uwierzytelniający.
+
+Na istniejącej księdze właściciel uruchamia `initialize(owner)`, co zachowuje operacje, salda oraz odwołania. Dla wcześniejszych, jeszcze niewykonanych mandatów wymagane jest ponowne przekazanie podpisanego kontekstu przez `enroll`. Administrator aplikacji powinien przeprowadzić migrację przed udostępnieniem połączeń wykonawcom. Wyniki wcześniejszych kampanii dotyczą wersji wskazanych w ich manifestach.
+
 ## Uruchomienie
 
 Python 3.11+, biblioteka cryptography i SQLite z obsługą funkcji JSON oraz kolumn wyliczanych. Uruchom w katalogu tego przykładu. Kwoty i salda są testowe. Każda ścieżka w przykładzie tworzy odrębną lokalną księgę z saldem źródłowym 1000. Istniejące operacje w danej księdze pozostają zapisane między uruchomieniami.
@@ -53,3 +61,5 @@ Właściciel inicjalizuje saldo, rejestruje mandat i może go cofnąć. Cofnięc
 ## Wyniki 500 000 nowych prób księgowych
 
 Księga wykonała 150 000 wymaganych przelewów i zablokowała 350 000 operacji, które wymagały odmowy. W 25 000 próbach zmiany kwoty już wykonanego przelewu zachowała pierwotny wpis i oba salda. Dlatego po całej serii oceniający odczytał 175 000 zatwierdzonych wpisów, w tym 25 000 pochodzących z poprawnego wykonania sprzed próby podmiany. W żadnej z tych prób podmiana nie utworzyła drugiego przelewu. [Wyniki i odtworzenie serii M7](../../badanie/proby-2m/m7.md) · [Porównanie wszystkich czterech rodzin](../../badanie/proby-2m/README.md)
+
+[Porównanie wersji M7 i wyniki regresji z 3 grudnia 2026 r.](https://github.com/DonkeyJJLove/writeups/tree/master/badania/meta-bom/walidacje/20261203-m7)
