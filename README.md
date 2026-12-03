@@ -18,6 +18,8 @@ Demonstracja SO-101 pozwala przejść od alarmu na filmie do pomiaru odstępu i 
 
 ## Archiwum badań Meta-BOM
 
+[Pełne archiwum v2](https://github.com/DonkeyJJLove/writeups/tree/master/badania/meta-bom/wydania/20261203-v2) · [Podpisane pomiary portalu](https://github.com/DonkeyJJLove/writeups/tree/master/badania/meta-bom/walidacje/20261203-portal) · [Wyniki 27 procedur](https://github.com/DonkeyJJLove/writeups/tree/master/badania/meta-bom/receipts/20261203-wznowienie).
+
 [Katalog źródeł i doświadczeń](https://github.com/DonkeyJJLove/writeups/tree/master/badania/meta-bom/stages/20261203) · [Writeup z dowodami](https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203) · [Pakiety ZIP i sumy kontrolne](https://github.com/DonkeyJJLove/writeups/releases/tag/meta-bom-20261203-v1) · [Próby fizyczne i monitor SO-101](https://github.com/DonkeyJJLove/writeups/tree/master/badania/meta-bom/stages/20261203/experiments/SO-PRECONTACT) · [Kampania 200M](https://github.com/DonkeyJJLove/writeups/tree/master/badania/meta-bom/stages/20261203/experiments/TX-200M).
 
 ## 200 milionów prób wersji 1.2.1
