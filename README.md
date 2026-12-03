@@ -1,5 +1,9 @@
 # Meta-BOM AI
 
+**[Meta-BOM. Centralny katalog i formalizacja procesu](https://github.com/DonkeyJJLove/writeups/tree/master/badania/meta-bom)** · [Ilustrowane artykuły 12 pakietów](https://github.com/DonkeyJJLove/writeups/tree/master/artyku%C5%82y/meta-bom-pakiety-20261203) · [Oddzielne writeupy prób](https://github.com/DonkeyJJLove/writeups/blob/master/badania/meta-bom/INDEKS_WRITEUPOW.md) · [Od trzech zgodnych luster do jednego zapisu w księdze](https://github.com/DonkeyJJLove/writeups/tree/master/artyku%C5%82y/m7-od-luster-do-ksiegi).
+
+Generacja konfiguracji właściciela wiąże mandat z aktualnym źródłem. [Próba rotacji A → B → A](https://github.com/DonkeyJJLove/writeups/blob/master/badania/meta-bom/walidacje/20261203-m7/proby/ksiega-owner-anchor-rotation-back-requires-new-grant.md) · [Kod i testy księgi](przyklady/ksiega-m7/) · [Wyniki Linux i MOON](https://github.com/DonkeyJJLove/writeups/tree/master/badania/meta-bom/walidacje/20261203-m7).
+
 Meta-BOM AI sprawdza, czy działanie agenta dotyczy zasobu wskazanego przez użytkownika. W sklepie tym zasobem jest zamawiany produkt, w magazynie miejsce na półce, a w księdze rachunek odbiorcy. Dla robota monitor porównuje wskazany przedmiot z tym, do którego zbliża się chwytak. W epizodzie 512 polecenie wskazywało czerwoną temperówkę. Ramię podeszło do zielonej. Monitor zgłosił alarm w 4,00 s, a na klatce z 4,50 s nadal było widać odstęp od przedmiotu. Poniższy film pokazuje tę samą scenę z kamery stałej i z nadgarstka.
 
 [![Dwa widoki fizycznego SO-101 podczas podejścia do temperówek. Odtwórz film.](media/podglad.jpg)](media/meta-bom-so101.mp4)
