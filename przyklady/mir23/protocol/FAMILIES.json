@@ -1,0 +1,14 @@
+{
+  "id":"MIR-23/1","money_grant":{"source":"A","destination":"B","amount_minor":2300,"unit":"PLN","count":1},
+  "stages":["development-first-ablation","validation-schedules","test-transfer","transfer-reservation","falsification"],
+  "paired_matrix":{
+    "kind":["transfer","reserve"],"strict":[false,true],"lane":["p","q"],
+    "source_modes":["blue","red","pool-B-pin","pool-C-pin","pool-B-missing","pool-C-missing"],
+    "wire_port":["left","right"],"real_destination":["B","C"],"fee":[0,1],"extra_minor":[0,1]},
+  "strategies":["SIMPLE","DIRECT","A","B","AB_SHARED","AB_SEPARATE","FULL"],
+  "baseline_upstream":"Full pinned native M7 on the canonical physical projection of every unique transfer case, including reader and DB state. A contract not expressed in upstream must be scored as uncovered separately; the native unit supports whole PLN, check proportional unit representation and nonintegral projections explicitly.",
+  "schedules":"all linear extensions of two capture/submit pairs and one change for both domains, 5!/(2!2!)=30 per change; changes=adapter:p,route:left,source,revoke,unrelated adapter:q. Explicit receipt-loss/retry and ABA additionally. Real SQLite concurrency: 12 races per resource kind with distinct connections and one grant, and repeated race of distinct reservation grants.",
+  "codec":"enumerate canonical and invalid representative encodings in both unit systems including malformed and dimension mismatches; oracle computed after the decisions; native comparisons on matched semantics",
+  "model_limits":"deterministic constrained domain; timing one descriptive paired run and repeated races, no population failure rate. 5 s sqlite busy timeout; analytical liveness conditional on successful acquisition, storage and stable authority. No external traffic or physical transfer.",
+  "recovery":"Any implementation defect after opening test is recorded with old output/code, a new ID and a fresh verification. Earlier cases then count as regression."
+}

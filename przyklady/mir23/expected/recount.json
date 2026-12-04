@@ -1,0 +1,11 @@
+{
+  "AB_SEPARATE-origin-queries": 256,
+  "DIRECT-origin-queries": 256,
+  "LAZY_AB-origin-queries": 16,
+  "LAZY_DIRECT-origin-queries": 16,
+  "matrix-committed-cells": 484,
+  "matrix-mandate-method-cells": 6912,
+  "new-family-method-cells": 576,
+  "races": 36,
+  "schedules": 300
+}
