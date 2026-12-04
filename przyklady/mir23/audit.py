@@ -7,7 +7,7 @@ from pathlib import Path
 def require(test,explanation):
     if not test:raise RuntimeError(explanation)
 def read_rows(directory,filename):
-    return [json.loads(row) for row in (directory/filename).read_text().splitlines()]
+    return [json.loads(row) for row in (directory/filename).read_text(encoding='utf-8').splitlines()]
 def audit(root):
     counts=Counter();scans=[];m7={}
     for domain in ('transfer','reserve'):
@@ -57,7 +57,7 @@ def audit(root):
         require(order not in schedule.setdefault(key,set()),'duplicate schedule');schedule[key].add(order)
         require(len(x['state']['entries'])<=1,'schedule limit')
     require(len(schedule)==10 and {len(v) for v in schedule.values()}=={30},'incomplete schedule space')
-    races=json.loads((root/'races.json').read_text())
+    races=json.loads((root/'races.json').read_text(encoding='utf-8'))
     require(len(races)==36 and all(len(r['after']['entries'])==1 and r['outcomes'].count('COMMITTED')==1 for r in races),'race')
     counts['schedules']=sum(map(len,schedule.values()));counts['races']=len(races)
     return dict(counts)

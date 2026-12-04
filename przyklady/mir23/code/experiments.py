@@ -22,7 +22,7 @@ from storage import capture,connect,init,observe,owner_change,owner_grant,revoke
 
 SPEC=Path(__file__).resolve().parents[1]/'protocol'/'FAMILIES.json'
 def write_json(path,x):
-    with path.open('x') as out:json.dump(x,out,ensure_ascii=False,indent=2,sort_keys=True);out.write('\n')
+    with path.open('x', encoding='utf-8', newline='\n') as out:json.dump(x,out,ensure_ascii=False,indent=2,sort_keys=True);out.write('\n')
 def line(f,x):f.write(json.dumps(x,ensure_ascii=False,sort_keys=True,separators=(',',':'))+'\n')
 def head(path):
     with closing(connect(path)) as db:return db.execute('SELECT seq FROM head').fetchone()[0]
@@ -42,7 +42,7 @@ def check(c,msg):
     if not c:raise AssertionError(msg)
 
 def paired_cases(kind):
-    f=json.loads(SPEC.read_text())['paired_matrix']
+    f=json.loads(SPEC.read_text(encoding='utf-8'))['paired_matrix']
     keys=[k for k in f if k!='kind']
     for i,vals in enumerate(itertools.product(*(f[k] for k in keys))):
         yield {'id':kind+'-'+str(i).zfill(3),'kind':kind,**dict(zip(keys,vals))}
@@ -50,7 +50,7 @@ def paired_cases(kind):
 def transfer_matrix(out,kind):
     totals=defaultdict(Counter);setup=Counter();listing=[]
     ns=defaultdict(list);pin_cost=defaultdict(list);observer_cost=[];state_cost=[]
-    with tempfile.TemporaryDirectory() as td,(out/(kind+'-matrix.jsonl')).open('x') as raw:
+    with tempfile.TemporaryDirectory() as td,(out/(kind+'-matrix.jsonl')).open('x', encoding='utf-8', newline='\n') as raw:
         base=Path(td)
         for strict in (False,True):init(base/str(strict),kind,strict)
         for ix,c in enumerate(paired_cases(kind)):
@@ -130,7 +130,7 @@ def valid_orders():
 
 def schedules(out):
     counts=Counter()
-    with tempfile.TemporaryDirectory() as td,(out/'schedules.jsonl').open('x') as f:
+    with tempfile.TemporaryDirectory() as td,(out/'schedules.jsonl').open('x', encoding='utf-8', newline='\n') as f:
         base=Path(td)
         for kind in ('transfer','reserve'):
             blank=base/kind;init(blank,kind,True)

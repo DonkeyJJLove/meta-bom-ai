@@ -1,6 +1,7 @@
 """Use the published SMT-LIB file; no Python Z3 package required."""
 import ctypes as C
 from ctypes.util import find_library
+from importlib.util import find_spec
 from itertools import product
 from pathlib import Path
 import shutil
@@ -16,7 +17,14 @@ EXPECTED={'base':'unsat','induction_unbounded':'unsat','every_admitted_transitio
 def run_solver(path):
     if shutil.which('z3'):
         return subprocess.check_output(['z3',str(path)],text=True),subprocess.check_output(['z3','-version'],text=True).strip()
-    lib=C.CDLL(find_library('z3') or 'libz3.so.4')
+    library = find_library('z3')
+    if not library:
+        wheel = find_spec('z3')
+        if wheel and wheel.origin:
+            directory = Path(wheel.origin).parent / 'lib'
+            library = next((str(directory / name) for name in ('libz3.dll', 'libz3.dylib', 'libz3.so')
+                            if (directory / name).is_file()), None)
+    lib=C.CDLL(library or 'libz3.so.4')
     def fn(name,args,result):
         f=getattr(lib,name);f.argtypes=args;f.restype=result;return f
     create=fn('Z3_mk_config',[],C.c_void_p);conf=create()

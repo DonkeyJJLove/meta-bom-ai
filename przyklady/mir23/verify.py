@@ -26,22 +26,22 @@ def verify(out):
                "m7": native_m7(out), "reserve": transfer_matrix(out, "reserve"),
                "schedules": schedules(out), "races": races(out), "controls": controls(out),
                "followup": followup(out)}
-    reference = json.loads((ROOT / "expected/scientific-digests.json").read_text())
+    reference = json.loads((ROOT / "expected/scientific-digests.json").read_text(encoding='utf-8'))
     # The predecessor belongs to a separate archive. All MIR-23 comparisons are mandatory.
     del reference["baseline.json"]
     for name, expected in reference.items():
         if name == "race_invariants":
-            rows = json.loads((out / "races.json").read_text())
+            rows = json.loads((out / "races.json").read_text(encoding='utf-8'))
             measured = canonical([(r["kind"], r["different_grants"], sorted(r["outcomes"]),
                                    r["after"]["balances"], len(r["after"]["entries"])) for r in rows])
         elif name == "solver.json":
-            measured = canonical(json.loads((out / name).read_text())["results"])
+            measured = canonical(json.loads((out / name).read_text(encoding='utf-8'))["results"])
         else:
             measured = hashlib.sha256((out / name).read_bytes()).hexdigest()
         if measured != expected:
             raise RuntimeError(f"Scientific comparison differs: {name}")
     counts = audit(out)
-    if counts != json.loads((ROOT / "expected/recount.json").read_text()):
+    if counts != json.loads((ROOT / "expected/recount.json").read_text(encoding='utf-8')):
         raise RuntimeError("Independent recount differs")
     write_json(out / "replay.json", {"comparisons": len(reference), "recount": counts, "results": results})
     print(f"MIR-23/1.1: {len(reference)} comparisons reproduced; independent recount agrees.")

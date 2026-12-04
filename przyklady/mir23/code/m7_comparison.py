@@ -21,7 +21,7 @@ def run(out):
     m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
     from msc import create_receipts,effect_for_operations
     counts=Counter();elapsed=[]; layers=None;native_retry=None
-    with tempfile.TemporaryDirectory() as working,(out/'m7-transfer.jsonl').open('x') as raw:
+    with tempfile.TemporaryDirectory() as working,(out/'m7-transfer.jsonl').open('x', encoding='utf-8', newline='\n') as raw:
         base=Path(working);template=base/'upstream'
         with closing(sqlite3.connect(template)) as db:m.initialize(db)
         for strict in (False,True):init(base/str(strict),strict=strict)

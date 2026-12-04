@@ -33,4 +33,3 @@ def inspect(capture,wire,grant,descriptor,pin=None):
     return dict(status=status,origins=interpretations,wire_relation=inverse.get(wire.port),
                 surviving_if_path_faithful=retained,round_trip=rebound,unanchored_cycle_lengths=[1,1],
                 required_witness='original endpoint at capture' if len(roots)>1 else None)
-

@@ -59,7 +59,7 @@ def check_late_write(path):
             'state':snapshot(path)}
 def run(out):
     stats=Counter();witness={};methods=('DIRECT','AB_SEPARATE','LAZY_DIRECT','LAZY_AB')
-    with tempfile.TemporaryDirectory() as working,(out/'followup.jsonl').open('x') as raw:
+    with tempfile.TemporaryDirectory() as working,(out/'followup.jsonl').open('x', encoding='utf-8', newline='\n') as raw:
         base=Path(working)
         for kind in ('transfer','reserve'):
             template=base/kind;init(template,kind,True)
