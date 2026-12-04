@@ -1,5 +1,7 @@
 # Księga M7 z kontrolą w chwili zapisu
 
+[Porównanie z MIR-23](../mir23/README.md) wykonuje pełną M7 na reprezentowalnych dyspozycjach i zestawia decyzje z polityką, która dodatkowo sprawdza pierwotnego odbiorcę.
+
 Właściciel księgi rejestruje zatwierdzoną dyspozycję M7. Wykonawca dostaje uchwyt do obsługi jednego mandatu. W chwili zapisu SQLite porównuje faktyczne bajty operacji z kanonicznym zapisem mandatu, sprawdza jego aktywność, zgodność wersji z aktualną epoką polityki zasobu, dostępne środki i jednorazowość. Zmiana epoki po wydaniu zgody unieważnia pierwszy zapis według poprzednich zasad. Salda wynikają z sald otwarcia i zaksięgowanych przelewów. Wpis zasila rachunek wskazany w tej samej operacji. Ponowienie identycznego żądania zwraca pierwotny wynik, a próba zmiany jego treści kończy się odmową.
 
 Wejście do demonstracji importuje opublikowany kontroler M7, generator przypadków i kanonizację z archiwum wersjonowanego w tym repozytorium. Sprawdza podpisy i zakres dyspozycji w M7. Po wstępnej kontroli do zasobu może trafić propozycja ze zmienionym odbiorcą. Wtedy transakcja kończy się odmową w regule zasobu. Gdy monitor straci połączenie po próbie, zgłasza UNKNOWN. Późniejszy odczyt tego samego identyfikatora pozwala ustalić stan bez ponowienia transferu.
