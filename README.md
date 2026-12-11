@@ -18,6 +18,10 @@ Demonstracja SO-101 pozwala przejść od alarmu na filmie do pomiaru odstępu i 
 
 **[Licencja badawcza i zasady modyfikacji](LICENSE.md).** Możesz uruchamiać własne próby i publikować ich wyniki. Autor odradza zmiany w mechanizmach ochrony i pomiaru. Po modyfikacji trzeba ponownie sprawdzić tożsamość obserwowanego zasobu, czas alarmu i niezależność odczytu. Zakres odpowiedzialności za skutki zmian określa licencja.
 
+## Badanie DO-T na danych pomiarowych
+
+DO-T bada na fizycznych pomiarach, czy dodatkowa obserwacja pozwala rozpoznać, który czujnik się myli i czy współwystępuje przeciek. Ślepa próba UCI i nieudany transfer między topologiami pokazują, jak odróżnić odtworzenie decyzji od potwierdzenia jej trafności na innym stanowisku. [Repozytorium i instrukcja reprodukcji](https://github.com/DonkeyJJLove/do-t-semantic-cyclometer)
+
 ## Archiwum badań Meta-BOM
 
 [Pełne archiwum v2](https://github.com/DonkeyJJLove/writeups/tree/master/badania/meta-bom/wydania/20261203-v2) · [Podpisane pomiary portalu](https://github.com/DonkeyJJLove/writeups/tree/master/badania/meta-bom/walidacje/20261203-portal) · [Wyniki 27 procedur](https://github.com/DonkeyJJLove/writeups/tree/master/badania/meta-bom/receipts/20261203-wznowienie).
