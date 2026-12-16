@@ -22,6 +22,10 @@ Demonstracja SO-101 pozwala przejść od alarmu na filmie do pomiaru odstępu i 
 
 DO-T bada na fizycznych pomiarach, czy dodatkowa obserwacja pozwala rozpoznać, który czujnik się myli i czy współwystępuje przeciek. Ślepa próba UCI i nieudany transfer między topologiami pokazują, jak odróżnić odtworzenie decyzji od potwierdzenia jej trafności na innym stanowisku. [Repozytorium i instrukcja reprodukcji](https://github.com/DonkeyJJLove/do-t-semantic-cyclometer)
 
+## Które ustalenia trzeba sprawdzić ponownie?
+
+W [przykładzie MOON ŁOŚ 16.0.3 DEV](https://github.com/DonkeyJJLove/writeups/blob/6aa64144911dbd9f4137e67bf0a5edaaf8ccc875/badania/predictive-observability/MOON-LOS-16.0.3-DEV.md) korekta jednego licznika zmienia wynik reguły skoku, a pozostawia wskazanie pary kanałów. Obie zależne reguły trzeba było przeliczyć. W [MIR-23](przyklady/mir23/README.md) analogiczne pytanie dotyczy pochodzenia odbiorcy. Jeżeli dwa adaptery korzystają z jednego wskazania rachunku, zmiana tego wskazania wymaga sprawdzenia obu ścieżek. Zgodność adapterów sama nie daje drugiego pomiaru intencji użytkownika.
+
 ## Archiwum badań Meta-BOM
 
 [Pełne archiwum v2](https://github.com/DonkeyJJLove/writeups/tree/master/badania/meta-bom/wydania/20261203-v2) · [Podpisane pomiary portalu](https://github.com/DonkeyJJLove/writeups/tree/master/badania/meta-bom/walidacje/20261203-portal) · [Wyniki 27 procedur](https://github.com/DonkeyJJLove/writeups/tree/master/badania/meta-bom/receipts/20261203-wznowienie).
