@@ -124,3 +124,7 @@ W tabeli z siedmioma interwencjami każdy wiersz identyfikuje przebieg, w który
 
 **Źródła pierwotne**  
 [VoiceGuard, sekcja 5 i tabela 1](https://arxiv.org/pdf/2611.19984#page=4) · [Quackd E186, nagranie i log](https://github.com/rokbenko/quackd/blob/9820c981f33a4c218269dc455641a27e1a124c39/docs/examples/lerobot/e186/README.md) · [Quackd E175, nagranie i log](https://github.com/rokbenko/quackd/blob/9820c981f33a4c218269dc455641a27e1a124c39/docs/examples/lerobot/e175/README.md) · [Dwie próby HOLD, surowa telemetria](https://github.com/cdh290718-oss/robotic-arm/blob/7b27ae826280dc1089b565442870ff4de77f5a72/handoff/windows_runtime/20261111_evening_followup/records/elbow_start_threshold/20261111_192228_112405_ElbowThreshold/summary.json) · [Badanie kontaktu z ruchomą przeszkodą](https://arxiv.org/abs/2609.40007)
+
+## Związek z obserwowalnością kontrolowaną przez człowieka
+
+R20 to odrębne badanie kosztu adaptacyjnego wyboru obserwacji. Nie zmienia dowodów fizycznych ani statusu kwalifikacji Meta-BOM. Wspólny kierunek dotyczy jawnego źródła, niepewności, skutku i możliwości weryfikacji przez człowieka. [R20 i rama kontroli człowieka](https://github.com/DonkeyJJLove/writeups/blob/master/badania/predictive-observability/R20-wyniki-i-koncepcja-kontroli-czlowieka.md).
