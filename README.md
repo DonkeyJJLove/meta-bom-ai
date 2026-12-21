@@ -26,6 +26,8 @@ DO-T bada na fizycznych pomiarach, czy dodatkowa obserwacja pozwala rozpoznać, 
 
 W [przykładzie MOON ŁOŚ 16.0.3 DEV](https://github.com/DonkeyJJLove/writeups/blob/6aa64144911dbd9f4137e67bf0a5edaaf8ccc875/badania/predictive-observability/MOON-LOS-16.0.3-DEV.md) korekta jednego licznika zmienia wynik reguły skoku, a pozostawia wskazanie pary kanałów. Obie zależne reguły trzeba było przeliczyć. W [MIR-23](przyklady/mir23/README.md) analogiczne pytanie dotyczy pochodzenia odbiorcy. Jeżeli dwa adaptery korzystają z jednego wskazania rachunku, zmiana tego wskazania wymaga sprawdzenia obu ścieżek. Zgodność adapterów sama nie daje drugiego pomiaru intencji użytkownika.
 
+W [MOON ŁOŚ 16.0.10 DEV](https://github.com/DonkeyJJLove/moon-los/blob/0dcddd6aef9314f5cd8d6b7719ba2f0c307c00c5/R27-RELEASE-16.0.10-DEV.md) odczyt zależy również od generacji, sesji i modelu. Po zmianie któregokolwiek z tych elementów sprawdź ponownie powiązanie dowodu z obiektem przed użyciem wyniku rekonstrukcji.
+
 ## Archiwum badań Meta-BOM
 
 [Pełne archiwum v2](https://github.com/DonkeyJJLove/writeups/tree/master/badania/meta-bom/wydania/20261203-v2) · [Podpisane pomiary portalu](https://github.com/DonkeyJJLove/writeups/tree/master/badania/meta-bom/walidacje/20261203-portal) · [Wyniki 27 procedur](https://github.com/DonkeyJJLove/writeups/tree/master/badania/meta-bom/receipts/20261203-wznowienie).
